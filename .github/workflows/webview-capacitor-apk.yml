@@ -9,6 +9,7 @@ on:
       - 'www/**'
       - 'package.json'
       - 'capacitor.config.json'
+      - '.github/workflows/webview-capacitor-apk.yml'
 
 permissions:
   contents: read
@@ -25,7 +26,8 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - uses: android-actions/setup-android@v3
+      - name: Accept Android SDK licenses
+        run: for sm in "${ANDROID_HOME:-/usr/local/lib/android/sdk}"/cmdline-tools/*/bin/sdkmanager; do [ -x "$sm" ] && yes | "$sm" --licenses >/dev/null 2>&1 || true; done
 
       - name: Sync unified HTML into www/index.html
         run: |

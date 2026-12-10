@@ -27,7 +27,7 @@ jobs:
           cache: true
 
       - name: Generate Android platform scaffolding
-        run: flutter create --platforms=android --project-name dartai_cad_cam --org com.dartai .
+        run: flutter create --platforms=android --project-name dartai_cad_cam --org com.dartai . && rm -f test/widget_test.dart
 
       - name: Set Android application label
         run: |
