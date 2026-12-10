@@ -1,0 +1,56 @@
+name: DartAi consolidated Android build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: Generate Android project scaffolding
+        run: flutter create --platforms=android --project-name dartai_cad_cam --org com.dartai .
+      - name: Rebuild and validate catalogs
+        run: |
+          python scripts/rebuild_global_catalog_sqlite.py
+          python scripts/validate_catalogs.py
+          python scripts/validate_global_catalog.py
+          python scripts/validate_universal_catalog.py
+      - name: Run recovered Python regression suites
+        run: |
+          python scripts/ai_v10/test_workflow_v10.py
+          python scripts/ai_v3/test_dartai_ai_v3.py
+          python scripts/ai_v4/test_manufacturing_planner_v4.py
+          python scripts/ai_v4_1/test_v4_1_preflight.py
+          python scripts/nc_v3_1/test_nc_program_generator_v3_1.py
+          python scripts/nc_v3_2/test_nc_program_generator_v3_2.py
+          python scripts/nc_v3_3/test_dedicated_turning_posts.py
+          python scripts/test_ai_copilot_v2_9.py
+          python scripts/test_machine_profile_v2_8.py
+      - name: Native C++ tests
+        run: |
+          cmake -S native -B build/native -DCMAKE_BUILD_TYPE=Release
+          cmake --build build/native --parallel 2
+          ctest --test-dir build/native --output-on-failure
+      - run: flutter pub get
+      - run: dart format --output=none --set-exit-if-changed lib test
+      - run: flutter analyze
+      - run: flutter test
+      - run: flutter build apk --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DartAi-Android-APK
+          path: build/app/outputs/flutter-apk/app-release.apk

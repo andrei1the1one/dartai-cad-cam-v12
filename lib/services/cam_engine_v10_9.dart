@@ -4,7 +4,6 @@ import 'cam_engine.dart';
 /// CAM v10.9: bounded preview strategies for rectangular 2.5D pockets and
 /// paired XY/UV wire-EDM contours. These are geometric previews, never NC.
 class CamEngineV109 {
-  const CamEngineV109();
   static const _eps = 1e-8;
 
   /// Raster pocket preview inside a rectangular boundary. Tool-centre motion
@@ -103,7 +102,7 @@ class CamEngineV109 {
 
   static double _sqrt(double v) {
     if (v <= 0) return 0;
-    double x = v > 1 ? v : 1.0;
+    var x = v > 1 ? v : 1;
     for (var i = 0; i < 24; i++) { x = (x + v / x) / 2; }
     return x;
   }

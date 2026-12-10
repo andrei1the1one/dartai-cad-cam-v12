@@ -4,7 +4,6 @@ import 'cam_engine.dart';
 /// CAM v11.0: inward offset preview for simple convex polygons.
 /// This is geometric preview only; it is not a machine-qualified NC program.
 class CamEngineV110 {
-  const CamEngineV110();
   static const double _eps = 1e-8;
 
   CamResult convexContour({
@@ -131,7 +130,7 @@ class CamEngineV110 {
 
   static double _sqrt(double value) {
     if (value <= 0) return 0;
-    double x = value > 1 ? value : 1.0;
+    var x = value > 1 ? value : 1;
     for (var i = 0; i < 24; i++) {
       x = (x + value / x) / 2;
     }

@@ -1,3 +1,4 @@
+import '../models/turning_part.dart';
 import 'drawing_extractor.dart';
 
 enum ReviewSeverity { blocking, warning, info }

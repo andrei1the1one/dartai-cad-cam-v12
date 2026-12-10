@@ -65,7 +65,7 @@ class NcProgramGeneratorV32 {
         final plane=(op['plane'] as String? ?? 'G17').toUpperCase(); final spec=_planes[plane];
         if(spec==null) throw ArgumentError('Plan arc invalid.');
         final end=Map<String,num>.from(op['axes'] as Map); final center=Map<String,num>.from(op['centerOffsets'] as Map);
-        final u=spec[0],v=spec[1],iu=spec[2],iv=spec[3];
+        final u=spec[0]!,v=spec[1]!,iu=spec[2]!,iv=spec[3]!;
         if(!current.containsKey(u)||!current.containsKey(v)||!end.containsKey(u)||!end.containsKey(v)||!center.containsKey(iu)||!center.containsKey(iv)) throw ArgumentError('Arc incomplet sau fără poziție inițială.');
         final ru=center[iu]!,rv=center[iv]!; final r0=math.sqrt(ru*ru+rv*rv); final du=end[u]!-current[u]!-ru,dv=end[v]!-current[v]!-rv; final r1=math.sqrt(du*du+dv*dv);
         if(r0==0 || (r0-r1).abs()>0.02) throw ArgumentError('Geometrie arc invalidă: raze diferite.');

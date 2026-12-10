@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../i18n/app_locale.dart';
 import '../models/cnc_project.dart';
+import '../models/machine_profile.dart';
 import '../services/project_repository.dart';
 import 'autonomous_ai_screen.dart';
 import 'dashboard_screen.dart';

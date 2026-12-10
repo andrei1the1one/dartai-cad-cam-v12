@@ -118,7 +118,7 @@ class StockHeightFieldSimulator {
       warnings: const ['Simulare discretă height-field 2.5D; rezultatul nu reprezintă simulare solidă B-rep.',
         'Nu sunt modelate portscula, dispozitivele, bacurile, axele mașinii sau coliziunile reale.']);
   }
-  static double _sqrt(double v) { if(v<=0)return 0; double x = v > 1 ? v : 1.0; for(var i=0;i<24;i++) x=(x+v/x)/2; return x; }
+  static double _sqrt(double v) { if(v<=0)return 0; var x=v>1?v:1; for(var i=0;i<24;i++) x=(x+v/x)/2; return x; }
 }
 
 class StockSimulationResult {
