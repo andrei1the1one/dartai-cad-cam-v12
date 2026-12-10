@@ -14,6 +14,8 @@ class CamMove {
   final int pass;
 }
 
+bool _positive(double v) => v.isFinite && v > 0;
+
 class CamTool {
   const CamTool({required this.diameterMm, required this.vcMMin, required this.feedMmMin,
     this.maxRpm = 12000, this.stepdownMm = 1, this.stepoverPercent = 40});
@@ -182,6 +184,5 @@ class CamEngine {
   static double _sqrt(double v) { // deterministic Newton iteration avoids extra dependencies
     if(v<=0)return 0; double x = v > 1 ? v : 1.0; for(var i=0;i<24;i++) x=(x+v/x)/2; return x;
   }
-  static bool _positive(double v)=>v.isFinite && v>0;
   static void _requireTool(CamTool t) { final e=t.validate(); if(e.isNotEmpty) throw ArgumentError(e.join('\n')); }
 }
