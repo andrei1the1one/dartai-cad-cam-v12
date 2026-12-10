@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DartAi v3.3 — Postprocesoare strunjire</title>
+<style>body{font:16px system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;line-height:1.5}pre{background:#171923;color:#f4f4f5;padding:1rem;border-radius:8px;overflow:auto}.warn{border-left:4px solid #c47b19;padding:.7rem 1rem;background:#fff7e8}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:.5rem;text-align:left}</style></head>
+<body><h1>DartAi CAD/CAM v3.3</h1><h2>Postprocesoare dedicate — preview</h2>
+<p>Contracte separate pentru Haas DS-30Y / Haas NGC și Victor Vturn A26Y / FANUC 0i-TF.</p>
+<table><tr><th>Utilaj</th><th>Controller</th><th>Stare</th><th>Suport efectiv în acest increment</th></tr>
+<tr><td>Haas DS-30Y</td><td>Haas NGC</td><td>Preview only</td><td>X/Z G00/G01 numai cu limite explicite verificate</td></tr>
+<tr><td>Victor Vturn A26Y</td><td>FANUC 0i-TF</td><td>Preview only</td><td>X/Z G00/G01 numai cu limite explicite verificate</td></tr></table>
+<div class="warn"><strong>Export producție blocat.</strong> Profilele livrate au toate axele dezactivate până la confirmarea curselor, semnelor și opțiunilor pentru mașina exactă. Axa Y, indexarea C, sculele antrenate, transferul subarbore și ciclurile OEM nu sunt activate.</div>
+<h3>Exemplu de format preview (profil de test, nu profil OEM)</h3><pre>%
+O3301 (DARTAI V3.3 PREVIEW)
+G21 G18 G40 G80 G99
+G90
+G54
+T0202
+S800 M03
+G00 X40 Z2
+G01 X30 Z-20 F0.2
+M05
+M30
+%</pre>
+<p>Exemplul ilustrează doar sintaxa G00/G01. Nu este program pentru execuție. Consultă <code>docs/POSTPROCESSOR_V3_3.md</code> și raportul de audit.</p>
+</body></html>

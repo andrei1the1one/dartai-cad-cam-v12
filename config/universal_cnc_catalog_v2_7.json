@@ -1,0 +1,761 @@
+{
+  "schema_version": 3,
+  "catalog_scope": "Universal discovery taxonomy for CNC technologies, machine kinematics and controller families. A listed family/controller is not evidence of an executable postprocessor or validated machine configuration.",
+  "safety_policy": {
+    "no_generic_fallback": true,
+    "exact_machine_profile_required": true,
+    "unsupported_operations_block_output": true,
+    "ai_must_not_emit_final_nc": true,
+    "machine_options_and_m_codes_must_be_confirmed": true,
+    "simulation_and_operator_approval_required": true
+  },
+  "machine_families": [
+    {
+      "id": "turning_2axis",
+      "label": "Strung CNC 2 axe",
+      "technology": "Turning",
+      "typical_axes": [
+        "X",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "turning_y",
+      "label": "Strung CNC cu axa Y",
+      "technology": "Turning",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z",
+        "C"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "turning_subspindle",
+      "label": "Strung cu contraax",
+      "technology": "Turning",
+      "typical_axes": [
+        "X",
+        "Z",
+        "C",
+        "W"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "mill_turn",
+      "label": "Centru multitasking strunjire-frezare",
+      "technology": "Mill-turn",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z",
+        "B",
+        "C"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "swiss_type",
+      "label": "Strung tip Swiss / sliding headstock",
+      "technology": "Turning",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z",
+        "C"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "milling_3axis",
+      "label": "Centru de frezare 3 axe",
+      "technology": "Milling",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "milling_4axis",
+      "label": "Centru de frezare 4 axe",
+      "technology": "Milling",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z",
+        "A"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "milling_5axis",
+      "label": "Centru de frezare 5 axe",
+      "technology": "Milling",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z",
+        "A",
+        "B"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "horizontal_machining",
+      "label": "Centru de prelucrare orizontal",
+      "technology": "Milling",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z",
+        "B"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "gantry_milling",
+      "label": "Freză portal / gantry",
+      "technology": "Milling",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "mill_drill",
+      "label": "Găurire și filetare CNC",
+      "technology": "Milling",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "wire_edm",
+      "label": "Electroeroziune cu fir",
+      "technology": "Wire EDM",
+      "typical_axes": [
+        "X",
+        "Y",
+        "U",
+        "V"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "sinker_edm",
+      "label": "Electroeroziune cu electrod",
+      "technology": "Sinker EDM",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "hole_popper",
+      "label": "Mașină EDM de găurire",
+      "technology": "EDM drilling",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "fiber_laser",
+      "label": "Laser fibră",
+      "technology": "Laser cutting",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "co2_laser",
+      "label": "Laser CO₂",
+      "technology": "Laser cutting",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "plasma",
+      "label": "Debitare cu plasmă",
+      "technology": "Plasma cutting",
+      "typical_axes": [
+        "X",
+        "Y"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "oxyfuel",
+      "label": "Debitare oxigaz",
+      "technology": "Oxyfuel cutting",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "waterjet",
+      "label": "Debitare jet de apă",
+      "technology": "Waterjet",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "router",
+      "label": "Router CNC",
+      "technology": "Routing",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "grinding",
+      "label": "Rectificare CNC",
+      "technology": "Grinding",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "gear",
+      "label": "Danturare / honuire CNC",
+      "technology": "Gear machining",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "broaching",
+      "label": "Broșare CNC",
+      "technology": "Broaching",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "robot_6axis",
+      "label": "Robot industrial 6 axe",
+      "technology": "Robotics",
+      "typical_axes": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "robot_external",
+      "label": "Robot cu axe externe",
+      "technology": "Robotics",
+      "typical_axes": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "E1"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "additive_fdm",
+      "label": "Imprimare 3D FDM/FFF",
+      "technology": "Additive",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "additive_resin",
+      "label": "Imprimare 3D SLA/DLP",
+      "technology": "Additive",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "additive_metal",
+      "label": "Imprimare 3D metalică",
+      "technology": "Additive",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "hybrid",
+      "label": "Fabricație hibridă aditivă + așchiere",
+      "technology": "Hybrid",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z",
+        "A",
+        "B"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "cutting_knife",
+      "label": "Cuțit oscilant / cutter CNC",
+      "technology": "Knife cutting",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "wood_cnc",
+      "label": "Mașină CNC pentru lemn",
+      "technology": "Routing",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    },
+    {
+      "id": "stone_cnc",
+      "label": "Mașină CNC pentru piatră / sticlă",
+      "technology": "Milling / cutting",
+      "typical_axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_state": "family_catalog_only",
+      "postprocessor_state": "not_qualified_by_family",
+      "notes": "Select exact manufacturer, model, controller version, axis configuration, options, tooling and machine-builder M-code list."
+    }
+  ],
+  "controller_families": [
+    {
+      "id": "fanuc_0i",
+      "label": "FANUC Series 0i (TF/MF)",
+      "vendor": "FANUC",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "fanuc_30i",
+      "label": "FANUC 30i/31i/32i",
+      "vendor": "FANUC",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "siemens_828d",
+      "label": "Siemens SINUMERIK 828D",
+      "vendor": "Siemens",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "siemens_840d",
+      "label": "Siemens SINUMERIK 840D/ONE",
+      "vendor": "Siemens",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "heidenhain_tnc",
+      "label": "HEIDENHAIN TNC 640 / TNC7",
+      "vendor": "HEIDENHAIN",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "mazatrol",
+      "label": "Mazak MAZATROL Smooth / Matrix",
+      "vendor": "Mazak",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "okuma_osp",
+      "label": "Okuma OSP-P / OSP suite",
+      "vendor": "Okuma",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "haas_ngc",
+      "label": "Haas NGC",
+      "vendor": "Haas",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "mitsubishi_m80",
+      "label": "Mitsubishi M80 / M800",
+      "vendor": "Mitsubishi",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "brother_c00",
+      "label": "Brother CNC-C00",
+      "vendor": "Brother",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "syntec",
+      "label": "Syntec 6/10/11/22 series",
+      "vendor": "Syntec",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "gsk",
+      "label": "GSK 980 / 988 series",
+      "vendor": "GSK",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "fagor",
+      "label": "Fagor CNC 8055 / 8065 / 8060",
+      "vendor": "Fagor",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "linuxcnc",
+      "label": "LinuxCNC",
+      "vendor": "Open source",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "grbl",
+      "label": "GRBL / grblHAL",
+      "vendor": "Open source",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "mach",
+      "label": "Mach3 / Mach4",
+      "vendor": "ArtSoft",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "centroid",
+      "label": "Centroid Acorn / Oak / Allin1DC",
+      "vendor": "Centroid",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "osai",
+      "label": "OSAI",
+      "vendor": "OSAI",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "num",
+      "label": "NUM CNC",
+      "vendor": "NUM",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "b&r",
+      "label": "B&R CNC",
+      "vendor": "B&R",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "beckhoff",
+      "label": "Beckhoff TwinCAT CNC",
+      "vendor": "Beckhoff",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "bosch",
+      "label": "Bosch Rexroth MTX",
+      "vendor": "Bosch Rexroth",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "fanuc_robot",
+      "label": "FANUC robot controller",
+      "vendor": "FANUC",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "kuka_krc",
+      "label": "KUKA KRC",
+      "vendor": "KUKA",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "abb_robot",
+      "label": "ABB IRC5 / OmniCore",
+      "vendor": "ABB",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "yaskawa",
+      "label": "Yaskawa YRC",
+      "vendor": "Yaskawa",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "staubli",
+      "label": "Stäubli CS9",
+      "vendor": "Stäubli",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "trumpf",
+      "label": "TRUMPF TruControl",
+      "vendor": "TRUMPF",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "bystronic",
+      "label": "Bystronic ByVision",
+      "vendor": "Bystronic",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "amada",
+      "label": "AMADA AMNC",
+      "vendor": "AMADA",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "hypertherm",
+      "label": "Hypertherm EDGE / CNC",
+      "vendor": "Hypertherm",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "esprit",
+      "label": "ESPRIT / CAM post interface",
+      "vendor": "CAM ecosystem",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "reprap",
+      "label": "RepRap / Marlin / Klipper",
+      "vendor": "Open source",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "duet",
+      "label": "Duet / RepRapFirmware",
+      "vendor": "Duet3D",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "eos",
+      "label": "EOSPRINT / EOS machine interface",
+      "vendor": "EOS",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    },
+    {
+      "id": "3d_systems",
+      "label": "3D Systems controller ecosystem",
+      "vendor": "3D Systems",
+      "support_state": "controller_catalog_only",
+      "postprocessor_state": "machine_specific_validation_required"
+    }
+  ],
+  "manufacturer_model_policy": {
+    "manufacturer_examples": [
+      "DMG MORI",
+      "Mazak",
+      "Okuma",
+      "Haas",
+      "Doosan / DN Solutions",
+      "Hyundai WIA",
+      "DN Solutions",
+      "Nakamura-Tome",
+      "Mori Seiki",
+      "Citizen",
+      "Star",
+      "Tsugami",
+      "Tornos",
+      "INDEX",
+      "Gildemeister",
+      "EMAG",
+      "GROB",
+      "Hermle",
+      "Makino",
+      "Matsuura",
+      "Yamazaki Mazak",
+      "Brother",
+      "Fanuc",
+      "Kiwa",
+      "Kitamura",
+      "Heller",
+      "Mikron",
+      "GF Machining Solutions",
+      "Sodick",
+      "Mitsubishi Electric",
+      "AgieCharmilles",
+      "Trumpf",
+      "Bystronic",
+      "Amada",
+      "Prima Power",
+      "Bodor",
+      "Messer",
+      "ESAB",
+      "Flow",
+      "OMAX",
+      "KUKA",
+      "ABB",
+      "FANUC Robotics",
+      "Yaskawa",
+      "Stäubli",
+      "EOS",
+      "SLM Solutions",
+      "Nikon SLM",
+      "Renishaw",
+      "Stratasys",
+      "3D Systems",
+      "EOS",
+      "Prusa",
+      "Bambu Lab"
+    ],
+    "rule": "Manufacturer and model records are user/importer supplied or added from verified machine documentation. No brand-wide generic postprocessor is permitted."
+  },
+  "entries": []
+}

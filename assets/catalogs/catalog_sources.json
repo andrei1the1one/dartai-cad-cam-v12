@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "policy": "Source links are discovery references. DartAi does not scrape, mirror, or redistribute protected catalogs by default. Import of detailed product data requires permission, terms review, provenance, update date and per-record license/source metadata.",
+  "cutting_tool_manufacturers": [
+    {
+      "name": "Sandvik Coromant",
+      "catalog_url": "https://www.sandvik.coromant.com/en-us/tools",
+      "cutting_data_url": "https://www.sandvik.coromant.com/en-us/tools/toolguide",
+      "tool_library_url": "https://www.sandvik.coromant.com/en-us/tools/digital-machining/coroplus-tool-library",
+      "data_access": "CoroPlus Tool Library requires a valid subscription. Do not mirror its 60,000+ tool records without license/terms approval; investigate supported ISO 13399, GTC and STEP exports."
+    },
+    {
+      "name": "Kennametal",
+      "catalog_url": "https://www.kennametal.com/",
+      "data_access": "Manufacturer catalog and application guidance; no data mirror assumed."
+    },
+    {
+      "name": "Walter Tools",
+      "catalog_url": "https://www.walter-tools.com/",
+      "data_access": "Manufacturer product and application data; verify access terms."
+    },
+    {
+      "name": "ISCAR",
+      "catalog_url": "https://www.iscar.com/",
+      "data_access": "Manufacturer catalog and technical recommendations; verify access terms."
+    },
+    {
+      "name": "Seco Tools",
+      "catalog_url": "https://www.secotools.com/",
+      "data_access": "Manufacturer catalog and application data; verify access terms."
+    },
+    {
+      "name": "Mitsubishi Materials",
+      "catalog_url": "https://www.mmc-carbide.com/",
+      "data_access": "Manufacturer product and cutting data; verify region-specific terms."
+    },
+    {
+      "name": "Gühring",
+      "catalog_url": "https://www.guhring.com/",
+      "data_access": "Manufacturer tooling catalog; verify export/API rights."
+    },
+    {
+      "name": "Hoffmann Group",
+      "catalog_url": "https://www.hoffmann-group.com/",
+      "data_access": "Distributor catalog; item data and availability may be region-specific."
+    }
+  ],
+  "cad_cam_and_posts": [
+    {
+      "name": "Autodesk Fusion Post Library",
+      "url": "https://cam.autodesk.com/hsmposts",
+      "note": "Post source library; Autodesk warns posts may not match every physical machine configuration."
+    },
+    {
+      "name": "Autodesk Post Library help",
+      "url": "https://help.autodesk.com/view/fusion360/ENU/?contextId=MFG-REF-POST-PROCESS",
+      "note": "Post library, filtering, local/cloud libraries."
+    },
+    {
+      "name": "FreeCAD CAM Post documentation",
+      "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/CAM_Post.md",
+      "note": "Explains controller dialect-specific postprocessing and supported post families."
+    },
+    {
+      "name": "FreeCAD CAM Workbench documentation",
+      "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/CAM_Workbench.md",
+      "note": "ToolBit library, tool manager and CAM workflow."
+    }
+  ],
+  "additive": [
+    {
+      "name": "PrusaSlicer",
+      "url": "https://www.prusa3d.com/page/prusaslicer_424/",
+      "note": "Open-source slicer and printer/material profile ecosystem; use printer/filament-specific profiles."
+    },
+    {
+      "name": "PrusaSlicer profile documentation",
+      "url": "https://help.prusa3d.com/article/how-to-import-and-export-custom-profiles-in-prusaslicer_382766",
+      "note": "Profile bundles include print settings, filament settings and printer settings."
+    }
+  ]
+}

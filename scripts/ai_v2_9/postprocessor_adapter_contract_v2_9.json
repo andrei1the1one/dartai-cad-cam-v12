@@ -1,0 +1,8 @@
+{
+  "schema": "dartai.postprocessor.adapter.v2_9",
+  "description": "Contract only. Adapter implementation must be specific to exact machine, controller version and options.",
+  "required_methods": ["identify_target", "validate_capabilities", "emit_program", "validate_output", "qualification_report"],
+  "required_evidence": ["oem_manual_refs", "controller_version", "machine_option_refs", "m_code_map_ref", "golden_test_cases", "simulation_results", "operator_approval"],
+  "forbidden_behaviors": ["generic_fallback_post", "guess_unknown_m_codes", "silently_drop_unsupported_axes", "production_release_without_evidence"],
+  "default_release_state": "not_started"
+}

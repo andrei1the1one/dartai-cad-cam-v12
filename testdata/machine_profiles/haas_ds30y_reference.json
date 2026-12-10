@@ -1,0 +1,22 @@
+{
+  "machine_id": "reference-haas-ds30y-ngc",
+  "manufacturer": "Haas Automation",
+  "model": "DS-30Y",
+  "serial_or_variant": "Reference profile; verify exact installed options and machine serial configuration",
+  "technology_family": "turning_y",
+  "controller": {"vendor": "Haas", "model": "NGC", "version": "MUST_BE_CONFIRMED_ON_MACHINE", "options": ["Y-axis", "live tooling", "verify sub-spindle configuration"]},
+  "axes": [
+    {"name": "X", "kind": "linear", "limits": {"min": -1.0, "max": 1.0}},
+    {"name": "Y", "kind": "linear", "limits": {"min": -1.0, "max": 1.0}},
+    {"name": "Z", "kind": "linear", "limits": {"min": -1.0, "max": 1.0}},
+    {"name": "C", "kind": "rotary", "limits": {"min": -360.0, "max": 360.0}}
+  ],
+  "units": "metric",
+  "work_offsets": [],
+  "tooling_options": ["live-tooling configuration must be confirmed"],
+  "m_code_map_ref": "",
+  "builder_documentation_refs": [],
+  "postprocessor_id": "haas_ds30y",
+  "postprocessor_qualification": "in_development",
+  "release_evidence_refs": []
+}

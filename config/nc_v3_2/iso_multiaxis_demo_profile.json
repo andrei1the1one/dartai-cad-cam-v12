@@ -1,0 +1,106 @@
+{
+  "profile_id": "DARTAI-FANUC-ISO-DEMO-002",
+  "machine": "Profil demonstrativ CNC multi-axă v3.2 (nu reprezintă un model OEM)",
+  "controller": "ISO/FANUC-style demonstrator mapping — necalificat OEM",
+  "units": "mm",
+  "decimals": 3,
+  "max_rpm": 6000,
+  "max_feed": 5000,
+  "work_offsets": [
+    "G54",
+    "G55",
+    "G56",
+    "G57",
+    "G58",
+    "G59"
+  ],
+  "production_release": false,
+  "qualification_evidence": [],
+  "axes": {
+    "X": {
+      "enabled": true,
+      "min": -500.0,
+      "max": 500.0,
+      "kind": "linear"
+    },
+    "Y": {
+      "enabled": true,
+      "min": -300.0,
+      "max": 300.0,
+      "kind": "linear"
+    },
+    "Z": {
+      "enabled": true,
+      "min": -800.0,
+      "max": 800.0,
+      "kind": "linear"
+    },
+    "A": {
+      "enabled": true,
+      "min": -360.0,
+      "max": 360.0,
+      "kind": "rotary"
+    },
+    "B": {
+      "enabled": true,
+      "min": -120.0,
+      "max": 120.0,
+      "kind": "rotary"
+    },
+    "C": {
+      "enabled": true,
+      "min": -360.0,
+      "max": 360.0,
+      "kind": "rotary"
+    },
+    "U": {
+      "enabled": false,
+      "min": -500.0,
+      "max": 500.0,
+      "kind": "linear"
+    },
+    "V": {
+      "enabled": false,
+      "min": -500.0,
+      "max": 500.0,
+      "kind": "linear"
+    },
+    "W": {
+      "enabled": false,
+      "min": -800.0,
+      "max": 800.0,
+      "kind": "linear"
+    }
+  },
+  "code_map": {
+    "rapid": "G00",
+    "linear": "G01",
+    "units_mm": "G21",
+    "units_inch": "G20",
+    "absolute": "G90",
+    "plane": "G17",
+    "feed_mode": "G94",
+    "cancel_comp": "G40",
+    "cancel_cycle": "G80",
+    "spindle_cw": "M03",
+    "spindle_ccw": "M04",
+    "spindle_stop": "M05",
+    "coolant_on": "M08",
+    "coolant_off": "M09",
+    "program_end": "M30",
+    "arc_cw": "G02",
+    "arc_ccw": "G03",
+    "plane_xz": "G18",
+    "plane_yz": "G19",
+    "tool_comp_left": "G41",
+    "tool_comp_right": "G42",
+    "tool_comp_cancel": "G40",
+    "tool_length_on": "G43",
+    "tool_length_cancel": "G49",
+    "drill_cycle": "G81",
+    "peck_drill_cycle": "G83",
+    "cycle_cancel": "G80",
+    "plane_xy": "G17"
+  },
+  "arc_radius_tolerance": 0.02
+}

@@ -1,0 +1,13 @@
+{
+  "program_number": "3101",
+  "comment": "DARTAI V3.1 MULTI-AXIS PREVIEW - NOT FOR MACHINE",
+  "work_offset": "G54",
+  "tool": 1,
+  "spindle_rpm": 500,
+  "coolant": true,
+  "moves": [
+    {"type": "rapid", "axes": {"X": 0, "Y": 0, "Z": 100, "A": 0, "B": 0, "C": 0}},
+    {"type": "linear", "axes": {"X": 10, "Y": 5, "Z": 80, "A": 0, "B": 0, "C": 15}, "feed": 120},
+    {"type": "rapid", "axes": {"X": 0, "Y": 0, "Z": 100, "A": 0, "B": 0, "C": 0}}
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "job_id": "V10-DEMO-001",
+  "drawing_approved": true,
+  "workholding_confirmed": true,
+  "tooling_reviewed": true,
+  "setup_reviewed": true,
+  "stock_geometry_confirmed": true,
+  "fixture_geometry_confirmed": true,
+  "collision_simulation_passed": false,
+  "independent_program_review": false,
+  "dry_run_approved": false,
+  "material": {
+    "id": "aisi4140",
+    "grade_confirmed": true,
+    "datasheet_verified": true
+  },
+  "machine": {
+    "id": "haas_ds30y",
+    "controller": "Haas NGC",
+    "configuration_confirmed": true,
+    "oem_evidence_attached": true,
+    "supported_processes": [
+      "turning"
+    ],
+    "verified_axes": [
+      "X",
+      "Z"
+    ],
+    "travel_limits_verified": true,
+    "kinematics_verified": true
+  },
+  "features": [
+    {
+      "id": "od_profile",
+      "type": "turned_od",
+      "required_axes": [
+        "X",
+        "Z"
+      ],
+      "dimensions_confirmed": true
+    }
+  ],
+  "tools": [
+    {
+      "id": "cnmg_rough",
+      "process": "turning",
+      "verified": true,
+      "machine_id": "haas_ds30y"
+    }
+  ]
+}

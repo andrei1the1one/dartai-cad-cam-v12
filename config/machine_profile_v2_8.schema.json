@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dartai.local/schemas/machine-profile-v2.8.json",
+  "title": "DartAi Exact CNC Machine Onboarding Profile v2.8",
+  "type": "object",
+  "required": ["machine_id", "manufacturer", "model", "technology_family", "controller", "axes", "units", "postprocessor_qualification"],
+  "properties": {
+    "machine_id": {"type":"string","minLength":1}, "manufacturer":{"type":"string","minLength":1}, "model":{"type":"string","minLength":1}, "serial_or_variant":{"type":"string"}, "technology_family":{"type":"string","minLength":1},
+    "controller":{"type":"object","required":["vendor","model","version"],"properties":{"vendor":{"type":"string"},"model":{"type":"string"},"version":{"type":"string"},"options":{"type":"array","items":{"type":"string"}}},"additionalProperties":false},
+    "axes":{"type":"array","minItems":1,"items":{"type":"object","required":["name","kind","limits"],"properties":{"name":{"type":"string","minLength":1},"kind":{"enum":["linear","rotary","robot_joint","external"]},"limits":{"type":"object","required":["min","max"],"properties":{"min":{"type":"number"},"max":{"type":"number"}},"additionalProperties":false}},"additionalProperties":false}},
+    "units":{"enum":["metric","imperial"]}, "work_offsets":{"type":"array","items":{"type":"string"}}, "tooling_options":{"type":"array","items":{"type":"string"}}, "m_code_map_ref":{"type":"string"}, "builder_documentation_refs":{"type":"array","items":{"type":"string"}}, "postprocessor_id":{"type":"string"},
+    "postprocessor_qualification":{"enum":["not_started","in_development","bench_tested","machine_simulated","operator_approved","production_released"]}, "release_evidence_refs":{"type":"array","items":{"type":"string"}}
+  }, "additionalProperties":false
+}

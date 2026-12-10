@@ -1,0 +1,29 @@
+{
+  "product": "DartAi CAD/CAM",
+  "version": "4.1.0+41",
+  "base": "4.0.0 saved source export",
+  "source_files_reconstructed": 272,
+  "new_files": [
+    "scripts/ai_v4_1/cad_exchange_v4_1.py",
+    "scripts/ai_v4_1/kinematics_preflight_v4_1.py",
+    "scripts/ai_v4_1/test_v4_1_preflight.py",
+    "lib/services/geometry_kinematics_v4_1.dart",
+    "lib/screens/geometry_kinematics_v4_1_screen.dart",
+    "docs/CAD_GEOMETRY_KINEMATICS_V4_1.md"
+  ],
+  "nc_generation_allowed": false,
+  "production_release_allowed": false,
+  "binary_assets_from_original_zip": "not present in saved text export; not reconstructed",
+  "validation": {
+    "python_tests": "67/67 PASS",
+    "python_compile": "PASS",
+    "global_catalog": "PASS",
+    "universal_catalog": "PASS",
+    "sqlite_integrity": "ok",
+    "machine_profile_validator": "No machine profiles found (unresolved)",
+    "flutter_android_build": "NOT RUN - Flutter SDK unavailable"
+  },
+  "regenerated_binary_assets": [
+    "assets/catalogs/global_cnc_database.sqlite"
+  ]
+}

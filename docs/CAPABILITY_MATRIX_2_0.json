@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "release": "2.0.0",
+  "principle": "No generic fallback postprocessor; capability is enabled only with implementation and evidence.",
+  "technologies": [
+    {"id":"turning_xz","status":"implemented_limited","postprocessors":["haas_ds30y_limited_xz","victor_vturn_a26y_fanuc_0itf_limited_xz"],"evidence_required":["golden_nc_tests","exact_oem_manual","machine_configuration","independent_simulation","dry_run"]},
+    {"id":"milling_2_5d","status":"adapter_required","postprocessors":[],"evidence_required":["geometry_kernel","toolpath_engine","machine_kinematics","golden_nc_tests","independent_simulation"]},
+    {"id":"milling_3_5_axis","status":"adapter_required","postprocessors":[],"evidence_required":["axis_kinematics","tool_orientation","collision_model","golden_nc_tests","independent_simulation"]},
+    {"id":"mill_turn","status":"adapter_required","postprocessors":[],"evidence_required":["spindle_sync_model","turret_model","axis_kinematics","golden_nc_tests","independent_simulation"]},
+    {"id":"wire_edm","status":"adapter_required","postprocessors":[],"evidence_required":["wire_process_model","machine_specific_post","golden_nc_tests","oem_simulation"]},
+    {"id":"laser_plasma_waterjet","status":"adapter_required","postprocessors":[],"evidence_required":["process_model","machine_specific_post","golden_nc_tests","machine_simulation"]},
+    {"id":"additive_fdm_sla_sls_lpfb","status":"adapter_required","postprocessors":[],"evidence_required":["slicer_or_process_engine","machine_profile","material_process_validation"]},
+    {"id":"robotic_machining","status":"adapter_required","postprocessors":[],"evidence_required":["robot_kinematics","tcp_calibration","singularity_check","collision_model","oem_simulation"]}
+  ],
+  "release_safety": {"ai_may_invent_dimensions": false, "ai_may_invent_m_codes": false, "unknown_machine_configuration_blocks_nc": true, "unconfirmed_dimensions_block_nc": true, "preflight_is_machine_safety_certificate": false}
+}

@@ -1,0 +1,18 @@
+{
+  "machine": "Profil demonstrativ CNC multi-axă v3.2 (nu reprezintă un model OEM)",
+  "controller": "ISO/FANUC-style demonstrator mapping — necalificat OEM",
+  "enabled_axes": [
+    "X",
+    "Y",
+    "Z",
+    "A",
+    "B",
+    "C"
+  ],
+  "status": "simulation_preview_only",
+  "production_export_allowed": false,
+  "warnings": [
+    "PREVIEW NUMAI: profilul demonstrativ nu este calificat pentru producție.",
+    "Verifică geometria arcelor, ciclurile, codurile G/M, registrele, cinematica, sculele, prinderea și postprocesorul OEM pe utilajul exact."
+  ]
+}

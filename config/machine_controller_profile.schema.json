@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DartAi Machine Controller Profile",
+  "type": "object",
+  "required": [
+    "id",
+    "technology",
+    "manufacturer",
+    "machine_model",
+    "controller",
+    "controller_version",
+    "units",
+    "axes",
+    "kinematics",
+    "postprocessor_id"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "technology": {
+      "enum": [
+        "turning",
+        "milling",
+        "mill_turn",
+        "router",
+        "laser",
+        "plasma",
+        "oxy_fuel",
+        "waterjet",
+        "wire_edm",
+        "sinker_edm",
+        "additive_fdm",
+        "additive_resin",
+        "additive_metal",
+        "robotic_machining"
+      ]
+    },
+    "manufacturer": {
+      "type": "string"
+    },
+    "machine_model": {
+      "type": "string"
+    },
+    "controller": {
+      "type": "string"
+    },
+    "controller_version": {
+      "type": "string"
+    },
+    "units": {
+      "enum": [
+        "mm",
+        "inch"
+      ]
+    },
+    "axes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[XYZABCUVW]$"
+      },
+      "uniqueItems": true
+    },
+    "kinematics": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "rotary_axes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tcp_enabled": {
+          "type": "boolean"
+        }
+      }
+    },
+    "postprocessor_id": {
+      "type": "string"
+    },
+    "options": {
+      "type": "object"
+    },
+    "tooling": {
+      "type": "array"
+    },
+    "machine_limits": {
+      "type": "object"
+    },
+    "provenance": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DartAi Machine Discovery Profile",
+  "type": "object",
+  "required": ["id", "manufacturer", "model", "technology", "controller", "axes", "support_status", "needs_exact_options"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "manufacturer": {"type": "string"},
+    "model": {"type": "string"},
+    "technology": {"type": "array", "items": {"type": "string"}},
+    "controller": {"type": "string"},
+    "axes": {"type": "array", "items": {"type": "string"}},
+    "support_status": {"enum": ["integrated_limited", "machine_specific", "adapter_required"]},
+    "needs_exact_options": {"const": true},
+    "source_url": {"type": ["string", "null"], "format": "uri"},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": true
+}

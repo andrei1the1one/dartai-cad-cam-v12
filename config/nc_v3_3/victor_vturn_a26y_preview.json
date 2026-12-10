@@ -1,0 +1,61 @@
+{
+  "profile_id": "DARTAI-VICTOR_VTURN_A26Y-V33-PREVIEW",
+  "machine_id": "victor_vturn_a26y",
+  "machine": "Victor Vturn A26Y",
+  "controller": "FANUC 0i-TF (software/options to confirm)",
+  "units": "mm",
+  "max_rpm": 5000,
+  "max_feed": 5000,
+  "work_offsets": [
+    "G54",
+    "G55",
+    "G56",
+    "G57",
+    "G58",
+    "G59"
+  ],
+  "axes": {
+    "X": {
+      "enabled": false,
+      "min": null,
+      "max": null,
+      "source_status": "disabled_until_exact_machine_travel_and_sign_verified"
+    },
+    "Y": {
+      "enabled": false,
+      "min": null,
+      "max": null,
+      "source_status": "disabled_until_exact_machine_travel_and_sign_verified"
+    },
+    "Z": {
+      "enabled": false,
+      "min": null,
+      "max": null,
+      "source_status": "disabled_until_exact_machine_travel_and_sign_verified"
+    },
+    "C": {
+      "enabled": false,
+      "min": null,
+      "max": null,
+      "source_status": "disabled_until_exact_machine_travel_and_sign_verified"
+    }
+  },
+  "startup_blocks": [
+    "G21 G18 G40 G80 G99",
+    "G90"
+  ],
+  "code_map": {
+    "rapid": "G00",
+    "linear": "G01",
+    "spindle_cw": "M03",
+    "spindle_stop": "M05",
+    "coolant_on": "M08",
+    "coolant_off": "M09",
+    "program_end": "M30"
+  },
+  "qualification": {
+    "production_release": false,
+    "evidence": [],
+    "reason": "Preview-only; exact OEM manual, machine serial/options, axis limits and controller mapping not yet verified."
+  }
+}

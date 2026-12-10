@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "catalog_name": "DartAi Machine Starter Catalog",
+  "catalog_policy": "Machine/controller family discovery records are not machine definitions and do not authorize NC output. Capture exact serial/configuration, options, kinematics, limits and post version.",
+  "machines": [
+    {
+      "id": "haas_st20y",
+      "manufacturer": "Haas",
+      "model": "ST-20Y",
+      "technology": [
+        "turning",
+        "mill_turn"
+      ],
+      "controller": "Haas NGC",
+      "support_status": "machine_specific",
+      "axes": [
+        "X",
+        "Z",
+        "Y",
+        "C"
+      ],
+      "needs_exact_options": true,
+      "source_url": "https://www.haascnc.com/machines/lathes/st/models/st-20y.html",
+      "notes": "Starter profile only; verify year, control generation, sub-spindle, live tooling, tooling system, M-codes and machine parameters."
+    },
+    {
+      "id": "haas_ds30y",
+      "manufacturer": "Haas",
+      "model": "DS-30Y",
+      "technology": [
+        "turning",
+        "mill_turn"
+      ],
+      "controller": "Haas NGC",
+      "support_status": "integrated_limited",
+      "axes": [
+        "X",
+        "Z",
+        "Y",
+        "C"
+      ],
+      "needs_exact_options": true,
+      "source_url": "https://www.haascnc.com/",
+      "notes": "Inherited emitter supports documented X/Z subset only; not a machine-validated post."
+    },
+    {
+      "id": "victor_a26y",
+      "manufacturer": "Victor",
+      "model": "Vturn A26Y",
+      "technology": [
+        "turning",
+        "mill_turn"
+      ],
+      "controller": "Fanuc 0i-TF",
+      "support_status": "integrated_limited",
+      "axes": [
+        "X",
+        "Z",
+        "Y",
+        "C"
+      ],
+      "needs_exact_options": true,
+      "source_url": "https://www.victor-taiwan.com/",
+      "notes": "Inherited emitter supports documented X/Z subset only; confirm user machine configuration."
+    },
+    {
+      "id": "fanuc_0i_tf",
+      "manufacturer": "Fanuc",
+      "model": "0i-TF",
+      "technology": [
+        "turning"
+      ],
+      "controller": "Fanuc 0i-TF",
+      "axes": [
+        "X",
+        "Z"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.fanuc.eu/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "fanuc_0i_mf",
+      "manufacturer": "Fanuc",
+      "model": "0i-MF",
+      "technology": [
+        "milling"
+      ],
+      "controller": "Fanuc 0i-MF",
+      "axes": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.fanuc.eu/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "fanuc_31i",
+      "manufacturer": "Fanuc",
+      "model": "31i-B",
+      "technology": [
+        "milling"
+      ],
+      "controller": "Fanuc 31i",
+      "axes": [
+        "X",
+        "Y",
+        "Z",
+        "A",
+        "B"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.fanuc.eu/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "siemens_828d",
+      "manufacturer": "Siemens",
+      "model": "SINUMERIK 828D",
+      "technology": [
+        "turning",
+        "milling"
+      ],
+      "controller": "SINUMERIK 828D",
+      "axes": [
+        "X",
+        "Y",
+        "Z",
+        "C"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.siemens.com/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "siemens_840d",
+      "manufacturer": "Siemens",
+      "model": "SINUMERIK 840D sl/ONE",
+      "technology": [
+        "turning",
+        "milling"
+      ],
+      "controller": "SINUMERIK 840D",
+      "axes": [
+        "X",
+        "Y",
+        "Z",
+        "A",
+        "B",
+        "C"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.siemens.com/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "heidenhain_tnc640",
+      "manufacturer": "HEIDENHAIN",
+      "model": "TNC 640",
+      "technology": [
+        "milling"
+      ],
+      "controller": "TNC 640",
+      "axes": [
+        "X",
+        "Y",
+        "Z",
+        "A",
+        "B",
+        "C"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.heidenhain.com/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "mazak_qt",
+      "manufacturer": "Mazak",
+      "model": "Quick Turn",
+      "technology": [
+        "turning"
+      ],
+      "controller": "MAZATROL/EIA",
+      "axes": [
+        "X/Z/C/Y"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.mazak.com/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "okuma_osp",
+      "manufacturer": "Okuma",
+      "model": "OSP-P series",
+      "technology": [
+        "turning",
+        "milling"
+      ],
+      "controller": "OSP-P",
+      "axes": [
+        "X/Y/Z/C"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.okuma.com/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "mitsubishi_m80",
+      "manufacturer": "Mitsubishi",
+      "model": "M80/M800",
+      "technology": [
+        "turning",
+        "milling"
+      ],
+      "controller": "M80/M800",
+      "axes": [
+        "X/Y/Z"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.mitsubishielectric.com/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "linuxcnc",
+      "manufacturer": "LinuxCNC",
+      "model": "Configured machine",
+      "technology": [
+        "milling",
+        "turning",
+        "router",
+        "plasma"
+      ],
+      "controller": "LinuxCNC",
+      "axes": [
+        "configured"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://linuxcnc.org/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "grbl",
+      "manufacturer": "Open source",
+      "model": "GRBL 1.1",
+      "technology": [
+        "router",
+        "laser"
+      ],
+      "controller": "GRBL",
+      "axes": [
+        "X/Y/Z"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://github.com/gnea/grbl",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "grblhal",
+      "manufacturer": "Open source",
+      "model": "grblHAL",
+      "technology": [
+        "milling",
+        "router",
+        "laser"
+      ],
+      "controller": "grblHAL",
+      "axes": [
+        "configured"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://github.com/grblHAL",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "marlin",
+      "manufacturer": "Open source",
+      "model": "Marlin",
+      "technology": [
+        "FDM"
+      ],
+      "controller": "Marlin",
+      "axes": [
+        "X/Y/Z/E"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://github.com/MarlinFirmware/Marlin",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "klipper",
+      "manufacturer": "Open source",
+      "model": "Klipper",
+      "technology": [
+        "FDM"
+      ],
+      "controller": "Klipper",
+      "axes": [
+        "configured"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.klipper3d.org/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "ruida",
+      "manufacturer": "Ruida",
+      "model": "RDC6445 family",
+      "technology": [
+        "laser"
+      ],
+      "controller": "Ruida",
+      "axes": [
+        "X/Y/Z"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.ruidacontroller.com/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "lightburn_grbl",
+      "manufacturer": "LightBurn ecosystem",
+      "model": "GRBL-compatible laser",
+      "technology": [
+        "laser"
+      ],
+      "controller": "GRBL",
+      "axes": [
+        "X/Y"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://lightburnsoftware.com/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "sodick_wire",
+      "manufacturer": "Sodick",
+      "model": "Wire EDM family",
+      "technology": [
+        "wire_edm"
+      ],
+      "controller": "Sodick control",
+      "axes": [
+        "machine-specific"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.sodick.com/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "agie_wire",
+      "manufacturer": "AgieCharmilles",
+      "model": "CUT series",
+      "technology": [
+        "wire_edm"
+      ],
+      "controller": "AC control",
+      "axes": [
+        "machine-specific"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.gfms.com/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "abb_robot",
+      "manufacturer": "ABB",
+      "model": "Industrial robot",
+      "technology": [
+        "robotics"
+      ],
+      "controller": "RAPID",
+      "axes": [
+        "J1-J6"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://new.abb.com/products/robotics",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "kuka_robot",
+      "manufacturer": "KUKA",
+      "model": "Industrial robot",
+      "technology": [
+        "robotics"
+      ],
+      "controller": "KRL",
+      "axes": [
+        "A1-A6"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.kuka.com/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "fanuc_robot",
+      "manufacturer": "FANUC",
+      "model": "Industrial robot",
+      "technology": [
+        "robotics"
+      ],
+      "controller": "TP/LS",
+      "axes": [
+        "J1-J6"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.fanuc.eu/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    },
+    {
+      "id": "yaskawa_robot",
+      "manufacturer": "Yaskawa",
+      "model": "Industrial robot",
+      "technology": [
+        "robotics"
+      ],
+      "controller": "INFORM",
+      "axes": [
+        "S/L/U/R/B/T"
+      ],
+      "support_status": "adapter_required",
+      "needs_exact_options": true,
+      "source_url": "https://www.yaskawa.eu.com/",
+      "notes": "Discovery profile only. Must be completed with exact machine series, firmware/options, kinematics, limits, M-codes, tooling and validated postprocessor before NC output."
+    }
+  ]
+}

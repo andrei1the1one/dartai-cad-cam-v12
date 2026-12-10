@@ -1,0 +1,7 @@
+Example excerpt — illustrative test fixture, not an OEM document.
+Machine model: ST-20Y
+Controller: HAAS NGC
+Y axis travel: 100 mm
+X axis travel: 200 mm
+Z axis travel: 500 mm
+Technology: turning with live tooling

@@ -1,0 +1,18 @@
+{
+  "machine": "Profil demonstrativ CNC multi-ax\u0103 (nu reprezint\u0103 un model OEM)",
+  "controller": "ISO/FANUC-style demo mapping \u2014 requires machine-specific validation",
+  "enabled_axes": [
+    "X",
+    "Y",
+    "Z",
+    "A",
+    "B",
+    "C"
+  ],
+  "status": "simulation_preview_only",
+  "production_export_allowed": false,
+  "warnings": [
+    "Profil demonstrativ/necalificat: programul este doar PREVIEW. Nu \u00eel executa pe utilaj.",
+    "Verific\u0103 manual codurile G/M, limitele, sculele, originea, prinderea \u0219i simularea pe utilajul exact."
+  ]
+}

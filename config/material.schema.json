@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DartAi Material Record",
+  "type": "object",
+  "required": ["id", "name", "group", "standards", "forms", "cutting_data_status", "requires_grade_confirmation"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "name": {"type": "string", "minLength": 1},
+    "group": {"type": "string"},
+    "standards": {"type": "string"},
+    "forms": {"type": "array", "items": {"type": "string"}},
+    "notes": {"type": "string"},
+    "source_url": {"type": ["string", "null"], "format": "uri"},
+    "source_type": {"type": "string"},
+    "source_status": {"type": "string"},
+    "cutting_data_status": {"const": "not_provided"},
+    "requires_grade_confirmation": {"type": "boolean"}
+  },
+  "additionalProperties": true
+}

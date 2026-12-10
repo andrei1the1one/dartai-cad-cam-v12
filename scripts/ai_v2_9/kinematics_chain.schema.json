@@ -1,0 +1,11 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"DartAi Kinematics Chain v2.9",
+  "type":"object",
+  "required":["machine_profile_id","units","frames","joints"],
+  "properties":{
+    "machine_profile_id":{"type":"string"},"units":{"enum":["mm","inch"]},
+    "frames":{"type":"array","items":{"type":"object","required":["id","parent"],"properties":{"id":{"type":"string"},"parent":{"type":["string","null"]},"translation_mm":{"type":"array","items":{"type":"number"},"minItems":3,"maxItems":3},"rotation_deg":{"type":"array","items":{"type":"number"},"minItems":3,"maxItems":3}}}},
+    "joints":{"type":"array","items":{"type":"object","required":["axis","kind","limits","frame_id"],"properties":{"axis":{"type":"string"},"kind":{"enum":["linear","rotary"]},"limits":{"type":"object","required":["min","max"],"properties":{"min":{"type":"number"},"max":{"type":"number"}}},"frame_id":{"type":"string"},"evidence_ref":{"type":"string"}}}}
+  }
+}

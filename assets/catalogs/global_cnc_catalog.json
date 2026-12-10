@@ -1,0 +1,3620 @@
+{
+  "schema_version": 3,
+  "release": "2.2.0-stage2",
+  "counts": {
+    "manufacturers": 29,
+    "families": 37,
+    "models": 26,
+    "variants": 8,
+    "controllers": 49,
+    "axes": 16,
+    "sources": 16,
+    "evidence": 46
+  },
+  "manufacturers": [
+    {
+      "id": "bridgeport",
+      "name": "Bridgeport",
+      "country_code": "US",
+      "website_url": "https://www.hardinge.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "citizen",
+      "name": "Citizen Machinery",
+      "country_code": "JP",
+      "website_url": "https://www.citizenmachinery.co.jp/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "dmg_mori",
+      "name": "DMG MORI",
+      "country_code": "DE",
+      "website_url": "https://www.dmgmori.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "dn_solutions",
+      "name": "DN Solutions",
+      "country_code": "KR",
+      "website_url": "https://www.dn-solutions.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "fanuc",
+      "name": "FANUC",
+      "country_code": "JP",
+      "website_url": "https://www.fanuc.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "gildemeister",
+      "name": "GILDEMEISTER",
+      "country_code": "DE",
+      "website_url": "https://www.dmgmori.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "heidenhain",
+      "name": "HEIDENHAIN",
+      "country_code": "DE",
+      "website_url": "https://www.heidenhain.com",
+      "status": "verified",
+      "verification_status": "oem_identity_known"
+    },
+    {
+      "id": "haas",
+      "name": "Haas Automation",
+      "country_code": "US",
+      "website_url": "https://www.haascnc.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "hardinge",
+      "name": "Hardinge",
+      "country_code": "US",
+      "website_url": "https://www.hardinge.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "hermle",
+      "name": "Hermle",
+      "country_code": "DE",
+      "website_url": "https://www.hermle.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "hurco",
+      "name": "Hurco",
+      "country_code": "US",
+      "website_url": "https://www.hurco.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "hyundai_wia",
+      "name": "Hyundai WIA",
+      "country_code": "KR",
+      "website_url": "https://www.hyundai-wia.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "index",
+      "name": "INDEX",
+      "country_code": "DE",
+      "website_url": "https://www.index-group.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "jtek",
+      "name": "JTEKT",
+      "country_code": "JP",
+      "website_url": "https://www.jtekt.co.jp/e/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "kafo",
+      "name": "KAFO",
+      "country_code": "TW",
+      "website_url": "https://www.kafo.com.tw/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "makino",
+      "name": "Makino",
+      "country_code": "JP",
+      "website_url": "https://www.makino.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "matsuura",
+      "name": "Matsuura",
+      "country_code": "JP",
+      "website_url": "https://www.matsuura.co.jp/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "mitsubishi_electric",
+      "name": "Mitsubishi Electric",
+      "country_code": "JP",
+      "website_url": "https://www.mitsubishielectric.com",
+      "status": "verified",
+      "verification_status": "oem_identity_known"
+    },
+    {
+      "id": "mori_seiki",
+      "name": "Mori Seiki legacy",
+      "country_code": "JP",
+      "website_url": "https://www.dmgmori.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "okuma",
+      "name": "Okuma",
+      "country_code": "JP",
+      "website_url": "https://www.okuma.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "schaublin",
+      "name": "Schaublin",
+      "country_code": "CH",
+      "website_url": "https://www.schaublin.ch/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "siemens",
+      "name": "Siemens",
+      "country_code": "DE",
+      "website_url": "https://www.siemens.com",
+      "status": "verified",
+      "verification_status": "oem_identity_known"
+    },
+    {
+      "id": "star_micronics",
+      "name": "Star Micronics",
+      "country_code": "JP",
+      "website_url": "https://www.star-m.jp/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "syntec",
+      "name": "Syntec",
+      "country_code": "TW",
+      "website_url": "https://www.syntecclub.com",
+      "status": "verified",
+      "verification_status": "oem_identity_known"
+    },
+    {
+      "id": "takumi",
+      "name": "Takumi",
+      "country_code": "TW",
+      "website_url": "https://www.takumi.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "tornos",
+      "name": "Tornos",
+      "country_code": "CH",
+      "website_url": "https://www.tornos.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "victor",
+      "name": "Victor Taichung",
+      "country_code": "TW",
+      "website_url": "https://www.victor-taiwan.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "weingartner",
+      "name": "Weingärtner",
+      "country_code": "AT",
+      "website_url": "https://www.weingartner.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "mazak",
+      "name": "Yamazaki Mazak",
+      "country_code": "JP",
+      "website_url": "https://www.mazak.com/",
+      "status": "candidate",
+      "verification_status": "needs_primary_source_review"
+    }
+  ],
+  "families": [
+    {
+      "id": "haas_st",
+      "manufacturer_id": "haas",
+      "family_name": "ST",
+      "primary_technology": "turning",
+      "machine_class": "CNC lathe",
+      "official_family_url": "https://www.haascnc.com/machines/lathes/st.html",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate; verify model generations and options"
+    },
+    {
+      "id": "haas_ds",
+      "manufacturer_id": "haas",
+      "family_name": "DS",
+      "primary_technology": "turning",
+      "machine_class": "CNC dual-spindle lathe",
+      "official_family_url": "https://www.haascnc.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate; verify exact variants"
+    },
+    {
+      "id": "haas_vf",
+      "manufacturer_id": "haas",
+      "family_name": "VF",
+      "primary_technology": "milling",
+      "machine_class": "vertical machining center",
+      "official_family_url": "https://www.haascnc.com/machines/vertical-mills/vf-series.html",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "haas_umc",
+      "manufacturer_id": "haas",
+      "family_name": "UMC",
+      "primary_technology": "milling",
+      "machine_class": "5-axis machining center",
+      "official_family_url": "https://www.haascnc.com/machines/vertical-mills/universal-machine.html",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "haas_vf_umc",
+      "manufacturer_id": "haas",
+      "family_name": "VR",
+      "primary_technology": "milling",
+      "machine_class": "5-axis machining center",
+      "official_family_url": "https://www.haascnc.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Verify exact series nomenclature"
+    },
+    {
+      "id": "mazak_qt",
+      "manufacturer_id": "mazak",
+      "family_name": "QUICK TURN",
+      "primary_technology": "turning",
+      "machine_class": "CNC turning center",
+      "official_family_url": "https://www.mazak.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "mazak_integrex",
+      "manufacturer_id": "mazak",
+      "family_name": "INTEGREX",
+      "primary_technology": "mill_turn",
+      "machine_class": "multitasking mill-turn",
+      "official_family_url": "https://www.mazak.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "mazak_vcn",
+      "manufacturer_id": "mazak",
+      "family_name": "VCN",
+      "primary_technology": "milling",
+      "machine_class": "vertical machining center",
+      "official_family_url": "https://www.mazak.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "mazak_variaxis",
+      "manufacturer_id": "mazak",
+      "family_name": "VARIAXIS",
+      "primary_technology": "milling",
+      "machine_class": "5-axis machining center",
+      "official_family_url": "https://www.mazak.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "dmg_nlx",
+      "manufacturer_id": "dmg_mori",
+      "family_name": "NLX",
+      "primary_technology": "turning",
+      "machine_class": "CNC turning center",
+      "official_family_url": "https://www.dmgmori.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "dmg_ctx",
+      "manufacturer_id": "dmg_mori",
+      "family_name": "CTX",
+      "primary_technology": "turning",
+      "machine_class": "CNC turning center",
+      "official_family_url": "https://www.dmgmori.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "dmg_dmu",
+      "manufacturer_id": "dmg_mori",
+      "family_name": "DMU",
+      "primary_technology": "milling",
+      "machine_class": "5-axis machining center",
+      "official_family_url": "https://www.dmgmori.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "dmg_cmx",
+      "manufacturer_id": "dmg_mori",
+      "family_name": "CMX",
+      "primary_technology": "milling",
+      "machine_class": "machining center",
+      "official_family_url": "https://www.dmgmori.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "okuma_lb",
+      "manufacturer_id": "okuma",
+      "family_name": "LB",
+      "primary_technology": "turning",
+      "machine_class": "CNC lathe",
+      "official_family_url": "https://www.okuma.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "okuma_genos_l",
+      "manufacturer_id": "okuma",
+      "family_name": "GENOS L",
+      "primary_technology": "turning",
+      "machine_class": "CNC lathe",
+      "official_family_url": "https://www.okuma.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "okuma_genos_m",
+      "manufacturer_id": "okuma",
+      "family_name": "GENOS M",
+      "primary_technology": "milling",
+      "machine_class": "machining center",
+      "official_family_url": "https://www.okuma.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "okuma_mu",
+      "manufacturer_id": "okuma",
+      "family_name": "MU",
+      "primary_technology": "mill_turn",
+      "machine_class": "multitasking machine",
+      "official_family_url": "https://www.okuma.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "dn_puma",
+      "manufacturer_id": "dn_solutions",
+      "family_name": "PUMA",
+      "primary_technology": "turning",
+      "machine_class": "CNC turning center",
+      "official_family_url": "https://www.dn-solutions.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "dn_lynx",
+      "manufacturer_id": "dn_solutions",
+      "family_name": "LYNX",
+      "primary_technology": "turning",
+      "machine_class": "CNC lathe",
+      "official_family_url": "https://www.dn-solutions.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "dn_dnm",
+      "manufacturer_id": "dn_solutions",
+      "family_name": "DNM",
+      "primary_technology": "milling",
+      "machine_class": "vertical machining center",
+      "official_family_url": "https://www.dn-solutions.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "dn_dvf",
+      "manufacturer_id": "dn_solutions",
+      "family_name": "DVF",
+      "primary_technology": "milling",
+      "machine_class": "5-axis machining center",
+      "official_family_url": "https://www.dn-solutions.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "victor_vturn",
+      "manufacturer_id": "victor",
+      "family_name": "Vturn",
+      "primary_technology": "turning",
+      "machine_class": "CNC lathe",
+      "official_family_url": "https://www.victor-taiwan.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Includes A26Y candidate; verify model variants"
+    },
+    {
+      "id": "victor_vcenter",
+      "manufacturer_id": "victor",
+      "family_name": "Vcenter",
+      "primary_technology": "milling",
+      "machine_class": "vertical machining center",
+      "official_family_url": "https://www.victor-taiwan.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "makino_a",
+      "manufacturer_id": "makino",
+      "family_name": "a",
+      "primary_technology": "milling",
+      "machine_class": "horizontal machining center",
+      "official_family_url": "https://www.makino.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "hermle_c",
+      "manufacturer_id": "hermle",
+      "family_name": "C",
+      "primary_technology": "milling",
+      "machine_class": "5-axis machining center",
+      "official_family_url": "https://www.hermle.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "matsuura_mx",
+      "manufacturer_id": "matsuura",
+      "family_name": "MX",
+      "primary_technology": "milling",
+      "machine_class": "5-axis machining center",
+      "official_family_url": "https://www.matsuura.co.jp/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "hyundai_l",
+      "manufacturer_id": "hyundai_wia",
+      "family_name": "L",
+      "primary_technology": "turning",
+      "machine_class": "CNC lathe",
+      "official_family_url": "https://www.hyundai-wia.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "hyundai_f",
+      "manufacturer_id": "hyundai_wia",
+      "family_name": "F",
+      "primary_technology": "milling",
+      "machine_class": "vertical machining center",
+      "official_family_url": "https://www.hyundai-wia.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "citizen_cincom",
+      "manufacturer_id": "citizen",
+      "family_name": "CINCOM",
+      "primary_technology": "swiss_turning",
+      "machine_class": "Swiss-type CNC lathe",
+      "official_family_url": "https://www.citizenmachinery.co.jp/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "citizen_miyano",
+      "manufacturer_id": "citizen",
+      "family_name": "MIYANO",
+      "primary_technology": "turning",
+      "machine_class": "CNC lathe",
+      "official_family_url": "https://www.citizenmachinery.co.jp/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "star_sb",
+      "manufacturer_id": "star_micronics",
+      "family_name": "SB",
+      "primary_technology": "swiss_turning",
+      "machine_class": "Swiss-type CNC lathe",
+      "official_family_url": "https://www.star-m.jp/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "star_swiss",
+      "manufacturer_id": "star_micronics",
+      "family_name": "SW",
+      "primary_technology": "swiss_turning",
+      "machine_class": "Swiss-type CNC lathe",
+      "official_family_url": "https://www.star-m.jp/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "tornos_deco",
+      "manufacturer_id": "tornos",
+      "family_name": "DECO",
+      "primary_technology": "swiss_turning",
+      "machine_class": "Swiss-type CNC lathe",
+      "official_family_url": "https://www.tornos.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "index_g",
+      "manufacturer_id": "index",
+      "family_name": "G",
+      "primary_technology": "turning",
+      "machine_class": "CNC turning center",
+      "official_family_url": "https://www.index-group.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "index_c",
+      "manufacturer_id": "index",
+      "family_name": "C",
+      "primary_technology": "mill_turn",
+      "machine_class": "multitasking turning center",
+      "official_family_url": "https://www.index-group.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "hardinge_gt",
+      "manufacturer_id": "hardinge",
+      "family_name": "GT",
+      "primary_technology": "turning",
+      "machine_class": "CNC lathe",
+      "official_family_url": "https://www.hardinge.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    },
+    {
+      "id": "hurco_vm",
+      "manufacturer_id": "hurco",
+      "family_name": "VM",
+      "primary_technology": "milling",
+      "machine_class": "vertical machining center",
+      "official_family_url": "https://www.hurco.com/",
+      "verification_status": "needs_primary_source_review",
+      "notes": "Family candidate"
+    }
+  ],
+  "models": [
+    {
+      "id": "haas_st20y",
+      "family_id": "haas_st",
+      "model_name": "ST-20Y",
+      "generation_label": "current_redesign_specification; production-year range unconfirmed",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.haascnc.com/machines/lathes/st/models/st-20y.html",
+      "verification_status": "partially_documented",
+      "family": {
+        "id": "haas_st",
+        "manufacturer_id": "haas",
+        "family_name": "ST",
+        "primary_technology": "turning",
+        "machine_class": "CNC lathe",
+        "official_family_url": "https://www.haascnc.com/machines/lathes/st.html",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate; verify model generations and options"
+      },
+      "manufacturer": {
+        "id": "haas",
+        "name": "Haas Automation",
+        "country_code": "US",
+        "website_url": "https://www.haascnc.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [
+        {
+          "id": "variant_haas_st20y_unknown",
+          "model_id": "haas_st20y",
+          "variant_name": "configuration unknown",
+          "serial_range": null,
+          "market_region": null,
+          "configuration_status": "partially_documented",
+          "controller_id": null,
+          "axis_configuration": "X,Y,Z,C (standard Y-axis turning-centre feature set; confirm exact machine generation)",
+          "spindle_configuration": "main spindle A2-6; optional sub-spindle package exists on current redesign; exact installed package unknown",
+          "turret_configuration": "12-station BMT65",
+          "live_tooling": 1,
+          "sub_spindle": null,
+          "tooling_system": "BMT65",
+          "source_id": "src_haas_st20y_current",
+          "notes": "OEM current redesign specification recorded as model-level baseline, not a physical machine verification. Sub-spindle is optional and incompatible with tailstock option per OEM page; NULL means installation not confirmed. Haas control family is identified but exact control/software generation is not verified. Haas control is listed by OEM, but exact software/control generation is not specified; controller_id intentionally left NULL.",
+          "axes": [],
+          "options": {},
+          "limits": {
+            "x_travel_mm": 213,
+            "y_travel_mm": {
+              "min": -51,
+              "max": 51
+            },
+            "z_travel_mm": 572,
+            "main_spindle_max_rpm": 4000,
+            "main_spindle_power_kw": 14.9,
+            "bar_capacity_mm": 63.5,
+            "max_cut_diameter_mm_bmt65": 298,
+            "max_cut_length_mm": 572
+          },
+          "kinematics": {},
+          "controller": null
+        },
+        {
+          "id": "variant_haas_st20y_current_standard",
+          "model_id": "haas_st20y",
+          "variant_name": "current redesign - standard spindle configuration",
+          "serial_range": null,
+          "market_region": null,
+          "configuration_status": "documented",
+          "controller_id": null,
+          "axis_configuration": "X,Y,Z,C",
+          "spindle_configuration": "main spindle A2-6; 4000 rpm; 20 hp / 14.9 kW",
+          "turret_configuration": "12-station BMT65",
+          "live_tooling": 1,
+          "sub_spindle": 0,
+          "tooling_system": "BMT65",
+          "source_id": "src_haas_st20y_current",
+          "notes": "OEM standard configuration baseline. Actual control software revision and machine serial range remain unverified. Haas control is listed by OEM, but exact software/control generation is not specified; controller_id intentionally left NULL.",
+          "axes": [
+            {
+              "variant_id": "variant_haas_st20y_current_standard",
+              "axis_name": "X",
+              "axis_role": "linear",
+              "travel_min": 0.0,
+              "travel_max": 213.0,
+              "unit": "mm",
+              "direction": null
+            },
+            {
+              "variant_id": "variant_haas_st20y_current_standard",
+              "axis_name": "Y",
+              "axis_role": "linear",
+              "travel_min": -51.0,
+              "travel_max": 51.0,
+              "unit": "mm",
+              "direction": null
+            },
+            {
+              "variant_id": "variant_haas_st20y_current_standard",
+              "axis_name": "Z",
+              "axis_role": "linear",
+              "travel_min": 0.0,
+              "travel_max": 572.0,
+              "unit": "mm",
+              "direction": null
+            },
+            {
+              "variant_id": "variant_haas_st20y_current_standard",
+              "axis_name": "C",
+              "axis_role": "rotary",
+              "travel_min": null,
+              "travel_max": null,
+              "unit": "mm",
+              "direction": null
+            }
+          ],
+          "options": {},
+          "limits": {
+            "x_travel_mm": 213,
+            "y_travel_mm": [
+              -51,
+              51
+            ],
+            "z_travel_mm": 572,
+            "main_spindle_max_rpm": 4000,
+            "bar_capacity_mm": 63.5,
+            "max_cut_diameter_mm_bmt65": 298,
+            "max_cut_length_mm": 572
+          },
+          "kinematics": {},
+          "controller": null
+        },
+        {
+          "id": "variant_haas_st20y_current_subspindle",
+          "model_id": "haas_st20y",
+          "variant_name": "current redesign - optional sub-spindle package",
+          "serial_range": null,
+          "market_region": null,
+          "configuration_status": "partially_documented",
+          "controller_id": null,
+          "axis_configuration": "X,Y,Z,C; optional B-axis sub-spindle motion",
+          "spindle_configuration": "main A2-6 plus optional synchronized A2-5 sub-spindle, 6000 rpm",
+          "turret_configuration": "12-station BMT65",
+          "live_tooling": 1,
+          "sub_spindle": 1,
+          "tooling_system": "BMT65",
+          "source_id": "src_haas_st20y_current",
+          "notes": "Optional package. OEM states sub-spindle option is not compatible with tailstock option. Exact machine must be checked against build sheet. Haas control is listed by OEM, but exact software/control generation is not specified; controller_id intentionally left NULL.",
+          "axes": [
+            {
+              "variant_id": "variant_haas_st20y_current_subspindle",
+              "axis_name": "X",
+              "axis_role": "linear",
+              "travel_min": 0.0,
+              "travel_max": 213.0,
+              "unit": "mm",
+              "direction": null
+            },
+            {
+              "variant_id": "variant_haas_st20y_current_subspindle",
+              "axis_name": "Y",
+              "axis_role": "linear",
+              "travel_min": -51.0,
+              "travel_max": 51.0,
+              "unit": "mm",
+              "direction": null
+            },
+            {
+              "variant_id": "variant_haas_st20y_current_subspindle",
+              "axis_name": "Z",
+              "axis_role": "linear",
+              "travel_min": 0.0,
+              "travel_max": 572.0,
+              "unit": "mm",
+              "direction": null
+            },
+            {
+              "variant_id": "variant_haas_st20y_current_subspindle",
+              "axis_name": "C",
+              "axis_role": "rotary",
+              "travel_min": null,
+              "travel_max": null,
+              "unit": "mm",
+              "direction": null
+            },
+            {
+              "variant_id": "variant_haas_st20y_current_subspindle",
+              "axis_name": "B",
+              "axis_role": "linear",
+              "travel_min": null,
+              "travel_max": null,
+              "unit": "mm",
+              "direction": null
+            }
+          ],
+          "options": {},
+          "limits": {
+            "x_travel_mm": 213,
+            "y_travel_mm": [
+              -51,
+              51
+            ],
+            "z_travel_mm": 572,
+            "main_spindle_max_rpm": 4000,
+            "sub_spindle_max_rpm": 6000,
+            "sub_spindle_chuck_mm": 135,
+            "sub_spindle_sync_max_rpm": 4800
+          },
+          "kinematics": {},
+          "controller": null
+        }
+      ],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "haas_ds30y",
+      "family_id": "haas_ds",
+      "model_name": "DS-30Y",
+      "generation_label": "DS-30Y OEM web specification; production-year range unconfirmed",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.haascnc.com/",
+      "verification_status": "partially_documented",
+      "family": {
+        "id": "haas_ds",
+        "manufacturer_id": "haas",
+        "family_name": "DS",
+        "primary_technology": "turning",
+        "machine_class": "CNC dual-spindle lathe",
+        "official_family_url": "https://www.haascnc.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate; verify exact variants"
+      },
+      "manufacturer": {
+        "id": "haas",
+        "name": "Haas Automation",
+        "country_code": "US",
+        "website_url": "https://www.haascnc.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [
+        {
+          "id": "variant_haas_ds30y_unknown",
+          "model_id": "haas_ds30y",
+          "variant_name": "configuration unknown",
+          "serial_range": null,
+          "market_region": null,
+          "configuration_status": "partially_documented",
+          "controller_id": null,
+          "axis_configuration": "X,Y,Z; exact installed options not confirmed",
+          "spindle_configuration": "dual-spindle turning center; exact spindle options/serial generation not confirmed",
+          "turret_configuration": "OEM family supports BMT65 configurations; exact turret unknown",
+          "live_tooling": null,
+          "sub_spindle": 1,
+          "tooling_system": null,
+          "source_id": "src_haas_ds30y",
+          "notes": "Model-level DS-30Y data: OEM identifies dual-spindle Y-axis lathe; X/Y/Z travels are listed. This is not yet a verified physical-machine profile. Confirm serial number, control generation, C-axis details, chuck/spindle options, turret and installed accessories.",
+          "axes": [],
+          "options": {},
+          "limits": {},
+          "kinematics": {},
+          "controller": null
+        }
+      ],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "haas_vf2",
+      "family_id": "haas_vf",
+      "model_name": "VF-2",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.haascnc.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "haas_vf",
+        "manufacturer_id": "haas",
+        "family_name": "VF",
+        "primary_technology": "milling",
+        "machine_class": "vertical machining center",
+        "official_family_url": "https://www.haascnc.com/machines/vertical-mills/vf-series.html",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "haas",
+        "name": "Haas Automation",
+        "country_code": "US",
+        "website_url": "https://www.haascnc.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "haas_umc750",
+      "family_id": "haas_umc",
+      "model_name": "UMC-750",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.haascnc.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "haas_umc",
+        "manufacturer_id": "haas",
+        "family_name": "UMC",
+        "primary_technology": "milling",
+        "machine_class": "5-axis machining center",
+        "official_family_url": "https://www.haascnc.com/machines/vertical-mills/universal-machine.html",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "haas",
+        "name": "Haas Automation",
+        "country_code": "US",
+        "website_url": "https://www.haascnc.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "mazak_qt200",
+      "family_id": "mazak_qt",
+      "model_name": "QUICK TURN 200",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.mazak.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "mazak_qt",
+        "manufacturer_id": "mazak",
+        "family_name": "QUICK TURN",
+        "primary_technology": "turning",
+        "machine_class": "CNC turning center",
+        "official_family_url": "https://www.mazak.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "mazak",
+        "name": "Yamazaki Mazak",
+        "country_code": "JP",
+        "website_url": "https://www.mazak.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "mazak_integrex_i",
+      "family_id": "mazak_integrex",
+      "model_name": "INTEGREX i-series",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.mazak.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "mazak_integrex",
+        "manufacturer_id": "mazak",
+        "family_name": "INTEGREX",
+        "primary_technology": "mill_turn",
+        "machine_class": "multitasking mill-turn",
+        "official_family_url": "https://www.mazak.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "mazak",
+        "name": "Yamazaki Mazak",
+        "country_code": "JP",
+        "website_url": "https://www.mazak.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "dmg_nlx2500",
+      "family_id": "dmg_nlx",
+      "model_name": "NLX 2500",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.dmgmori.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "dmg_nlx",
+        "manufacturer_id": "dmg_mori",
+        "family_name": "NLX",
+        "primary_technology": "turning",
+        "machine_class": "CNC turning center",
+        "official_family_url": "https://www.dmgmori.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "dmg_mori",
+        "name": "DMG MORI",
+        "country_code": "DE",
+        "website_url": "https://www.dmgmori.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "dmg_dmu50",
+      "family_id": "dmg_dmu",
+      "model_name": "DMU 50",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.dmgmori.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "dmg_dmu",
+        "manufacturer_id": "dmg_mori",
+        "family_name": "DMU",
+        "primary_technology": "milling",
+        "machine_class": "5-axis machining center",
+        "official_family_url": "https://www.dmgmori.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "dmg_mori",
+        "name": "DMG MORI",
+        "country_code": "DE",
+        "website_url": "https://www.dmgmori.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "okuma_genos_l250",
+      "family_id": "okuma_genos_l",
+      "model_name": "GENOS L250",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.okuma.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "okuma_genos_l",
+        "manufacturer_id": "okuma",
+        "family_name": "GENOS L",
+        "primary_technology": "turning",
+        "machine_class": "CNC lathe",
+        "official_family_url": "https://www.okuma.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "okuma",
+        "name": "Okuma",
+        "country_code": "JP",
+        "website_url": "https://www.okuma.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "okuma_genos_m560",
+      "family_id": "okuma_genos_m",
+      "model_name": "GENOS M560",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.okuma.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "okuma_genos_m",
+        "manufacturer_id": "okuma",
+        "family_name": "GENOS M",
+        "primary_technology": "milling",
+        "machine_class": "machining center",
+        "official_family_url": "https://www.okuma.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "okuma",
+        "name": "Okuma",
+        "country_code": "JP",
+        "website_url": "https://www.okuma.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "dn_puma2600",
+      "family_id": "dn_puma",
+      "model_name": "PUMA 2600",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.dn-solutions.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "dn_puma",
+        "manufacturer_id": "dn_solutions",
+        "family_name": "PUMA",
+        "primary_technology": "turning",
+        "machine_class": "CNC turning center",
+        "official_family_url": "https://www.dn-solutions.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "dn_solutions",
+        "name": "DN Solutions",
+        "country_code": "KR",
+        "website_url": "https://www.dn-solutions.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "dn_dnm4500",
+      "family_id": "dn_dnm",
+      "model_name": "DNM 4500",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.dn-solutions.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "dn_dnm",
+        "manufacturer_id": "dn_solutions",
+        "family_name": "DNM",
+        "primary_technology": "milling",
+        "machine_class": "vertical machining center",
+        "official_family_url": "https://www.dn-solutions.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "dn_solutions",
+        "name": "DN Solutions",
+        "country_code": "KR",
+        "website_url": "https://www.dn-solutions.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "victor_a26y",
+      "family_id": "victor_vturn",
+      "model_name": "Vturn A26Y",
+      "generation_label": "legacy Vturn-A26 A-series brochure generation; year range unconfirmed",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.victor-taiwan.com/",
+      "verification_status": "partially_documented",
+      "family": {
+        "id": "victor_vturn",
+        "manufacturer_id": "victor",
+        "family_name": "Vturn",
+        "primary_technology": "turning",
+        "machine_class": "CNC lathe",
+        "official_family_url": "https://www.victor-taiwan.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Includes A26Y candidate; verify model variants"
+      },
+      "manufacturer": {
+        "id": "victor",
+        "name": "Victor Taichung",
+        "country_code": "TW",
+        "website_url": "https://www.victor-taiwan.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [
+        {
+          "id": "variant_victor_a26y_unknown",
+          "model_id": "victor_a26y",
+          "variant_name": "configuration unknown",
+          "serial_range": null,
+          "market_region": null,
+          "configuration_status": "partially_documented",
+          "controller_id": "fanuc_0i_tf",
+          "axis_configuration": "X,Z,Y,C (Y/C milling configuration supported by A26 YCV/YCM family; exact machine configuration unconfirmed)",
+          "spindle_configuration": "main spindle; no sub-spindle reported by user; confirm against nameplate and machine inspection",
+          "turret_configuration": "12-station; VDI or BMT milling-turret family variants",
+          "live_tooling": 1,
+          "sub_spindle": 0,
+          "tooling_system": "VDI or BMT; exact interface unknown",
+          "source_id": "src_victor_a26_brochure",
+          "notes": "User-reported machine profile: Y axis, driven tools, FANUC 0i-TF and no sub-spindle. OEM A26 brochure supports Y-axis variants, ±55 mm Y travel and VDI/BMT milling turret; exact subvariant and installed options must be matched to nameplate. Controller 0i-TF is user-reported, while brochure generation documents 0i-T; do not assume interchangeability.",
+          "axes": [],
+          "options": {},
+          "limits": {
+            "y_axis_travel_mm": {
+              "min": -55,
+              "max": 55,
+              "status": "brochure_family_specification_not_machine_verified"
+            }
+          },
+          "kinematics": {
+            "y_axis": "linear_y_milling_axis",
+            "c_axis": "spindle_orientation/interpolation_for_contour_milling",
+            "status": "family_level_only"
+          },
+          "controller": {
+            "id": "fanuc_0i_tf",
+            "manufacturer_id": null,
+            "controller_family": "FANUC",
+            "controller_model": "0i-TF",
+            "generation": "user-reported; machine nameplate pending",
+            "technology_scope": "turning",
+            "official_url": null,
+            "verification_status": "user_reported_unverified"
+          }
+        },
+        {
+          "id": "variant_victor_a26ycv_brochure",
+          "model_id": "victor_a26y",
+          "variant_name": "Vturn-A26YCV / Y-axis C-axis milling turret (brochure variant)",
+          "serial_range": null,
+          "market_region": null,
+          "configuration_status": "partially_documented",
+          "controller_id": "fanuc_0i_t",
+          "axis_configuration": "X,Z,Y,C",
+          "spindle_configuration": "main spindle; sub-spindle not indicated in YCV base designation",
+          "turret_configuration": "12-station VDI milling turret family",
+          "live_tooling": 1,
+          "sub_spindle": 0,
+          "tooling_system": "VDI",
+          "source_id": "src_victor_a26_brochure",
+          "notes": "OEM-branded brochure identifies A26 Y-axis milling variants; confirm 85/130 bed length, exact turret and serial range. FANUC 0i-T documented in brochure; user-reported 0i-TF may be later/different control generation.",
+          "axes": [
+            {
+              "variant_id": "variant_victor_a26ycv_brochure",
+              "axis_name": "X",
+              "axis_role": "linear",
+              "travel_min": null,
+              "travel_max": null,
+              "unit": "mm",
+              "direction": null
+            },
+            {
+              "variant_id": "variant_victor_a26ycv_brochure",
+              "axis_name": "Z",
+              "axis_role": "linear",
+              "travel_min": null,
+              "travel_max": null,
+              "unit": "mm",
+              "direction": null
+            },
+            {
+              "variant_id": "variant_victor_a26ycv_brochure",
+              "axis_name": "Y",
+              "axis_role": "linear",
+              "travel_min": -55.0,
+              "travel_max": 55.0,
+              "unit": "mm",
+              "direction": null
+            },
+            {
+              "variant_id": "variant_victor_a26ycv_brochure",
+              "axis_name": "C",
+              "axis_role": "rotary",
+              "travel_min": null,
+              "travel_max": null,
+              "unit": "mm",
+              "direction": null
+            }
+          ],
+          "options": {},
+          "limits": {
+            "y_axis_travel_mm": [
+              -55,
+              55
+            ],
+            "spindle_speed_rpm": 5000,
+            "z_axis_stroke_mm": 850,
+            "x_axis_stroke_mm": 260
+          },
+          "kinematics": {},
+          "controller": {
+            "id": "fanuc_0i_t",
+            "manufacturer_id": null,
+            "controller_family": "FANUC",
+            "controller_model": "0i-T",
+            "generation": "A-series brochure generation",
+            "technology_scope": "turning",
+            "official_url": null,
+            "verification_status": "partially_documented"
+          }
+        },
+        {
+          "id": "variant_victor_a26yscv_brochure",
+          "model_id": "victor_a26y",
+          "variant_name": "Vturn-A26YSCV / Y-axis + sub-spindle brochure variant",
+          "serial_range": null,
+          "market_region": null,
+          "configuration_status": "partially_documented",
+          "controller_id": "fanuc_0i_t",
+          "axis_configuration": "X,Z,Y,C; sub-spindle transfer axis",
+          "spindle_configuration": "main spindle plus synchronized sub-spindle; 6-inch sub-spindle chuck family spec",
+          "turret_configuration": "12-station VDI milling turret on sub-spindle family configuration",
+          "live_tooling": 1,
+          "sub_spindle": 1,
+          "tooling_system": "VDI",
+          "source_id": "src_victor_a26_brochure",
+          "notes": "Sub-spindle variant documented as a separate optional configuration. Not applicable to the user-reported machine unless nameplate/build sheet confirms YSCV.",
+          "axes": [],
+          "options": {},
+          "limits": {
+            "y_axis_travel_mm": [
+              -55,
+              55
+            ],
+            "sub_spindle_chuck_in": 6
+          },
+          "kinematics": {},
+          "controller": {
+            "id": "fanuc_0i_t",
+            "manufacturer_id": null,
+            "controller_family": "FANUC",
+            "controller_model": "0i-T",
+            "generation": "A-series brochure generation",
+            "technology_scope": "turning",
+            "official_url": null,
+            "verification_status": "partially_documented"
+          }
+        }
+      ],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "victor_vcenter",
+      "family_id": "victor_vcenter",
+      "model_name": "Vcenter series",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.victor-taiwan.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "victor_vcenter",
+        "manufacturer_id": "victor",
+        "family_name": "Vcenter",
+        "primary_technology": "milling",
+        "machine_class": "vertical machining center",
+        "official_family_url": "https://www.victor-taiwan.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "victor",
+        "name": "Victor Taichung",
+        "country_code": "TW",
+        "website_url": "https://www.victor-taiwan.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "makino_a51nx",
+      "family_id": "makino_a",
+      "model_name": "a51nx",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.makino.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "makino_a",
+        "manufacturer_id": "makino",
+        "family_name": "a",
+        "primary_technology": "milling",
+        "machine_class": "horizontal machining center",
+        "official_family_url": "https://www.makino.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "makino",
+        "name": "Makino",
+        "country_code": "JP",
+        "website_url": "https://www.makino.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "hermle_c32",
+      "family_id": "hermle_c",
+      "model_name": "C 32",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.hermle.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "hermle_c",
+        "manufacturer_id": "hermle",
+        "family_name": "C",
+        "primary_technology": "milling",
+        "machine_class": "5-axis machining center",
+        "official_family_url": "https://www.hermle.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "hermle",
+        "name": "Hermle",
+        "country_code": "DE",
+        "website_url": "https://www.hermle.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "citizen_l20",
+      "family_id": "citizen_cincom",
+      "model_name": "L20",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.citizenmachinery.co.jp/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "citizen_cincom",
+        "manufacturer_id": "citizen",
+        "family_name": "CINCOM",
+        "primary_technology": "swiss_turning",
+        "machine_class": "Swiss-type CNC lathe",
+        "official_family_url": "https://www.citizenmachinery.co.jp/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "citizen",
+        "name": "Citizen Machinery",
+        "country_code": "JP",
+        "website_url": "https://www.citizenmachinery.co.jp/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "citizen_b12",
+      "family_id": "citizen_cincom",
+      "model_name": "B12",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.citizenmachinery.co.jp/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "citizen_cincom",
+        "manufacturer_id": "citizen",
+        "family_name": "CINCOM",
+        "primary_technology": "swiss_turning",
+        "machine_class": "Swiss-type CNC lathe",
+        "official_family_url": "https://www.citizenmachinery.co.jp/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "citizen",
+        "name": "Citizen Machinery",
+        "country_code": "JP",
+        "website_url": "https://www.citizenmachinery.co.jp/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "star_sr20",
+      "family_id": "star_sb",
+      "model_name": "SR-20",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.star-m.jp/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "star_sb",
+        "manufacturer_id": "star_micronics",
+        "family_name": "SB",
+        "primary_technology": "swiss_turning",
+        "machine_class": "Swiss-type CNC lathe",
+        "official_family_url": "https://www.star-m.jp/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "star_micronics",
+        "name": "Star Micronics",
+        "country_code": "JP",
+        "website_url": "https://www.star-m.jp/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "tornos_deco10",
+      "family_id": "tornos_deco",
+      "model_name": "DECO 10",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.tornos.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "tornos_deco",
+        "manufacturer_id": "tornos",
+        "family_name": "DECO",
+        "primary_technology": "swiss_turning",
+        "machine_class": "Swiss-type CNC lathe",
+        "official_family_url": "https://www.tornos.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "tornos",
+        "name": "Tornos",
+        "country_code": "CH",
+        "website_url": "https://www.tornos.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "index_g200",
+      "family_id": "index_g",
+      "model_name": "G200",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.index-group.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "index_g",
+        "manufacturer_id": "index",
+        "family_name": "G",
+        "primary_technology": "turning",
+        "machine_class": "CNC turning center",
+        "official_family_url": "https://www.index-group.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "index",
+        "name": "INDEX",
+        "country_code": "DE",
+        "website_url": "https://www.index-group.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "hardinge_t42",
+      "family_id": "hardinge_gt",
+      "model_name": "T42",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.hardinge.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "hardinge_gt",
+        "manufacturer_id": "hardinge",
+        "family_name": "GT",
+        "primary_technology": "turning",
+        "machine_class": "CNC lathe",
+        "official_family_url": "https://www.hardinge.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "hardinge",
+        "name": "Hardinge",
+        "country_code": "US",
+        "website_url": "https://www.hardinge.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "hurco_vm10i",
+      "family_id": "hurco_vm",
+      "model_name": "VM10i",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.hurco.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "hurco_vm",
+        "manufacturer_id": "hurco",
+        "family_name": "VM",
+        "primary_technology": "milling",
+        "machine_class": "vertical machining center",
+        "official_family_url": "https://www.hurco.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "hurco",
+        "name": "Hurco",
+        "country_code": "US",
+        "website_url": "https://www.hurco.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "hyundai_wia_l230",
+      "family_id": "hyundai_l",
+      "model_name": "L230",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.hyundai-wia.com/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "hyundai_l",
+        "manufacturer_id": "hyundai_wia",
+        "family_name": "L",
+        "primary_technology": "turning",
+        "machine_class": "CNC lathe",
+        "official_family_url": "https://www.hyundai-wia.com/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "hyundai_wia",
+        "name": "Hyundai WIA",
+        "country_code": "KR",
+        "website_url": "https://www.hyundai-wia.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "matsuura_mx330",
+      "family_id": "matsuura_mx",
+      "model_name": "MX-330",
+      "generation_label": "family-example",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.matsuura.co.jp/",
+      "verification_status": "needs_primary_source_review",
+      "family": {
+        "id": "matsuura_mx",
+        "manufacturer_id": "matsuura",
+        "family_name": "MX",
+        "primary_technology": "milling",
+        "machine_class": "5-axis machining center",
+        "official_family_url": "https://www.matsuura.co.jp/",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate"
+      },
+      "manufacturer": {
+        "id": "matsuura",
+        "name": "Matsuura",
+        "country_code": "JP",
+        "website_url": "https://www.matsuura.co.jp/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [],
+      "catalog_status": "discovery_only"
+    },
+    {
+      "id": "haas_st20y_predecessor",
+      "family_id": "haas_st",
+      "model_name": "ST-20Y",
+      "generation_label": "previous-generation-specification (year range unconfirmed)",
+      "model_year_from": null,
+      "model_year_to": null,
+      "official_model_url": "https://www.haascnc.com/machines/lathes/st/models/y-axis/st-20y.html",
+      "verification_status": "partially_documented",
+      "family": {
+        "id": "haas_st",
+        "manufacturer_id": "haas",
+        "family_name": "ST",
+        "primary_technology": "turning",
+        "machine_class": "CNC lathe",
+        "official_family_url": "https://www.haascnc.com/machines/lathes/st.html",
+        "verification_status": "needs_primary_source_review",
+        "notes": "Family candidate; verify model generations and options"
+      },
+      "manufacturer": {
+        "id": "haas",
+        "name": "Haas Automation",
+        "country_code": "US",
+        "website_url": "https://www.haascnc.com/",
+        "status": "candidate",
+        "verification_status": "needs_primary_source_review",
+        "created_at": "2026-12-08 07:34:13",
+        "updated_at": "2026-12-08 07:34:13"
+      },
+      "variants": [
+        {
+          "id": "variant_haas_st20y_predecessor",
+          "model_id": "haas_st20y_predecessor",
+          "variant_name": "previous-generation ST-20Y specification baseline",
+          "serial_range": null,
+          "market_region": null,
+          "configuration_status": "partially_documented",
+          "controller_id": null,
+          "axis_configuration": "X,Y,Z",
+          "spindle_configuration": "main spindle A2-6; 4000 rpm; 20 hp / 14.9 kW",
+          "turret_configuration": "turret/tooling configuration varies; verify serial range",
+          "live_tooling": 1,
+          "sub_spindle": null,
+          "tooling_system": null,
+          "source_id": "src_haas_st20y_current",
+          "notes": "OEM comparison panel identifies predecessor dimensions and capacities. Production years and options are not published in the source panel; verify by serial number. Haas control is listed by OEM, but exact software/control generation is not specified; controller_id intentionally left NULL.",
+          "axes": [
+            {
+              "variant_id": "variant_haas_st20y_predecessor",
+              "axis_name": "X",
+              "axis_role": "linear",
+              "travel_min": 0.0,
+              "travel_max": 236.0,
+              "unit": "mm",
+              "direction": null
+            },
+            {
+              "variant_id": "variant_haas_st20y_predecessor",
+              "axis_name": "Y",
+              "axis_role": "linear",
+              "travel_min": -50.0,
+              "travel_max": 50.0,
+              "unit": "mm",
+              "direction": null
+            },
+            {
+              "variant_id": "variant_haas_st20y_predecessor",
+              "axis_name": "Z",
+              "axis_role": "linear",
+              "travel_min": 0.0,
+              "travel_max": 533.0,
+              "unit": "mm",
+              "direction": null
+            }
+          ],
+          "options": {},
+          "limits": {
+            "x_travel_mm": 236,
+            "y_travel_mm": [
+              -50,
+              50
+            ],
+            "z_travel_mm": 533,
+            "bar_capacity_mm": 50.8,
+            "max_cut_length_mm": 533
+          },
+          "kinematics": {},
+          "controller": null
+        }
+      ],
+      "catalog_status": "discovery_only"
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant_haas_ds30y_unknown",
+      "model_id": "haas_ds30y",
+      "variant_name": "configuration unknown",
+      "serial_range": null,
+      "market_region": null,
+      "configuration_status": "partially_documented",
+      "controller_id": null,
+      "axis_configuration": "X,Y,Z; exact installed options not confirmed",
+      "spindle_configuration": "dual-spindle turning center; exact spindle options/serial generation not confirmed",
+      "turret_configuration": "OEM family supports BMT65 configurations; exact turret unknown",
+      "live_tooling": null,
+      "sub_spindle": 1,
+      "tooling_system": null,
+      "source_id": "src_haas_ds30y",
+      "notes": "Model-level DS-30Y data: OEM identifies dual-spindle Y-axis lathe; X/Y/Z travels are listed. This is not yet a verified physical-machine profile. Confirm serial number, control generation, C-axis details, chuck/spindle options, turret and installed accessories.",
+      "axes": [],
+      "options": {},
+      "limits": {},
+      "kinematics": {},
+      "controller": null
+    },
+    {
+      "id": "variant_victor_a26y_unknown",
+      "model_id": "victor_a26y",
+      "variant_name": "configuration unknown",
+      "serial_range": null,
+      "market_region": null,
+      "configuration_status": "partially_documented",
+      "controller_id": "fanuc_0i_tf",
+      "axis_configuration": "X,Z,Y,C (Y/C milling configuration supported by A26 YCV/YCM family; exact machine configuration unconfirmed)",
+      "spindle_configuration": "main spindle; no sub-spindle reported by user; confirm against nameplate and machine inspection",
+      "turret_configuration": "12-station; VDI or BMT milling-turret family variants",
+      "live_tooling": 1,
+      "sub_spindle": 0,
+      "tooling_system": "VDI or BMT; exact interface unknown",
+      "source_id": "src_victor_a26_brochure",
+      "notes": "User-reported machine profile: Y axis, driven tools, FANUC 0i-TF and no sub-spindle. OEM A26 brochure supports Y-axis variants, ±55 mm Y travel and VDI/BMT milling turret; exact subvariant and installed options must be matched to nameplate. Controller 0i-TF is user-reported, while brochure generation documents 0i-T; do not assume interchangeability.",
+      "axes": [],
+      "options": {},
+      "limits": {
+        "y_axis_travel_mm": {
+          "min": -55,
+          "max": 55,
+          "status": "brochure_family_specification_not_machine_verified"
+        }
+      },
+      "kinematics": {
+        "y_axis": "linear_y_milling_axis",
+        "c_axis": "spindle_orientation/interpolation_for_contour_milling",
+        "status": "family_level_only"
+      },
+      "controller": {
+        "id": "fanuc_0i_tf",
+        "manufacturer_id": null,
+        "controller_family": "FANUC",
+        "controller_model": "0i-TF",
+        "generation": "user-reported; machine nameplate pending",
+        "technology_scope": "turning",
+        "official_url": null,
+        "verification_status": "user_reported_unverified"
+      }
+    },
+    {
+      "id": "variant_haas_st20y_unknown",
+      "model_id": "haas_st20y",
+      "variant_name": "configuration unknown",
+      "serial_range": null,
+      "market_region": null,
+      "configuration_status": "partially_documented",
+      "controller_id": null,
+      "axis_configuration": "X,Y,Z,C (standard Y-axis turning-centre feature set; confirm exact machine generation)",
+      "spindle_configuration": "main spindle A2-6; optional sub-spindle package exists on current redesign; exact installed package unknown",
+      "turret_configuration": "12-station BMT65",
+      "live_tooling": 1,
+      "sub_spindle": null,
+      "tooling_system": "BMT65",
+      "source_id": "src_haas_st20y_current",
+      "notes": "OEM current redesign specification recorded as model-level baseline, not a physical machine verification. Sub-spindle is optional and incompatible with tailstock option per OEM page; NULL means installation not confirmed. Haas control family is identified but exact control/software generation is not verified. Haas control is listed by OEM, but exact software/control generation is not specified; controller_id intentionally left NULL.",
+      "axes": [],
+      "options": {},
+      "limits": {
+        "x_travel_mm": 213,
+        "y_travel_mm": {
+          "min": -51,
+          "max": 51
+        },
+        "z_travel_mm": 572,
+        "main_spindle_max_rpm": 4000,
+        "main_spindle_power_kw": 14.9,
+        "bar_capacity_mm": 63.5,
+        "max_cut_diameter_mm_bmt65": 298,
+        "max_cut_length_mm": 572
+      },
+      "kinematics": {},
+      "controller": null
+    },
+    {
+      "id": "variant_haas_st20y_current_standard",
+      "model_id": "haas_st20y",
+      "variant_name": "current redesign - standard spindle configuration",
+      "serial_range": null,
+      "market_region": null,
+      "configuration_status": "documented",
+      "controller_id": null,
+      "axis_configuration": "X,Y,Z,C",
+      "spindle_configuration": "main spindle A2-6; 4000 rpm; 20 hp / 14.9 kW",
+      "turret_configuration": "12-station BMT65",
+      "live_tooling": 1,
+      "sub_spindle": 0,
+      "tooling_system": "BMT65",
+      "source_id": "src_haas_st20y_current",
+      "notes": "OEM standard configuration baseline. Actual control software revision and machine serial range remain unverified. Haas control is listed by OEM, but exact software/control generation is not specified; controller_id intentionally left NULL.",
+      "axes": [
+        {
+          "variant_id": "variant_haas_st20y_current_standard",
+          "axis_name": "X",
+          "axis_role": "linear",
+          "travel_min": 0.0,
+          "travel_max": 213.0,
+          "unit": "mm",
+          "direction": null
+        },
+        {
+          "variant_id": "variant_haas_st20y_current_standard",
+          "axis_name": "Y",
+          "axis_role": "linear",
+          "travel_min": -51.0,
+          "travel_max": 51.0,
+          "unit": "mm",
+          "direction": null
+        },
+        {
+          "variant_id": "variant_haas_st20y_current_standard",
+          "axis_name": "Z",
+          "axis_role": "linear",
+          "travel_min": 0.0,
+          "travel_max": 572.0,
+          "unit": "mm",
+          "direction": null
+        },
+        {
+          "variant_id": "variant_haas_st20y_current_standard",
+          "axis_name": "C",
+          "axis_role": "rotary",
+          "travel_min": null,
+          "travel_max": null,
+          "unit": "mm",
+          "direction": null
+        }
+      ],
+      "options": {},
+      "limits": {
+        "x_travel_mm": 213,
+        "y_travel_mm": [
+          -51,
+          51
+        ],
+        "z_travel_mm": 572,
+        "main_spindle_max_rpm": 4000,
+        "bar_capacity_mm": 63.5,
+        "max_cut_diameter_mm_bmt65": 298,
+        "max_cut_length_mm": 572
+      },
+      "kinematics": {},
+      "controller": null
+    },
+    {
+      "id": "variant_haas_st20y_current_subspindle",
+      "model_id": "haas_st20y",
+      "variant_name": "current redesign - optional sub-spindle package",
+      "serial_range": null,
+      "market_region": null,
+      "configuration_status": "partially_documented",
+      "controller_id": null,
+      "axis_configuration": "X,Y,Z,C; optional B-axis sub-spindle motion",
+      "spindle_configuration": "main A2-6 plus optional synchronized A2-5 sub-spindle, 6000 rpm",
+      "turret_configuration": "12-station BMT65",
+      "live_tooling": 1,
+      "sub_spindle": 1,
+      "tooling_system": "BMT65",
+      "source_id": "src_haas_st20y_current",
+      "notes": "Optional package. OEM states sub-spindle option is not compatible with tailstock option. Exact machine must be checked against build sheet. Haas control is listed by OEM, but exact software/control generation is not specified; controller_id intentionally left NULL.",
+      "axes": [
+        {
+          "variant_id": "variant_haas_st20y_current_subspindle",
+          "axis_name": "X",
+          "axis_role": "linear",
+          "travel_min": 0.0,
+          "travel_max": 213.0,
+          "unit": "mm",
+          "direction": null
+        },
+        {
+          "variant_id": "variant_haas_st20y_current_subspindle",
+          "axis_name": "Y",
+          "axis_role": "linear",
+          "travel_min": -51.0,
+          "travel_max": 51.0,
+          "unit": "mm",
+          "direction": null
+        },
+        {
+          "variant_id": "variant_haas_st20y_current_subspindle",
+          "axis_name": "Z",
+          "axis_role": "linear",
+          "travel_min": 0.0,
+          "travel_max": 572.0,
+          "unit": "mm",
+          "direction": null
+        },
+        {
+          "variant_id": "variant_haas_st20y_current_subspindle",
+          "axis_name": "C",
+          "axis_role": "rotary",
+          "travel_min": null,
+          "travel_max": null,
+          "unit": "mm",
+          "direction": null
+        },
+        {
+          "variant_id": "variant_haas_st20y_current_subspindle",
+          "axis_name": "B",
+          "axis_role": "linear",
+          "travel_min": null,
+          "travel_max": null,
+          "unit": "mm",
+          "direction": null
+        }
+      ],
+      "options": {},
+      "limits": {
+        "x_travel_mm": 213,
+        "y_travel_mm": [
+          -51,
+          51
+        ],
+        "z_travel_mm": 572,
+        "main_spindle_max_rpm": 4000,
+        "sub_spindle_max_rpm": 6000,
+        "sub_spindle_chuck_mm": 135,
+        "sub_spindle_sync_max_rpm": 4800
+      },
+      "kinematics": {},
+      "controller": null
+    },
+    {
+      "id": "variant_haas_st20y_predecessor",
+      "model_id": "haas_st20y_predecessor",
+      "variant_name": "previous-generation ST-20Y specification baseline",
+      "serial_range": null,
+      "market_region": null,
+      "configuration_status": "partially_documented",
+      "controller_id": null,
+      "axis_configuration": "X,Y,Z",
+      "spindle_configuration": "main spindle A2-6; 4000 rpm; 20 hp / 14.9 kW",
+      "turret_configuration": "turret/tooling configuration varies; verify serial range",
+      "live_tooling": 1,
+      "sub_spindle": null,
+      "tooling_system": null,
+      "source_id": "src_haas_st20y_current",
+      "notes": "OEM comparison panel identifies predecessor dimensions and capacities. Production years and options are not published in the source panel; verify by serial number. Haas control is listed by OEM, but exact software/control generation is not specified; controller_id intentionally left NULL.",
+      "axes": [
+        {
+          "variant_id": "variant_haas_st20y_predecessor",
+          "axis_name": "X",
+          "axis_role": "linear",
+          "travel_min": 0.0,
+          "travel_max": 236.0,
+          "unit": "mm",
+          "direction": null
+        },
+        {
+          "variant_id": "variant_haas_st20y_predecessor",
+          "axis_name": "Y",
+          "axis_role": "linear",
+          "travel_min": -50.0,
+          "travel_max": 50.0,
+          "unit": "mm",
+          "direction": null
+        },
+        {
+          "variant_id": "variant_haas_st20y_predecessor",
+          "axis_name": "Z",
+          "axis_role": "linear",
+          "travel_min": 0.0,
+          "travel_max": 533.0,
+          "unit": "mm",
+          "direction": null
+        }
+      ],
+      "options": {},
+      "limits": {
+        "x_travel_mm": 236,
+        "y_travel_mm": [
+          -50,
+          50
+        ],
+        "z_travel_mm": 533,
+        "bar_capacity_mm": 50.8,
+        "max_cut_length_mm": 533
+      },
+      "kinematics": {},
+      "controller": null
+    },
+    {
+      "id": "variant_victor_a26ycv_brochure",
+      "model_id": "victor_a26y",
+      "variant_name": "Vturn-A26YCV / Y-axis C-axis milling turret (brochure variant)",
+      "serial_range": null,
+      "market_region": null,
+      "configuration_status": "partially_documented",
+      "controller_id": "fanuc_0i_t",
+      "axis_configuration": "X,Z,Y,C",
+      "spindle_configuration": "main spindle; sub-spindle not indicated in YCV base designation",
+      "turret_configuration": "12-station VDI milling turret family",
+      "live_tooling": 1,
+      "sub_spindle": 0,
+      "tooling_system": "VDI",
+      "source_id": "src_victor_a26_brochure",
+      "notes": "OEM-branded brochure identifies A26 Y-axis milling variants; confirm 85/130 bed length, exact turret and serial range. FANUC 0i-T documented in brochure; user-reported 0i-TF may be later/different control generation.",
+      "axes": [
+        {
+          "variant_id": "variant_victor_a26ycv_brochure",
+          "axis_name": "X",
+          "axis_role": "linear",
+          "travel_min": null,
+          "travel_max": null,
+          "unit": "mm",
+          "direction": null
+        },
+        {
+          "variant_id": "variant_victor_a26ycv_brochure",
+          "axis_name": "Z",
+          "axis_role": "linear",
+          "travel_min": null,
+          "travel_max": null,
+          "unit": "mm",
+          "direction": null
+        },
+        {
+          "variant_id": "variant_victor_a26ycv_brochure",
+          "axis_name": "Y",
+          "axis_role": "linear",
+          "travel_min": -55.0,
+          "travel_max": 55.0,
+          "unit": "mm",
+          "direction": null
+        },
+        {
+          "variant_id": "variant_victor_a26ycv_brochure",
+          "axis_name": "C",
+          "axis_role": "rotary",
+          "travel_min": null,
+          "travel_max": null,
+          "unit": "mm",
+          "direction": null
+        }
+      ],
+      "options": {},
+      "limits": {
+        "y_axis_travel_mm": [
+          -55,
+          55
+        ],
+        "spindle_speed_rpm": 5000,
+        "z_axis_stroke_mm": 850,
+        "x_axis_stroke_mm": 260
+      },
+      "kinematics": {},
+      "controller": {
+        "id": "fanuc_0i_t",
+        "manufacturer_id": null,
+        "controller_family": "FANUC",
+        "controller_model": "0i-T",
+        "generation": "A-series brochure generation",
+        "technology_scope": "turning",
+        "official_url": null,
+        "verification_status": "partially_documented"
+      }
+    },
+    {
+      "id": "variant_victor_a26yscv_brochure",
+      "model_id": "victor_a26y",
+      "variant_name": "Vturn-A26YSCV / Y-axis + sub-spindle brochure variant",
+      "serial_range": null,
+      "market_region": null,
+      "configuration_status": "partially_documented",
+      "controller_id": "fanuc_0i_t",
+      "axis_configuration": "X,Z,Y,C; sub-spindle transfer axis",
+      "spindle_configuration": "main spindle plus synchronized sub-spindle; 6-inch sub-spindle chuck family spec",
+      "turret_configuration": "12-station VDI milling turret on sub-spindle family configuration",
+      "live_tooling": 1,
+      "sub_spindle": 1,
+      "tooling_system": "VDI",
+      "source_id": "src_victor_a26_brochure",
+      "notes": "Sub-spindle variant documented as a separate optional configuration. Not applicable to the user-reported machine unless nameplate/build sheet confirms YSCV.",
+      "axes": [],
+      "options": {},
+      "limits": {
+        "y_axis_travel_mm": [
+          -55,
+          55
+        ],
+        "sub_spindle_chuck_in": 6
+      },
+      "kinematics": {},
+      "controller": {
+        "id": "fanuc_0i_t",
+        "manufacturer_id": null,
+        "controller_family": "FANUC",
+        "controller_model": "0i-T",
+        "generation": "A-series brochure generation",
+        "technology_scope": "turning",
+        "official_url": null,
+        "verification_status": "partially_documented"
+      }
+    }
+  ],
+  "controllers": [
+    {
+      "id": "fanuc_0i",
+      "manufacturer_id": null,
+      "controller_family": "FANUC",
+      "controller_model": "0i",
+      "generation": null,
+      "technology_scope": "turning",
+      "official_url": null,
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "fanuc_0i_t",
+      "manufacturer_id": null,
+      "controller_family": "FANUC",
+      "controller_model": "0i-T",
+      "generation": "A-series brochure generation",
+      "technology_scope": "turning",
+      "official_url": null,
+      "verification_status": "partially_documented"
+    },
+    {
+      "id": "fanuc_0i_tf",
+      "manufacturer_id": null,
+      "controller_family": "FANUC",
+      "controller_model": "0i-TF",
+      "generation": "user-reported; machine nameplate pending",
+      "technology_scope": "turning",
+      "official_url": null,
+      "verification_status": "user_reported_unverified"
+    },
+    {
+      "id": "fanuc_30i",
+      "manufacturer_id": null,
+      "controller_family": "FANUC",
+      "controller_model": "30i/31i",
+      "generation": null,
+      "technology_scope": "multi",
+      "official_url": null,
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "fanuc_0i_lf_plus",
+      "manufacturer_id": "fanuc",
+      "controller_family": "FANUC i Series",
+      "controller_model": "0i-LF Plus",
+      "generation": "current_or_recent",
+      "technology_scope": "laser",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "fanuc_0i_mf_plus",
+      "manufacturer_id": "fanuc",
+      "controller_family": "FANUC i Series",
+      "controller_model": "0i-MF Plus",
+      "generation": "current_or_recent",
+      "technology_scope": "milling",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "fanuc_0i_tf_plus",
+      "manufacturer_id": "fanuc",
+      "controller_family": "FANUC i Series",
+      "controller_model": "0i-TF Plus",
+      "generation": "current_or_recent",
+      "technology_scope": "turning",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "fanuc_16i",
+      "manufacturer_id": "fanuc",
+      "controller_family": "FANUC i Series",
+      "controller_model": "16i",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "pending"
+    },
+    {
+      "id": "fanuc_18i",
+      "manufacturer_id": "fanuc",
+      "controller_family": "FANUC i Series",
+      "controller_model": "18i",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "pending"
+    },
+    {
+      "id": "fanuc_21i",
+      "manufacturer_id": "fanuc",
+      "controller_family": "FANUC i Series",
+      "controller_model": "21i",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "pending"
+    },
+    {
+      "id": "fanuc_30i_b_plus",
+      "manufacturer_id": "fanuc",
+      "controller_family": "FANUC i Series",
+      "controller_model": "30i-B Plus",
+      "generation": "current_or_recent",
+      "technology_scope": "multi_axis,multi_path",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "fanuc_31i_b_plus",
+      "manufacturer_id": "fanuc",
+      "controller_family": "FANUC i Series",
+      "controller_model": "31i-B Plus",
+      "generation": "current_or_recent",
+      "technology_scope": "multi_axis,multi_path",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "fanuc_32i_b_plus",
+      "manufacturer_id": "fanuc",
+      "controller_family": "FANUC i Series",
+      "controller_model": "32i-B Plus",
+      "generation": "current_or_recent",
+      "technology_scope": "multi_axis,multi_path",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "fanuc_500i_a",
+      "manufacturer_id": "fanuc",
+      "controller_family": "FANUC i Series",
+      "controller_model": "500i-A",
+      "generation": "current_or_recent",
+      "technology_scope": "multi_axis,multi_path",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "heidenhain_tnc_620",
+      "manufacturer_id": "heidenhain",
+      "controller_family": "HEIDENHAIN TNC",
+      "controller_model": "TNC 620",
+      "generation": "previous_generation",
+      "technology_scope": "milling,mill_turn",
+      "official_url": null,
+      "verification_status": "pending"
+    },
+    {
+      "id": "heidenhain_tnc_640",
+      "manufacturer_id": "heidenhain",
+      "controller_family": "HEIDENHAIN TNC",
+      "controller_model": "TNC 640",
+      "generation": "current_or_recent",
+      "technology_scope": "milling,mill_turn",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "heidenhain_tnc7",
+      "manufacturer_id": "heidenhain",
+      "controller_family": "HEIDENHAIN TNC",
+      "controller_model": "TNC7",
+      "generation": "current_generation",
+      "technology_scope": "milling,mill_turn",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "heidenhain_tnc7_basic",
+      "manufacturer_id": "heidenhain",
+      "controller_family": "HEIDENHAIN TNC",
+      "controller_model": "TNC7 basic",
+      "generation": "current_generation",
+      "technology_scope": "milling,mill_turn",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "heidenhain_tnc7_go",
+      "manufacturer_id": "heidenhain",
+      "controller_family": "HEIDENHAIN TNC",
+      "controller_model": "TNC7 go",
+      "generation": "current_generation",
+      "technology_scope": "milling,mill_turn",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "haas_ngc",
+      "manufacturer_id": null,
+      "controller_family": "Haas",
+      "controller_model": "NGC",
+      "generation": null,
+      "technology_scope": "multi",
+      "official_url": null,
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "haas_chc_legacy",
+      "manufacturer_id": "haas",
+      "controller_family": "Haas Control",
+      "controller_model": "Classic Haas Control (CHC)",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "pending"
+    },
+    {
+      "id": "haas_ngc_legacy",
+      "manufacturer_id": "haas",
+      "controller_family": "Haas Control",
+      "controller_model": "Next Generation Control (NGC)",
+      "generation": "current_family",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "hurco_winmax",
+      "manufacturer_id": null,
+      "controller_family": "Hurco",
+      "controller_model": "WinMax",
+      "generation": null,
+      "technology_scope": "multi",
+      "official_url": null,
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "mazak_mazatrol_matrix",
+      "manufacturer_id": "mazak",
+      "controller_family": "MAZATROL",
+      "controller_model": "MAZATROL Matrix",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling,mill_turn",
+      "official_url": null,
+      "verification_status": "pending"
+    },
+    {
+      "id": "mazak_mazatrol_smoothai",
+      "manufacturer_id": "mazak",
+      "controller_family": "MAZATROL",
+      "controller_model": "MAZATROL SmoothAi",
+      "generation": "current_family",
+      "technology_scope": "turning,milling,mill_turn",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "mazak_mazatrol_smoothez",
+      "manufacturer_id": "mazak",
+      "controller_family": "MAZATROL",
+      "controller_model": "MAZATROL SmoothEz",
+      "generation": "current_family",
+      "technology_scope": "turning,milling,mill_turn",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "mazak_mazatrol_smoothg",
+      "manufacturer_id": "mazak",
+      "controller_family": "MAZATROL",
+      "controller_model": "MAZATROL SmoothG",
+      "generation": "current_family",
+      "technology_scope": "turning,milling,mill_turn",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "mazatrol_smooth",
+      "manufacturer_id": null,
+      "controller_family": "Mazak",
+      "controller_model": "MAZATROL Smooth",
+      "generation": null,
+      "technology_scope": "multi",
+      "official_url": null,
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "mitsubishi_e70",
+      "manufacturer_id": "mitsubishi_electric",
+      "controller_family": "Mitsubishi CNC",
+      "controller_model": "E70",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "pending"
+    },
+    {
+      "id": "mitsubishi_e80",
+      "manufacturer_id": "mitsubishi_electric",
+      "controller_family": "Mitsubishi CNC",
+      "controller_model": "E80",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "pending"
+    },
+    {
+      "id": "mitsubishi_m700v",
+      "manufacturer_id": "mitsubishi_electric",
+      "controller_family": "Mitsubishi CNC",
+      "controller_model": "M700V",
+      "generation": "previous_generation",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "mitsubishi_m70v",
+      "manufacturer_id": "mitsubishi_electric",
+      "controller_family": "Mitsubishi CNC",
+      "controller_model": "M70V",
+      "generation": "previous_generation",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "mitsubishi_m800v",
+      "manufacturer_id": "mitsubishi_electric",
+      "controller_family": "Mitsubishi CNC",
+      "controller_model": "M800V",
+      "generation": "current_generation",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "mitsubishi_m80v",
+      "manufacturer_id": "mitsubishi_electric",
+      "controller_family": "Mitsubishi CNC",
+      "controller_model": "M80V",
+      "generation": "current_generation",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "okuma_osp-p300la",
+      "manufacturer_id": "okuma",
+      "controller_family": "OSP",
+      "controller_model": "OSP-P300LA",
+      "generation": "current_or_recent",
+      "technology_scope": "turning",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "okuma_osp-p300ma",
+      "manufacturer_id": "okuma",
+      "controller_family": "OSP",
+      "controller_model": "OSP-P300MA",
+      "generation": "current_or_recent",
+      "technology_scope": "milling",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "okuma_osp-p300sa",
+      "manufacturer_id": "okuma",
+      "controller_family": "OSP",
+      "controller_model": "OSP-P300SA",
+      "generation": "current_or_recent",
+      "technology_scope": "mill_turn",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "okuma_osp-p500",
+      "manufacturer_id": "okuma",
+      "controller_family": "OSP",
+      "controller_model": "OSP-P500",
+      "generation": "current_or_recent",
+      "technology_scope": "turning,milling,mill_turn",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "okuma_osp",
+      "manufacturer_id": null,
+      "controller_family": "Okuma",
+      "controller_model": "OSP-P",
+      "generation": null,
+      "technology_scope": "multi",
+      "official_url": null,
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "siemens_sinumerik_810d",
+      "manufacturer_id": "siemens",
+      "controller_family": "SINUMERIK",
+      "controller_model": "SINUMERIK 810D",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "pending"
+    },
+    {
+      "id": "siemens_sinumerik_828d",
+      "manufacturer_id": "siemens",
+      "controller_family": "SINUMERIK",
+      "controller_model": "SINUMERIK 828D",
+      "generation": "current_or_recent",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "siemens_sinumerik_828d_smart",
+      "manufacturer_id": "siemens",
+      "controller_family": "SINUMERIK",
+      "controller_model": "SINUMERIK 828D Smart",
+      "generation": "current_generation",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "siemens_sinumerik_840d_sl",
+      "manufacturer_id": "siemens",
+      "controller_family": "SINUMERIK",
+      "controller_model": "SINUMERIK 840D sl",
+      "generation": "previous_generation",
+      "technology_scope": "turning,milling,mill_turn",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "siemens_sinumerik_one",
+      "manufacturer_id": "siemens",
+      "controller_family": "SINUMERIK",
+      "controller_model": "SINUMERIK ONE",
+      "generation": "current_generation",
+      "technology_scope": "turning,milling,mill_turn",
+      "official_url": null,
+      "verification_status": "accepted"
+    },
+    {
+      "id": "siemens_828d",
+      "manufacturer_id": null,
+      "controller_family": "Siemens",
+      "controller_model": "SINUMERIK 828D",
+      "generation": null,
+      "technology_scope": "multi",
+      "official_url": null,
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "siemens_840d",
+      "manufacturer_id": null,
+      "controller_family": "Siemens",
+      "controller_model": "SINUMERIK 840D sl",
+      "generation": null,
+      "technology_scope": "multi",
+      "official_url": null,
+      "verification_status": "needs_primary_source_review"
+    },
+    {
+      "id": "syntec_21_series",
+      "manufacturer_id": "syntec",
+      "controller_family": "Syntec CNC",
+      "controller_model": "21 Series",
+      "generation": "legacy_or_current_by_variant",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "pending"
+    },
+    {
+      "id": "syntec_22_series",
+      "manufacturer_id": "syntec",
+      "controller_family": "Syntec CNC",
+      "controller_model": "22 Series",
+      "generation": "legacy_or_current_by_variant",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "pending"
+    },
+    {
+      "id": "syntec_6_series",
+      "manufacturer_id": "syntec",
+      "controller_family": "Syntec CNC",
+      "controller_model": "6 Series",
+      "generation": "legacy_or_current_by_variant",
+      "technology_scope": "turning,milling",
+      "official_url": null,
+      "verification_status": "pending"
+    }
+  ],
+  "axes": [
+    {
+      "variant_id": "variant_haas_st20y_current_standard",
+      "axis_name": "X",
+      "axis_role": "linear",
+      "travel_min": 0.0,
+      "travel_max": 213.0,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_haas_st20y_current_standard",
+      "axis_name": "Y",
+      "axis_role": "linear",
+      "travel_min": -51.0,
+      "travel_max": 51.0,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_haas_st20y_current_standard",
+      "axis_name": "Z",
+      "axis_role": "linear",
+      "travel_min": 0.0,
+      "travel_max": 572.0,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_haas_st20y_current_standard",
+      "axis_name": "C",
+      "axis_role": "rotary",
+      "travel_min": null,
+      "travel_max": null,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_haas_st20y_current_subspindle",
+      "axis_name": "X",
+      "axis_role": "linear",
+      "travel_min": 0.0,
+      "travel_max": 213.0,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_haas_st20y_current_subspindle",
+      "axis_name": "Y",
+      "axis_role": "linear",
+      "travel_min": -51.0,
+      "travel_max": 51.0,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_haas_st20y_current_subspindle",
+      "axis_name": "Z",
+      "axis_role": "linear",
+      "travel_min": 0.0,
+      "travel_max": 572.0,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_haas_st20y_current_subspindle",
+      "axis_name": "C",
+      "axis_role": "rotary",
+      "travel_min": null,
+      "travel_max": null,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_haas_st20y_current_subspindle",
+      "axis_name": "B",
+      "axis_role": "linear",
+      "travel_min": null,
+      "travel_max": null,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_haas_st20y_predecessor",
+      "axis_name": "X",
+      "axis_role": "linear",
+      "travel_min": 0.0,
+      "travel_max": 236.0,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_haas_st20y_predecessor",
+      "axis_name": "Y",
+      "axis_role": "linear",
+      "travel_min": -50.0,
+      "travel_max": 50.0,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_haas_st20y_predecessor",
+      "axis_name": "Z",
+      "axis_role": "linear",
+      "travel_min": 0.0,
+      "travel_max": 533.0,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_victor_a26ycv_brochure",
+      "axis_name": "X",
+      "axis_role": "linear",
+      "travel_min": null,
+      "travel_max": null,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_victor_a26ycv_brochure",
+      "axis_name": "Z",
+      "axis_role": "linear",
+      "travel_min": null,
+      "travel_max": null,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_victor_a26ycv_brochure",
+      "axis_name": "Y",
+      "axis_role": "linear",
+      "travel_min": -55.0,
+      "travel_max": 55.0,
+      "unit": "mm",
+      "direction": null
+    },
+    {
+      "variant_id": "variant_victor_a26ycv_brochure",
+      "axis_name": "C",
+      "axis_role": "rotary",
+      "travel_min": null,
+      "travel_max": null,
+      "unit": "mm",
+      "direction": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "src_fanuc_0i_f_plus",
+      "publisher": "FANUC America",
+      "title": "CNC Series 0i-F Plus",
+      "url": "https://www.fanucamerica.com/products/series/0i-f-plus",
+      "source_type": "controller_oem",
+      "retrieved_at": "2026-12-08 09:58:40",
+      "license_status": "review_required",
+      "reliability": "high",
+      "notes": "Official product family and application overview."
+    },
+    {
+      "id": "src_fanuc_eu",
+      "publisher": "FANUC Europe",
+      "title": "Sisteme CNC FANUC",
+      "url": "https://www.fanuc.eu/ro-ro/sisteme-cnc-totul-sub-control",
+      "source_type": "controller_oem",
+      "retrieved_at": "2026-12-08 09:58:40",
+      "license_status": "review_required",
+      "reliability": "high",
+      "notes": "Official European product range: 0i-F Plus and 30i/31i/32i-B Plus; 500i-A."
+    },
+    {
+      "id": "src_heidenhain_640",
+      "publisher": "HEIDENHAIN",
+      "title": "TNC 640 contouring control",
+      "url": "https://www.heidenhain.com/products/cnc-controls-and-digital-readouts/cnc-controls/tnc-640",
+      "source_type": "controller_oem",
+      "retrieved_at": "2026-12-08 09:58:40",
+      "license_status": "review_required",
+      "reliability": "high",
+      "notes": "Official TNC 640 product page."
+    },
+    {
+      "id": "src_heidenhain_tnc",
+      "publisher": "HEIDENHAIN",
+      "title": "TNC7 contouring control",
+      "url": "https://www.heidenhain.com/products/cnc-controls-and-digital-readouts/cnc-controls/tnc7",
+      "source_type": "controller_oem",
+      "retrieved_at": "2026-12-08 09:58:40",
+      "license_status": "review_required",
+      "reliability": "high",
+      "notes": "Official TNC7 product page."
+    },
+    {
+      "id": "src_haas_ds30y",
+      "publisher": "Haas Automation",
+      "title": "DS-30Y official product specifications",
+      "url": "https://www.haascnc.com/ro/machines/lathes/dual-spindle/models/ds-30y.html",
+      "source_type": "manufacturer",
+      "retrieved_at": "2026-12-08",
+      "license_status": "review_required",
+      "reliability": "OEM_primary",
+      "notes": "OEM product page; partial technical fields captured from indexed specification content"
+    },
+    {
+      "id": "src_haas_ngc",
+      "publisher": "Haas Automation",
+      "title": "Haas Next Generation Control brochure",
+      "url": "https://www.haascnc.com/content/dam/haascnc/assets/seriesflyers/20.01_control_4_pager.pdf",
+      "source_type": "technical_document",
+      "retrieved_at": "2026-12-08 09:58:40",
+      "license_status": "review_required",
+      "reliability": "high",
+      "notes": "Official Haas control brochure; CHC/legacy distinction remains machine-specific."
+    },
+    {
+      "id": "src_haas_st20y_current",
+      "publisher": "Haas Automation",
+      "title": "ST-20Y official product specifications and current redesign comparison",
+      "url": "https://www.haascnc.com/machines/lathes/st/models/y-axis/st-20y.html",
+      "source_type": "manufacturer",
+      "retrieved_at": "2026-12-08",
+      "license_status": "review_required",
+      "reliability": "OEM_primary",
+      "notes": "OEM current product page; specification table and predecessor comparison"
+    },
+    {
+      "id": "src_mitsubishi_manuals",
+      "publisher": "Mitsubishi Electric CNC",
+      "title": "CNC Manuals – M800V/M80V and legacy series",
+      "url": "https://www.mitsubishielectric-cnc.com/manuals/",
+      "source_type": "controller_oem",
+      "retrieved_at": "2026-12-08 09:58:40",
+      "license_status": "review_required",
+      "reliability": "high",
+      "notes": "Official manuals index includes M800V/M80V, E80/E70, M700V/M70V."
+    },
+    {
+      "id": "src_okuma_p300",
+      "publisher": "Okuma",
+      "title": "OSP-P300 CNC Control",
+      "url": "https://www.okuma.com/cnc-osp-p300",
+      "source_type": "controller_oem",
+      "retrieved_at": "2026-12-08 09:58:40",
+      "license_status": "review_required",
+      "reliability": "high",
+      "notes": "Official OSP-P300LA/SA/MA/GA variants."
+    },
+    {
+      "id": "src_okuma_controls",
+      "publisher": "Okuma",
+      "title": "Okuma CNC Controls",
+      "url": "https://www.okuma.com/cnc-controls",
+      "source_type": "controller_oem",
+      "retrieved_at": "2026-12-08 09:58:40",
+      "license_status": "review_required",
+      "reliability": "high",
+      "notes": "Official OSP-P300A and OSP-P500 overview."
+    },
+    {
+      "id": "src_siemens_828_840",
+      "publisher": "Siemens",
+      "title": "SINUMERIK 840D sl / 828D Operating Manual",
+      "url": "https://cache.industry.siemens.com/dl/files/367/109748367/att_922976/v1/840Dsl_828D_universal_op_man_0517_en-US.pdf",
+      "source_type": "technical_document",
+      "retrieved_at": "2026-12-08 09:58:40",
+      "license_status": "review_required",
+      "reliability": "high",
+      "notes": "Official operating manual for 840D sl and 828D."
+    },
+    {
+      "id": "src_siemens_one",
+      "publisher": "Siemens",
+      "title": "SINUMERIK ONE",
+      "url": "https://www.siemens.com/ro-ro/products/sinumerik/one/",
+      "source_type": "controller_oem",
+      "retrieved_at": "2026-12-08 09:58:40",
+      "license_status": "review_required",
+      "reliability": "high",
+      "notes": "Official successor relation to 840D sl and programming compatibility statements."
+    },
+    {
+      "id": "src_victor_a_series_current",
+      "publisher": "Victor Taichung",
+      "title": "Vturn-A Series horizontal turning center product family",
+      "url": "https://machine-tools.victortaichung.com/shop/category/horizontal-turning-center-vturn-a-series-19",
+      "source_type": "manufacturer",
+      "retrieved_at": "2026-12-08",
+      "license_status": "review_required",
+      "reliability": "OEM_primary",
+      "notes": "Victor Taichung product-family page; current A200/A260 variants and options"
+    },
+    {
+      "id": "src_victor_a26_brochure",
+      "publisher": "Victor Taichung",
+      "title": "Vturn-A16/A20/A26 A-series brochure (OEM-branded PDF mirror)",
+      "url": "https://manuals.plus/m/0eb1ab60f6cf06c52edb4ae3475853a0b84b9aad82c7689061554e59c5e327fa.pdf",
+      "source_type": "technical_document",
+      "retrieved_at": "2026-12-08",
+      "license_status": "review_required",
+      "reliability": "OEM_branded_mirror_unverified",
+      "notes": "OEM-branded brochure hosted by third party; confirm document revision against machine nameplate/OEM"
+    },
+    {
+      "id": "src_mazak_smooth_brochure",
+      "publisher": "Yamazaki Mazak",
+      "title": "MAZATROL Smooth control systems brochure",
+      "url": "https://mazakmediaondemand.com/wp-content/uploads/2026/02/MAZATROL-brochure.pdf",
+      "source_type": "technical_document",
+      "retrieved_at": "2026-12-08 09:58:40",
+      "license_status": "review_required",
+      "reliability": "medium",
+      "notes": "Brochure mirror; verify revision against OEM before machine-specific use."
+    },
+    {
+      "id": "src_mazak_smooth",
+      "publisher": "Yamazaki Mazak",
+      "title": "Tehnologia SMOOTH / MAZATROL",
+      "url": "https://www.mazakeu.ro/tehnologie/tehnologia-smooth",
+      "source_type": "controller_oem",
+      "retrieved_at": "2026-12-08 09:58:40",
+      "license_status": "review_required",
+      "reliability": "high",
+      "notes": "Official Mazak Europe page; Smooth family."
+    }
+  ],
+  "evidence": [
+    {
+      "id": 1,
+      "source_id": "src_haas_st20y_current",
+      "entity_type": "machine_model",
+      "entity_id": "haas_st20y",
+      "claim": "Current ST-20Y specification: X 213 mm, Y ±51 mm, Z 572 mm; 4000 rpm main spindle; 12-station BMT65 and 4000 rpm live tooling.",
+      "evidence_locator": "Specification table / standard features",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "source_id": "src_haas_st20y_current",
+      "entity_type": "machine_model",
+      "entity_id": "haas_st20y",
+      "claim": "Current redesign is compared with a previous model: predecessor X 236 mm, Z 533 mm, bar capacity 50.8 mm; current bar capacity 63.5 mm.",
+      "evidence_locator": "Specification Comparison (Metric)",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "source_id": "src_haas_st20y_current",
+      "entity_type": "machine_variant",
+      "entity_id": "variant_haas_st20y_current_subspindle",
+      "claim": "Optional A2-5 sub-spindle: 6000 rpm, 135 mm chuck, synchronized handoff up to 4800 rpm; incompatible with tailstock option.",
+      "evidence_locator": "Sub-Spindle (optional)",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "source_id": "src_haas_ds30y",
+      "entity_type": "machine_model",
+      "entity_id": "haas_ds30y",
+      "claim": "DS-30Y product page identifies a dual-spindle Y-axis turning center; indexed specifications list X 239 mm, Y ±51 mm, Z 826 mm.",
+      "evidence_locator": "OEM product page / specification table",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "source_id": "src_victor_a26_brochure",
+      "entity_type": "machine_model",
+      "entity_id": "victor_a26y",
+      "claim": "A26 Y-axis milling variants have Y travel ±55 mm; VDI/BMT live-milling turret options and C-axis contour milling are described.",
+      "evidence_locator": "Brochure pp. 7-9",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "source_id": "src_victor_a26_brochure",
+      "entity_type": "machine_model",
+      "entity_id": "victor_a26y",
+      "claim": "Brochure lists FANUC 0i-T controller for A26 Y-axis family configurations.",
+      "evidence_locator": "Brochure p. 9 controller row",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "source_id": "src_victor_a26_brochure",
+      "entity_type": "machine_variant",
+      "entity_id": "variant_victor_a26yscv_brochure",
+      "claim": "A26 sub-spindle extension is documented with synchronized transfer and 6-inch chuck family specification.",
+      "evidence_locator": "Brochure p. 8 and p. 9",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "source_id": "src_victor_a_series_current",
+      "entity_type": "machine_family",
+      "entity_id": "victor_vturn",
+      "claim": "Current A260/75 and A260/130 product family has Y(S)CM variant labels; optional direct-drive sub-spindle and tooling options listed.",
+      "evidence_locator": "Product-family page",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "source_id": "src_fanuc_0i_f_plus",
+      "entity_type": "controller",
+      "entity_id": "fanuc_0i_t",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 10,
+      "source_id": "src_fanuc_0i_f_plus",
+      "entity_type": "controller",
+      "entity_id": "fanuc_0i_tf",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 11,
+      "source_id": "src_fanuc_0i_f_plus",
+      "entity_type": "controller",
+      "entity_id": "fanuc_0i_tf_plus",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 12,
+      "source_id": "src_fanuc_0i_f_plus",
+      "entity_type": "controller",
+      "entity_id": "fanuc_0i_mf_plus",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 13,
+      "source_id": "src_fanuc_0i_f_plus",
+      "entity_type": "controller",
+      "entity_id": "fanuc_0i_lf_plus",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 14,
+      "source_id": "src_fanuc_eu",
+      "entity_type": "controller",
+      "entity_id": "fanuc_30i_b_plus",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 15,
+      "source_id": "src_fanuc_eu",
+      "entity_type": "controller",
+      "entity_id": "fanuc_31i_b_plus",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 16,
+      "source_id": "src_fanuc_eu",
+      "entity_type": "controller",
+      "entity_id": "fanuc_32i_b_plus",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 17,
+      "source_id": "src_fanuc_eu",
+      "entity_type": "controller",
+      "entity_id": "fanuc_500i_a",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 18,
+      "source_id": "src_fanuc_eu",
+      "entity_type": "controller",
+      "entity_id": "fanuc_16i",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "id": 19,
+      "source_id": "src_fanuc_eu",
+      "entity_type": "controller",
+      "entity_id": "fanuc_18i",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "id": 20,
+      "source_id": "src_fanuc_eu",
+      "entity_type": "controller",
+      "entity_id": "fanuc_21i",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "id": 21,
+      "source_id": "src_siemens_828_840",
+      "entity_type": "controller",
+      "entity_id": "siemens_sinumerik_810d",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "id": 22,
+      "source_id": "src_siemens_828_840",
+      "entity_type": "controller",
+      "entity_id": "siemens_sinumerik_828d",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 23,
+      "source_id": "src_siemens_828_840",
+      "entity_type": "controller",
+      "entity_id": "siemens_sinumerik_840d_sl",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 24,
+      "source_id": "src_siemens_one",
+      "entity_type": "controller",
+      "entity_id": "siemens_sinumerik_one",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 25,
+      "source_id": "src_siemens_one",
+      "entity_type": "controller",
+      "entity_id": "siemens_sinumerik_828d_smart",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 26,
+      "source_id": "src_mazak_smooth",
+      "entity_type": "controller",
+      "entity_id": "mazak_mazatrol_matrix",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "id": 27,
+      "source_id": "src_mazak_smooth",
+      "entity_type": "controller",
+      "entity_id": "mazak_mazatrol_smoothg",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 28,
+      "source_id": "src_mazak_smooth",
+      "entity_type": "controller",
+      "entity_id": "mazak_mazatrol_smoothez",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 29,
+      "source_id": "src_mazak_smooth",
+      "entity_type": "controller",
+      "entity_id": "mazak_mazatrol_smoothai",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 30,
+      "source_id": "src_okuma_controls",
+      "entity_type": "controller",
+      "entity_id": "okuma_osp-p300la",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 31,
+      "source_id": "src_okuma_controls",
+      "entity_type": "controller",
+      "entity_id": "okuma_osp-p300ma",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 32,
+      "source_id": "src_okuma_controls",
+      "entity_type": "controller",
+      "entity_id": "okuma_osp-p300sa",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 33,
+      "source_id": "src_okuma_controls",
+      "entity_type": "controller",
+      "entity_id": "okuma_osp-p500",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 34,
+      "source_id": "src_mitsubishi_manuals",
+      "entity_type": "controller",
+      "entity_id": "mitsubishi_m800v",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 35,
+      "source_id": "src_mitsubishi_manuals",
+      "entity_type": "controller",
+      "entity_id": "mitsubishi_m80v",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 36,
+      "source_id": "src_mitsubishi_manuals",
+      "entity_type": "controller",
+      "entity_id": "mitsubishi_m700v",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 37,
+      "source_id": "src_mitsubishi_manuals",
+      "entity_type": "controller",
+      "entity_id": "mitsubishi_m70v",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 38,
+      "source_id": "src_mitsubishi_manuals",
+      "entity_type": "controller",
+      "entity_id": "mitsubishi_e80",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "id": 39,
+      "source_id": "src_mitsubishi_manuals",
+      "entity_type": "controller",
+      "entity_id": "mitsubishi_e70",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "id": 40,
+      "source_id": "src_heidenhain_tnc",
+      "entity_type": "controller",
+      "entity_id": "heidenhain_tnc_620",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "id": 41,
+      "source_id": "src_heidenhain_640",
+      "entity_type": "controller",
+      "entity_id": "heidenhain_tnc_640",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 42,
+      "source_id": "src_heidenhain_tnc",
+      "entity_type": "controller",
+      "entity_id": "heidenhain_tnc7",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 43,
+      "source_id": "src_heidenhain_tnc",
+      "entity_type": "controller",
+      "entity_id": "heidenhain_tnc7_basic",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 44,
+      "source_id": "src_heidenhain_tnc",
+      "entity_type": "controller",
+      "entity_id": "heidenhain_tnc7_go",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 45,
+      "source_id": "src_haas_ngc",
+      "entity_type": "controller",
+      "entity_id": "haas_ngc_legacy",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "accepted",
+      "reviewed_at": null
+    },
+    {
+      "id": 46,
+      "source_id": "src_haas_ngc",
+      "entity_type": "controller",
+      "entity_id": "haas_chc_legacy",
+      "claim": "OEM/technical source documents controller family existence and/or stated feature scope.",
+      "evidence_locator": "Product/manual page; exact firmware and machine fit remain separate.",
+      "reviewed_by": null,
+      "review_status": "pending",
+      "reviewed_at": null
+    }
+  ]
+}

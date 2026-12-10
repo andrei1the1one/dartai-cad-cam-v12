@@ -1,0 +1,47 @@
+name: Build DartAi WebView APK (Capacitor)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - 'appsgeyser/**'
+      - 'www/**'
+      - 'package.json'
+      - 'capacitor.config.json'
+
+permissions:
+  contents: read
+
+jobs:
+  build-webview-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@v3
+
+      - name: Sync unified HTML into www/index.html
+        run: |
+          mkdir -p www
+          if [ -f appsgeyser/DartAi_CAD_CAM_AppsGeyser.html ]; then
+            cp appsgeyser/DartAi_CAD_CAM_AppsGeyser.html www/index.html
+          fi
+
+      - run: npm install
+      - run: npx cap add android || true
+      - run: npx cap sync android
+      - run: chmod +x android/gradlew && cd android && ./gradlew assembleDebug
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DartAi-WebView-debug-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 30

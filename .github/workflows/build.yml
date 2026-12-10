@@ -1,0 +1,76 @@
+name: DartAi CAD/CAM v12.0 — Android APK
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  android-check-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Generate Android platform scaffolding
+        run: flutter create --platforms=android --project-name dartai_cad_cam --org com.dartai .
+
+      - name: Set Android application label
+        run: |
+          python - <<'PYCODE'
+          from pathlib import Path
+          manifest = Path('android/app/src/main/AndroidManifest.xml')
+          text = manifest.read_text(encoding='utf-8')
+          text = text.replace('android:label="dartai_cad_cam"', 'android:label="DartAi CAD/CAM"')
+          manifest.write_text(text, encoding='utf-8')
+          PYCODE
+
+      - name: Rebuild and validate offline catalogs
+        run: |
+          python scripts/rebuild_global_catalog_sqlite.py
+          python scripts/validate_catalogs.py
+          python scripts/validate_global_catalog.py
+          python scripts/validate_universal_catalog.py
+
+      - name: Run Python regression suites
+        run: |
+          python scripts/ai_v10/test_workflow_v10.py
+          python scripts/ai_v3/test_dartai_ai_v3.py
+          python scripts/ai_v4/test_manufacturing_planner_v4.py
+          python scripts/ai_v4_1/test_v4_1_preflight.py
+          python scripts/nc_v3_1/test_nc_program_generator_v3_1.py
+          python scripts/nc_v3_2/test_nc_program_generator_v3_2.py
+          python scripts/nc_v3_3/test_dedicated_turning_posts.py
+          python scripts/test_ai_copilot_v2_9.py
+          python scripts/test_machine_profile_v2_8.py
+
+
+      - run: flutter pub get
+      - run: dart format lib test
+      - run: flutter analyze
+      - run: flutter test
+
+      - name: Build universal Android APK
+        run: flutter build apk --release
+
+      - name: Upload installable APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: DartAi-CAD-CAM-v12.0-Android-APK
+          path: build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
+          retention-days: 30

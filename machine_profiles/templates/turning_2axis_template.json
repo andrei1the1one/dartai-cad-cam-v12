@@ -1,0 +1,20 @@
+{
+  "machine_id": "customer_machine_id",
+  "manufacturer": "REQUIRED_FROM_MACHINE_BUILDER",
+  "model": "REQUIRED_EXACT_MODEL_AND_VARIANT",
+  "serial_or_variant": "OPTIONAL_VARIANT",
+  "technology_family": "turning_2axis",
+  "controller": {"vendor": "REQUIRED", "model": "REQUIRED", "version": "REQUIRED_EXACT_VERSION", "options": []},
+  "axes": [
+    {"name": "X", "kind": "linear", "limits": {"min": 0.0, "max": 0.0}},
+    {"name": "Z", "kind": "linear", "limits": {"min": 0.0, "max": 0.0}}
+  ],
+  "units": "metric",
+  "work_offsets": [],
+  "tooling_options": [],
+  "m_code_map_ref": "",
+  "builder_documentation_refs": [],
+  "postprocessor_id": "",
+  "postprocessor_qualification": "not_started",
+  "release_evidence_refs": []
+}

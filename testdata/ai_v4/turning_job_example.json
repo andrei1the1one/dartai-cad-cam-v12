@@ -1,0 +1,13 @@
+{
+  "job_id": "DEMO-TURN-001",
+  "drawing_approved": false,
+  "workholding_confirmed": false,
+  "material": {"id": "aisi4140", "grade_confirmed": false, "datasheet_verified": false},
+  "machine": {
+    "id": "haas_ds30y", "controller": "Haas NGC (exact software/options pending)",
+    "configuration_confirmed": false, "oem_evidence_attached": false,
+    "supported_processes": ["turning"], "verified_axes": ["X", "Z"], "requested_axes": ["X", "Y", "Z"]
+  },
+  "features": [{"id": "OD-01", "type": "turned_od"}, {"id": "THREAD-01", "type": "external_thread"}],
+  "tools": []
+}

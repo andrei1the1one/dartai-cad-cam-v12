@@ -1,0 +1,1022 @@
+{
+  "schema_version": 2,
+  "catalog_scope": "Universal technology/controller catalog. Entries are discovery profiles, not proof of executable or machine-validated postprocessors.",
+  "statuses": {
+    "integrated": "Emitter source exists in this project; still not industrially certified.",
+    "external_engine": "Requires a separately installed/licensed external engine or imported post.",
+    "adapter_required": "No executable emitter in this project; dedicated adapter and machine validation required.",
+    "machine_specific": "Requires exact machine/controller/options profile."
+  },
+  "safety_policy": {
+    "no_generic_fallback": true,
+    "exact_machine_profile_required": true,
+    "unsupported_operations_block_output": true,
+    "ai_must_not_emit_final_nc": true,
+    "simulation_and_operator_approval_required": true
+  },
+  "entries": [
+    {
+      "id": "haas_ds30y",
+      "label": "Haas DS-30Y / NGC",
+      "technologies": [
+        "turning",
+        "mill_turn"
+      ],
+      "controller_families": [
+        "Haas NGC"
+      ],
+      "status": "integrated",
+      "axes": "Cod existent; subset X/Z; configurația exactă și opțiunile trebuie validate.",
+      "notes": [
+        "X",
+        "Z"
+      ],
+      "source": null
+    },
+    {
+      "id": "victor_vturn_a26y_fanuc",
+      "label": "Victor Vturn A26Y / Fanuc 0i-TF",
+      "technologies": [
+        "turning",
+        "mill_turn"
+      ],
+      "controller_families": [
+        "Fanuc 0i-TF"
+      ],
+      "status": "integrated",
+      "axes": "Cod existent; subset X/Z; profilul cunoscut nu include subarbore.",
+      "notes": [
+        "X",
+        "Z"
+      ],
+      "source": null
+    },
+    {
+      "id": "fanuc_0i_tf_turn",
+      "label": "Fanuc 0i-TF Turning",
+      "technologies": [
+        "turning"
+      ],
+      "controller_families": [
+        "Fanuc 0i-TF"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "fanuc_0i_mf_mill",
+      "label": "Fanuc 0i-MF Milling",
+      "technologies": [
+        "milling",
+        "machining_center"
+      ],
+      "controller_families": [
+        "Fanuc 0i-MF"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "fanuc_30i_31i",
+      "label": "Fanuc 30i/31i",
+      "technologies": [
+        "milling",
+        "turning",
+        "mill_turn"
+      ],
+      "controller_families": [
+        "Fanuc 30i/31i"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "siemens_828d",
+      "label": "Siemens SINUMERIK 828D",
+      "technologies": [
+        "turning",
+        "milling"
+      ],
+      "controller_families": [
+        "Siemens 828D"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "siemens_840d",
+      "label": "Siemens SINUMERIK 840D/ONE",
+      "technologies": [
+        "turning",
+        "milling",
+        "mill_turn"
+      ],
+      "controller_families": [
+        "Siemens 840D/ONE"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "heidenhain_tnc",
+      "label": "HEIDENHAIN TNC 640/7",
+      "technologies": [
+        "milling",
+        "machining_center"
+      ],
+      "controller_families": [
+        "HEIDENHAIN TNC"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "mazatrol_eia",
+      "label": "Mazak MAZATROL / EIA",
+      "technologies": [
+        "turning",
+        "milling",
+        "mill_turn"
+      ],
+      "controller_families": [
+        "Mazak MAZATROL"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "okuma_osp",
+      "label": "Okuma OSP-P",
+      "technologies": [
+        "turning",
+        "milling",
+        "mill_turn"
+      ],
+      "controller_families": [
+        "Okuma OSP"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "mitsubishi_m80",
+      "label": "Mitsubishi M80/M800",
+      "technologies": [
+        "turning",
+        "milling"
+      ],
+      "controller_families": [
+        "Mitsubishi M80/M800"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "gsk_980",
+      "label": "GSK 980T/980MD",
+      "technologies": [
+        "turning",
+        "milling"
+      ],
+      "controller_families": [
+        "GSK"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "syntec",
+      "label": "Syntec 6/11/22 series",
+      "technologies": [
+        "turning",
+        "milling"
+      ],
+      "controller_families": [
+        "Syntec"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "fagor_8065",
+      "label": "Fagor 8060/8065",
+      "technologies": [
+        "turning",
+        "milling"
+      ],
+      "controller_families": [
+        "Fagor"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "hurco_winmax",
+      "label": "Hurco WinMax",
+      "technologies": [
+        "milling",
+        "machining_center"
+      ],
+      "controller_families": [
+        "Hurco"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "dmg_mori_map",
+      "label": "DMG MORI MAPPS",
+      "technologies": [
+        "turning",
+        "milling",
+        "mill_turn"
+      ],
+      "controller_families": [
+        "MAPPS / Fanuc / Siemens"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "doosan_fanuc",
+      "label": "DN Solutions / Doosan Fanuc",
+      "technologies": [
+        "turning",
+        "milling",
+        "mill_turn"
+      ],
+      "controller_families": [
+        "Fanuc"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "makino_fanuc",
+      "label": "Makino Fanuc",
+      "technologies": [
+        "milling",
+        "machining_center"
+      ],
+      "controller_families": [
+        "Fanuc"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "brother_c00",
+      "label": "Brother CNC-C00",
+      "technologies": [
+        "milling"
+      ],
+      "controller_families": [
+        "Brother CNC"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "centroid_acorn",
+      "label": "Centroid Acorn/Allin1DC",
+      "technologies": [
+        "milling",
+        "router"
+      ],
+      "controller_families": [
+        "Centroid"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "massо",
+      "label": "MASSO G3",
+      "technologies": [
+        "milling",
+        "router"
+      ],
+      "controller_families": [
+        "MASSO"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Familie de controlere identificată; postul final depinde de opțiuni, cinematică, cicluri și M-code ale mașinii.",
+      "source": null
+    },
+    {
+      "id": "linuxcnc_rs274",
+      "label": "LinuxCNC RS274/NGC",
+      "technologies": [
+        "milling",
+        "turning",
+        "router",
+        "plasma",
+        "laser"
+      ],
+      "controller_families": [
+        "LinuxCNC"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Dialect firmware/controler; limitele de firmware și configurația plăcii trebuie verificate.",
+      "source": null
+    },
+    {
+      "id": "grbl_11",
+      "label": "GRBL 1.1",
+      "technologies": [
+        "router",
+        "laser",
+        "plasma"
+      ],
+      "controller_families": [
+        "GRBL"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Dialect firmware/controler; limitele de firmware și configurația plăcii trebuie verificate.",
+      "source": null
+    },
+    {
+      "id": "grblhal",
+      "label": "grblHAL",
+      "technologies": [
+        "router",
+        "milling",
+        "laser"
+      ],
+      "controller_families": [
+        "grblHAL"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Dialect firmware/controler; limitele de firmware și configurația plăcii trebuie verificate.",
+      "source": null
+    },
+    {
+      "id": "fluidnc",
+      "label": "FluidNC",
+      "technologies": [
+        "router",
+        "laser"
+      ],
+      "controller_families": [
+        "FluidNC"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Dialect firmware/controler; limitele de firmware și configurația plăcii trebuie verificate.",
+      "source": null
+    },
+    {
+      "id": "mach3",
+      "label": "Mach3",
+      "technologies": [
+        "milling",
+        "router",
+        "plasma"
+      ],
+      "controller_families": [
+        "Mach3"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Dialect firmware/controler; limitele de firmware și configurația plăcii trebuie verificate.",
+      "source": null
+    },
+    {
+      "id": "mach4",
+      "label": "Mach4",
+      "technologies": [
+        "milling",
+        "router",
+        "plasma"
+      ],
+      "controller_families": [
+        "Mach4"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Dialect firmware/controler; limitele de firmware și configurația plăcii trebuie verificate.",
+      "source": null
+    },
+    {
+      "id": "uccnc",
+      "label": "UCCNC",
+      "technologies": [
+        "milling",
+        "router"
+      ],
+      "controller_families": [
+        "UCCNC"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Dialect firmware/controler; limitele de firmware și configurația plăcii trebuie verificate.",
+      "source": null
+    },
+    {
+      "id": "planetcnc",
+      "label": "PlanetCNC Mk3/Mk4",
+      "technologies": [
+        "milling",
+        "router"
+      ],
+      "controller_families": [
+        "PlanetCNC"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Dialect firmware/controler; limitele de firmware și configurația plăcii trebuie verificate.",
+      "source": null
+    },
+    {
+      "id": "opensbp",
+      "label": "OpenSBP",
+      "technologies": [
+        "router"
+      ],
+      "controller_families": [
+        "ShopBot/OpenSBP"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Dialect firmware/controler; limitele de firmware și configurația plăcii trebuie verificate.",
+      "source": null
+    },
+    {
+      "id": "smoothieware",
+      "label": "Smoothieware",
+      "technologies": [
+        "router",
+        "laser",
+        "additive"
+      ],
+      "controller_families": [
+        "Smoothieware"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Dialect firmware/controler; limitele de firmware și configurația plăcii trebuie verificate.",
+      "source": null
+    },
+    {
+      "id": "ddcs",
+      "label": "DDCS Expert",
+      "technologies": [
+        "router",
+        "milling"
+      ],
+      "controller_families": [
+        "DDCS"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Dialect firmware/controler; limitele de firmware și configurația plăcii trebuie verificate.",
+      "source": null
+    },
+    {
+      "id": "richauto",
+      "label": "RichAuto A11/A18",
+      "technologies": [
+        "router"
+      ],
+      "controller_families": [
+        "RichAuto"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Dialect firmware/controler; limitele de firmware și configurația plăcii trebuie verificate.",
+      "source": null
+    },
+    {
+      "id": "ruida_rdc644x",
+      "label": "Ruida RDC644x / RDC633x",
+      "technologies": [
+        "laser"
+      ],
+      "controller_families": [
+        "Ruida"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "trocen_awc",
+      "label": "Trocen AWC 608/708",
+      "technologies": [
+        "laser"
+      ],
+      "controller_families": [
+        "Trocen"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "topwisdom",
+      "label": "TopWisdom",
+      "technologies": [
+        "laser"
+      ],
+      "controller_families": [
+        "TopWisdom"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "ezcad2",
+      "label": "EZCAD2 / Galvo",
+      "technologies": [
+        "laser_marking"
+      ],
+      "controller_families": [
+        "EZCAD2"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "bsl_galvo",
+      "label": "BSL Galvo",
+      "technologies": [
+        "laser_marking"
+      ],
+      "controller_families": [
+        "BSL"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "lightburn_gcode",
+      "label": "Laser G-code (GRBL/Marlin/Smoothie)",
+      "technologies": [
+        "laser"
+      ],
+      "controller_families": [
+        "GRBL / Marlin / Smoothie"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "bystronic",
+      "label": "Bystronic ByVision",
+      "technologies": [
+        "laser"
+      ],
+      "controller_families": [
+        "Bystronic"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "trumpf_trutops",
+      "label": "TRUMPF TruTops / NC",
+      "technologies": [
+        "laser"
+      ],
+      "controller_families": [
+        "TRUMPF"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "hypertherm",
+      "label": "Hypertherm CNC/THC",
+      "technologies": [
+        "plasma"
+      ],
+      "controller_families": [
+        "Hypertherm"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "esab_vcnc",
+      "label": "ESAB Vision",
+      "technologies": [
+        "plasma"
+      ],
+      "controller_families": [
+        "ESAB"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "flow_waterjet",
+      "label": "Flow waterjet",
+      "technologies": [
+        "waterjet"
+      ],
+      "controller_families": [
+        "Flow"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "omax",
+      "label": "OMAX Intelli-MAX",
+      "technologies": [
+        "waterjet"
+      ],
+      "controller_families": [
+        "OMAX"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "waterjet_generic",
+      "label": "Waterjet controller-specific",
+      "technologies": [
+        "waterjet"
+      ],
+      "controller_families": [
+        "Vendor-specific"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "plasma_generic",
+      "label": "Plasma controller-specific",
+      "technologies": [
+        "plasma"
+      ],
+      "controller_families": [
+        "Vendor-specific"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "oxyfuel_generic",
+      "label": "Oxy-fuel controller-specific",
+      "technologies": [
+        "oxy_fuel"
+      ],
+      "controller_families": [
+        "Vendor-specific"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Nu există dialect universal: postul trebuie configurat pentru controller, sursă, cap, THC/kerf și secvențele M-code.",
+      "source": null
+    },
+    {
+      "id": "mitsubishi_edm",
+      "label": "Mitsubishi MV/FA Wire EDM",
+      "technologies": [
+        "wire_edm"
+      ],
+      "controller_families": [
+        "Mitsubishi EDM"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Necesită formatul nativ al controlerului, tehnologia de fir, compensări și parametri de tăiere validați.",
+      "source": null
+    },
+    {
+      "id": "sodick_edm",
+      "label": "Sodick VL/AL Wire EDM",
+      "technologies": [
+        "wire_edm"
+      ],
+      "controller_families": [
+        "Sodick"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Necesită formatul nativ al controlerului, tehnologia de fir, compensări și parametri de tăiere validați.",
+      "source": null
+    },
+    {
+      "id": "agie_edm",
+      "label": "GF AgieCharmilles CUT",
+      "technologies": [
+        "wire_edm"
+      ],
+      "controller_families": [
+        "GF Machining Solutions"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Necesită formatul nativ al controlerului, tehnologia de fir, compensări și parametri de tăiere validați.",
+      "source": null
+    },
+    {
+      "id": "fanuc_robocut",
+      "label": "FANUC ROBOCUT",
+      "technologies": [
+        "wire_edm"
+      ],
+      "controller_families": [
+        "FANUC ROBOCUT"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Necesită formatul nativ al controlerului, tehnologia de fir, compensări și parametri de tăiere validați.",
+      "source": null
+    },
+    {
+      "id": "baoma_edm",
+      "label": "Suzhou Baoma BM series",
+      "technologies": [
+        "wire_edm"
+      ],
+      "controller_families": [
+        "Baoma"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Necesită formatul nativ al controlerului, tehnologia de fir, compensări și parametri de tăiere validați.",
+      "source": null
+    },
+    {
+      "id": "marlin",
+      "label": "Marlin G-code",
+      "technologies": [
+        "additive_fdm",
+        "laser"
+      ],
+      "controller_families": [
+        "Marlin"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Flux aditiv separat: slicer, material, temperaturi, retractări, expunere sau parametri laser/pulbere. Nu reutiliza posturi subtractive.",
+      "source": null
+    },
+    {
+      "id": "klipper",
+      "label": "Klipper G-code",
+      "technologies": [
+        "additive_fdm"
+      ],
+      "controller_families": [
+        "Klipper"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Flux aditiv separat: slicer, material, temperaturi, retractări, expunere sau parametri laser/pulbere. Nu reutiliza posturi subtractive.",
+      "source": null
+    },
+    {
+      "id": "reprap_firmware",
+      "label": "RepRapFirmware / Duet",
+      "technologies": [
+        "additive_fdm",
+        "router"
+      ],
+      "controller_families": [
+        "RepRapFirmware"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Flux aditiv separat: slicer, material, temperaturi, retractări, expunere sau parametri laser/pulbere. Nu reutiliza posturi subtractive.",
+      "source": null
+    },
+    {
+      "id": "smoothieware_additive",
+      "label": "Smoothieware Additive",
+      "technologies": [
+        "additive_fdm"
+      ],
+      "controller_families": [
+        "Smoothieware"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Flux aditiv separat: slicer, material, temperaturi, retractări, expunere sau parametri laser/pulbere. Nu reutiliza posturi subtractive.",
+      "source": null
+    },
+    {
+      "id": "bambu",
+      "label": "Bambu Lab / Bambu Studio dialect",
+      "technologies": [
+        "additive_fdm"
+      ],
+      "controller_families": [
+        "Bambu firmware"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Flux aditiv separat: slicer, material, temperaturi, retractări, expunere sau parametri laser/pulbere. Nu reutiliza posturi subtractive.",
+      "source": null
+    },
+    {
+      "id": "prusa",
+      "label": "Prusa / PrusaSlicer dialect",
+      "technologies": [
+        "additive_fdm"
+      ],
+      "controller_families": [
+        "Marlin / Prusa firmware"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Flux aditiv separat: slicer, material, temperaturi, retractări, expunere sau parametri laser/pulbere. Nu reutiliza posturi subtractive.",
+      "source": null
+    },
+    {
+      "id": "ultimaker",
+      "label": "UltiMaker / Cura dialect",
+      "technologies": [
+        "additive_fdm"
+      ],
+      "controller_families": [
+        "Marlin / proprietary"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Flux aditiv separat: slicer, material, temperaturi, retractări, expunere sau parametri laser/pulbere. Nu reutiliza posturi subtractive.",
+      "source": null
+    },
+    {
+      "id": "chitu",
+      "label": "Chitu / CBD resin firmware",
+      "technologies": [
+        "additive_resin"
+      ],
+      "controller_families": [
+        "Chitu"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Flux aditiv separat: slicer, material, temperaturi, retractări, expunere sau parametri laser/pulbere. Nu reutiliza posturi subtractive.",
+      "source": null
+    },
+    {
+      "id": "photon",
+      "label": "Anycubic Photon / resin",
+      "technologies": [
+        "additive_resin"
+      ],
+      "controller_families": [
+        "Proprietary"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Flux aditiv separat: slicer, material, temperaturi, retractări, expunere sau parametri laser/pulbere. Nu reutiliza posturi subtractive.",
+      "source": null
+    },
+    {
+      "id": "lpbf_generic",
+      "label": "Metal LPBF machine-specific",
+      "technologies": [
+        "additive_metal"
+      ],
+      "controller_families": [
+        "Vendor-specific"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Flux aditiv separat: slicer, material, temperaturi, retractări, expunere sau parametri laser/pulbere. Nu reutiliza posturi subtractive.",
+      "source": null
+    },
+    {
+      "id": "abb_rapid",
+      "label": "ABB RAPID",
+      "technologies": [
+        "robotic_machining"
+      ],
+      "controller_families": [
+        "ABB"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Necesită cinematică robot, calibrare TCP, verificare singularități și simulare în mediul producătorului.",
+      "source": null
+    },
+    {
+      "id": "kuka_krl",
+      "label": "KUKA KRL",
+      "technologies": [
+        "robotic_machining"
+      ],
+      "controller_families": [
+        "KUKA"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Necesită cinematică robot, calibrare TCP, verificare singularități și simulare în mediul producătorului.",
+      "source": null
+    },
+    {
+      "id": "fanuc_robot",
+      "label": "FANUC TP/LS",
+      "technologies": [
+        "robotic_machining"
+      ],
+      "controller_families": [
+        "FANUC Robotics"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Necesită cinematică robot, calibrare TCP, verificare singularități și simulare în mediul producătorului.",
+      "source": null
+    },
+    {
+      "id": "yaskawa_inform",
+      "label": "Yaskawa INFORM",
+      "technologies": [
+        "robotic_machining"
+      ],
+      "controller_families": [
+        "Yaskawa"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Necesită cinematică robot, calibrare TCP, verificare singularități și simulare în mediul producătorului.",
+      "source": null
+    },
+    {
+      "id": "kawasaki_as",
+      "label": "Kawasaki AS",
+      "technologies": [
+        "robotic_machining"
+      ],
+      "controller_families": [
+        "Kawasaki"
+      ],
+      "status": "adapter_required",
+      "axes": [],
+      "notes": "Necesită cinematică robot, calibrare TCP, verificare singularități și simulare în mediul producătorului.",
+      "source": null
+    }
+  ]
+}

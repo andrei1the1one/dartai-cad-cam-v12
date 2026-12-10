@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ro" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>DartAi CAD/CAM</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #070b14;
+      color: #e2e8f0;
+      overscroll-behavior: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    input[type="range"].sim-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      background: #1e293b;
+      height: 6px;
+      border-radius: 999px;
+      outline: none;
+    }
+    input[type="range"].sim-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #00e5ff;
+      cursor: pointer;
+      box-shadow: 0 0 10px rgba(0, 229, 255, 0.7);
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="flex flex-col h-screen w-screen overflow-hidden select-none">
+
+  <!-- TOP HEADER -->
+  <header class="flex items-center justify-between px-3 py-2.5 bg-[#0d1322] border-b border-slate-800/80 shrink-0 z-20">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <div class="w-9 h-9 rounded-xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center shrink-0">
+        <svg class="w-5 h-5 text-cyan-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+          <path d="M2 17l10 5 10-5"/>
+          <path d="M2 12l10 5 10-5"/>
+        </svg>
+      </div>
+      <div class="min-w-0">
+        <h1 class="text-sm sm:text-base font-bold text-white leading-tight truncate">DartAi CAD/CAM</h1>
+        <p id="header-subtitle" class="text-[11px] sm:text-xs text-slate-400 truncate">8 entități | 100x70 mm (Demo)</p>
+      </div>
+    </div>
+
+    <button onclick="switchTab('post')" class="px-3 py-1.5 rounded-full bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/40 text-cyan-300 text-xs font-semibold transition flex items-center gap-1.5 shrink-0">
+      <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+      <span id="badge-machine-name">Haas DS-30Y</span>
+    </button>
+  </header>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="flex-1 relative overflow-hidden flex flex-col">
+
+    <!-- ==================== TAB 1: CAD / 3D / 4D ==================== -->
+    <section id="tab-cad" class="flex-1 flex flex-col h-full overflow-hidden">
+      <!-- Action Toolbar -->
+      <div class="bg-[#0b111e] border-b border-slate-800/80 px-3 py-2 space-y-2 shrink-0">
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+          <label class="cursor-pointer px-3 py-1.5 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-xs flex items-center gap-1.5 shrink-0 transition">
+            <span>+ Import Fișier</span>
+            <input type="file" class="hidden" accept=".dxf,.svg,.step,.stp,.nc,.tap,.gcode,.json,.txt" onchange="handleFileImport(event)" />
+          </label>
+          <button onclick="switchTab('ai')" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs flex items-center gap-1.5 shrink-0 transition">
+            <span>AI Gemini 4 Hydrogen</span>
+          </button>
+          <button onclick="openPasteModal()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-semibold text-xs shrink-0 transition">
+            Paste G-Code
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between gap-2 overflow-x-auto no-scrollbar">
+          <div class="flex items-center gap-1.5">
+            <button onclick="loadDemoGeometry()" class="px-2.5 py-1 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 text-xs font-medium shrink-0 transition">
+              Demo
+            </button>
+            <div class="flex items-center bg-[#11192c] p-0.5 rounded-lg border border-slate-800">
+              <button onclick="setViewMode('2D')" id="btn-mode-2D" class="px-2.5 py-1 rounded-md text-xs font-semibold transition">2D</button>
+              <button onclick="setViewMode('2.5D')" id="btn-mode-2.5D" class="px-2.5 py-1 rounded-md text-xs font-semibold transition">2.5D</button>
+              <button onclick="setViewMode('3D')" id="btn-mode-3D" class="px-2.5 py-1 rounded-md text-xs font-semibold transition">3D</button>
+              <button onclick="setViewMode('4D')" id="btn-mode-4D" class="px-2.5 py-1 rounded-md text-xs font-semibold transition">4D</button>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-1 shrink-0">
+            <button onclick="zoomCanvas(1.2)" class="w-7 h-7 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-sm font-bold flex items-center justify-center">+</button>
+            <button onclick="zoomCanvas(0.83)" class="w-7 h-7 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-sm font-bold flex items-center justify-center">-</button>
+            <button onclick="resetCamera()" title="Resetare Cameră" class="w-7 h-7 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center justify-center">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                <path d="M3 3v5h5"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Canvas Viewport -->
+      <div id="canvas-container" class="relative flex-1 bg-[#0b111e] overflow-hidden cursor-grab active:cursor-grabbing">
+        <canvas id="cad-canvas" class="block w-full h-full"></canvas>
+
+        <!-- Live Coordinates HUD -->
+        <div class="absolute top-3 left-3 pointer-events-none bg-[#0d1322]/85 backdrop-blur-md border border-slate-700/70 rounded-xl px-3 py-2 shadow-lg">
+          <div id="hud-coords" class="font-mono text-xs font-semibold text-cyan-300">X: 0.00 Y: 0.00 Z: 5.00</div>
+          <div id="hud-status" class="text-[11px] text-emerald-400 font-medium mt-0.5">Pregătit</div>
+        </div>
+
+        <!-- 4D Work Time HUD -->
+        <div id="hud-4d-panel" class="hidden absolute top-3 right-3 pointer-events-none bg-[#0d1322]/90 backdrop-blur-md border border-cyan-500/40 rounded-xl px-3.5 py-2.5 shadow-lg shadow-cyan-500/10 min-w-[200px]">
+          <div class="flex items-center justify-between gap-2 border-b border-slate-700/70 pb-1.5 mb-1.5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-cyan-400">Timp de Lucru (4D)</span>
+            <span id="hud-4d-pct" class="font-mono text-xs font-bold text-white">0%</span>
+          </div>
+          <div class="space-y-1 text-xs">
+            <div class="flex justify-between gap-3">
+              <span class="text-slate-400">Timp Total:</span>
+              <span id="hud-4d-total" class="font-mono font-semibold text-slate-200">00:00</span>
+            </div>
+            <div class="flex justify-between gap-3">
+              <span class="text-slate-400">Timp Scurs:</span>
+              <span id="hud-4d-elapsed" class="font-mono font-semibold text-emerald-400">00:00</span>
+            </div>
+            <div class="flex justify-between gap-3">
+              <span class="text-slate-400">Timp Rămas:</span>
+              <span id="hud-4d-remaining" class="font-mono font-semibold text-amber-300">00:00</span>
+            </div>
+            <div class="flex justify-between gap-3">
+              <span class="text-slate-400">RPM / Avans:</span>
+              <span id="hud-4d-params" class="font-mono font-semibold text-cyan-300">1800 / F250</span>
+            </div>
+            <div class="pt-1 border-t border-slate-800 text-[11px] text-cyan-300 truncate" id="hud-4d-op">
+              Operație: Pregătire
+            </div>
+          </div>
+        </div>
+
+        <div class="absolute bottom-2.5 right-3 pointer-events-none text-[11px] text-slate-500 bg-[#070b14]/70 px-2 py-0.5 rounded">
+          Drag: Pan | 3D/4D: Orbitare
+        </div>
+      </div>
+
+      <!-- Simulation Controls Bar -->
+      <div class="bg-[#0d1322] border-t border-slate-800/80 px-3 py-2.5 space-y-2 shrink-0">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5">
+            <button onclick="simStep(-0.05)" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center justify-center text-xs font-bold">|&lt;&lt;</button>
+            <button onclick="togglePlay()" id="btn-play-pause" class="px-4 h-9 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs flex items-center gap-1.5 shadow-sm shadow-cyan-500/20">
+              <span id="play-icon">▶</span>
+              <span id="play-text">Play</span>
+            </button>
+            <button onclick="stopSim()" class="w-9 h-9 rounded-lg bg-rose-600/90 hover:bg-rose-500 text-white flex items-center justify-center text-xs font-bold">■</button>
+            <button onclick="simStep(0.05)" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center justify-center text-xs font-bold">&gt;&gt;|</button>
+          </div>
+
+          <div class="flex items-center gap-1.5">
+            <span class="text-[11px] text-slate-400 hidden sm:inline">Viteză:</span>
+            <select id="sim-speed" onchange="changeSpeed(this.value)" class="h-9 px-2.5 rounded-lg bg-slate-800 border border-slate-700 text-cyan-300 font-mono text-xs font-semibold outline-none focus:border-cyan-500">
+              <option value="0.025">0,025x</option>
+              <option value="0.1">0.1x</option>
+              <option value="0.5">0.5x</option>
+              <option value="1" selected>1x</option>
+              <option value="2">2x</option>
+              <option value="5">5x</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <input type="range" id="sim-slider" class="sim-slider flex-1" min="0" max="100" step="0.1" value="0" oninput="seekSim(this.value)" />
+          <span id="sim-progress-text" class="font-mono text-xs font-semibold text-cyan-400 w-10 text-right">0%</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: AI GEMINI 4 HYDROGEN ==================== -->
+    <section id="tab-ai" class="hidden flex-1 overflow-y-auto p-3 sm:p-5 space-y-4 bg-[#070b14]">
+      <div class="bg-[#0d1322] border border-cyan-500/30 rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm sm:text-base font-bold text-white flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-pulse"></span>
+            Asistent AI: Gemini 4 Hydrogen
+          </h2>
+          <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">ACTIV</span>
+        </div>
+        <p class="text-xs text-slate-400 leading-relaxed">
+          Descrie piesa, lipește cote sau încarcă o poză cu desenul tehnic. <strong class="text-cyan-300">Gemini 4 Hydrogen</strong> generează automat geometria CAD sau codul G/M pentru mașina selectată.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <label class="cursor-pointer py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs flex items-center justify-center gap-2 transition">
+            <span>Fă Poză Desen</span>
+            <input type="file" accept="image/*" capture="environment" class="hidden" onchange="handleImageUpload(event)" />
+          </label>
+          <label class="cursor-pointer py-2.5 px-4 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white font-semibold text-xs flex items-center justify-center gap-2 transition">
+            <span>Încarcă Imagine</span>
+            <input type="file" accept="image/*" class="hidden" onchange="handleImageUpload(event)" />
+          </label>
+        </div>
+
+        <textarea id="ai-prompt-input" rows="3"
+          class="w-full rounded-xl bg-[#070b14] border border-slate-700 focus:border-cyan-500 p-3 text-xs text-slate-200 placeholder-slate-500 outline-none resize-none"
+          placeholder="Ex: Flanșă D80 cu gaură centrală D30 și 4 găuri M8 pe cerc D58, adâncime 10mm..."></textarea>
+
+        <button onclick="askGeminiHydrogen()" id="btn-ai-gen" class="w-full py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs transition shadow-sm shadow-cyan-500/20">
+          Generează cu Gemini 4 Hydrogen
+        </button>
+
+        <div id="ai-response-box" class="hidden bg-[#070b14] border border-slate-800 rounded-xl p-3 text-xs text-emerald-400 font-mono whitespace-pre-wrap max-h-48 overflow-y-auto"></div>
+
+        <div class="pt-1">
+          <div class="text-[11px] text-slate-400 mb-2 font-medium">Presetări Rapide:</div>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="applyPreset('flansa')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs text-cyan-300 font-medium">Flanșă Ø80/Ø30</button>
+            <button onclick="applyPreset('arbore')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs text-cyan-300 font-medium">Arbore Strung</button>
+            <button onclick="applyPreset('buzunar')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs text-cyan-300 font-medium">Buzunar + Găuri</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: POST & NC ==================== -->
+    <section id="tab-post" class="hidden flex-1 overflow-y-auto p-3 sm:p-5 space-y-4 bg-[#070b14]">
+      <div class="bg-[#0d1322] border border-slate-800 rounded-2xl p-4 space-y-3">
+        <h2 class="text-sm sm:text-base font-bold text-white">Mașină & Post-Procesor CNC</h2>
+        <div>
+          <label class="block text-[11px] text-slate-400 mb-1">Selectare Mașină</label>
+          <select id="select-machine" onchange="onMachineChange()" class="w-full rounded-xl bg-[#070b14] border border-slate-700 px-3 py-2 text-xs text-white outline-none focus:border-cyan-500">
+            <option value="haas_ds30y">Haas DS-30Y (Strung Y-Axis / Fanuc-Haas NGC)</option>
+            <option value="victor_a26y">Victor Vturn A26Y (Fanuc 0i-TF)</option>
+            <option value="bm400">BM400 Suzhou (Mitsubishi M80)</option>
+            <option value="bmw300">BMW-300 (Centru Vertical / Fanuc 0i-MF)</option>
+            <option value="doosan_dnm">Doosan DNM 5700 (Fanuc 0i-MF)</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1">
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">Nr. Program</label>
+            <input type="text" id="nc-prog" value="O1001" oninput="updateGCodePreview()" class="w-full rounded-xl bg-[#070b14] border border-slate-700 px-3 py-2 text-xs font-mono text-white outline-none focus:border-cyan-500" />
+          </div>
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">Scula (T)</label>
+            <input type="number" id="nc-tool" value="1" oninput="updateGCodePreview()" class="w-full rounded-xl bg-[#070b14] border border-slate-700 px-3 py-2 text-xs font-mono text-white outline-none focus:border-cyan-500" />
+          </div>
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">RPM (S)</label>
+            <input type="number" id="nc-rpm" value="1800" oninput="updateGCodePreview(); update4DTimeHUD();" class="w-full rounded-xl bg-[#070b14] border border-slate-700 px-3 py-2 text-xs font-mono text-white outline-none focus:border-cyan-500" />
+          </div>
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">Avans (F mm/min)</label>
+            <input type="number" id="nc-feed" value="250" oninput="updateGCodePreview(); update4DTimeHUD();" class="w-full rounded-xl bg-[#070b14] border border-slate-700 px-3 py-2 text-xs font-mono text-white outline-none focus:border-cyan-500" />
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-[#0d1322] border border-slate-800 rounded-2xl p-4 space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-300">Previzualizare G-Code</h3>
+          <div class="flex gap-2">
+            <button onclick="copyGCode()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-bold text-xs">Copiază</button>
+            <button onclick="downloadGCode()" class="px-3 py-1.5 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs">Descarcă .NC</button>
+          </div>
+        </div>
+        <pre id="gcode-preview" class="bg-[#070b14] border border-slate-800 rounded-xl p-3 text-[11px] font-mono text-emerald-400 overflow-x-auto max-h-56 leading-relaxed"></pre>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BOTTOM NAVIGATION TABS -->
+  <nav class="bg-[#0d1322] border-t border-slate-800/90 grid grid-cols-3 shrink-0 z-20">
+    <button onclick="switchTab('cad')" id="nav-cad" class="py-2.5 text-xs font-semibold flex flex-col items-center justify-center border-t-2 border-cyan-400 text-cyan-400 bg-cyan-500/5">
+      <span>CAD / 3D / 4D</span>
+    </button>
+    <button onclick="switchTab('ai')" id="nav-ai" class="py-2.5 text-xs font-semibold flex flex-col items-center justify-center border-t-2 border-transparent text-slate-400 hover:text-slate-200">
+      <span>AI Hydrogen</span>
+    </button>
+    <button onclick="switchTab('post')" id="nav-post" class="py-2.5 text-xs font-semibold flex flex-col items-center justify-center border-t-2 border-transparent text-slate-400 hover:text-slate-200">
+      <span>Post &amp; NC</span>
+    </button>
+  </nav>
+
+  <!-- PASTE G-CODE MODAL -->
+  <div id="paste-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-[#0d1322] border border-slate-700 rounded-2xl w-full max-w-md p-4 space-y-3 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 class="text-sm font-bold text-white">Paste G-Code</h3>
+        <button onclick="closePasteModal()" class="text-slate-400 hover:text-white text-lg font-bold">&times;</button>
+      </div>
+      <textarea id="paste-textarea" rows="6" class="w-full rounded-xl bg-[#070b14] border border-slate-700 p-3 text-xs font-mono text-slate-200 outline-none focus:border-cyan-500" placeholder="G00 X0 Y0 Z5&#10;G01 Z-2 F250&#10;G01 X50 Y0..."></textarea>
+      <div class="flex justify-end gap-2">
+        <button onclick="closePasteModal()" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 text-xs font-semibold">Anulează</button>
+        <button onclick="processPastedText()" class="px-4 py-1.5 rounded-lg bg-cyan-500 text-slate-950 text-xs font-bold">Încarcă în CAD</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="hidden fixed bottom-16 left-1/2 -translate-x-1/2 z-50 bg-slate-900 border border-cyan-500/40 text-cyan-300 px-4 py-2 rounded-full text-xs font-semibold shadow-lg">
+    Mesaj
+  </div>
+
+  <script>
+    const MACHINES = {
+      haas_ds30y: { name: 'Haas DS-30Y', controller: 'Haas NGC', ext: '.nc' },
+      victor_a26y: { name: 'Victor Vturn A26Y', controller: 'Fanuc 0i-TF', ext: '.nc' },
+      bm400: { name: 'BM400 Suzhou', controller: 'Mitsubishi M80', ext: '.nc' },
+      bmw300: { name: 'BMW-300', controller: 'Fanuc 0i-MF', ext: '.nc' },
+      doosan_dnm: { name: 'Doosan DNM 5700', controller: 'Fanuc 0i-MF', ext: '.nc' }
+    };
+
+    let state = {
+      viewMode: '3D',
+      entities: [],
+      stock: { w: 100, h: 70, label: 'Demo' },
+      sim: { playing: false, progress: 0, speed: 1, lastTimestamp: 0 },
+      camera: { panX: 0, panY: 0, zoom: 2.8, rotX: 0.75, rotY: -0.55 },
+      machine: MACHINES.haas_ds30y,
+      uploadedImageBase64: null
+    };
+
+    const canvas = document.getElementById('cad-canvas');
+    const ctx = canvas.getContext('2d');
+
+    window.onload = function () {
+      initCanvasEvents();
+      loadDemoGeometry();
+      setViewMode('3D');
+      requestAnimationFrame(renderLoop);
+    };
+
+    function loadDemoGeometry() {
+      const pts = [];
+      pts.push({ x: 10, y: 10, z: 5, type: 'rapid', op: 'Poziționare Contur' });
+      pts.push({ x: 10, y: 10, z: -2, type: 'cut', op: 'Contur Exterior' });
+      pts.push({ x: 90, y: 10, z: -2, type: 'cut', op: 'Contur Exterior' });
+      pts.push({ x: 90, y: 60, z: -2, type: 'cut', op: 'Contur Exterior' });
+      pts.push({ x: 10, y: 60, z: -2, type: 'cut', op: 'Contur Exterior' });
+      pts.push({ x: 10, y: 10, z: -2, type: 'cut', op: 'Contur Exterior' });
+      pts.push({ x: 10, y: 10, z: 5, type: 'rapid', op: 'Retragere' });
+
+      const cx = 50, cy = 35, r = 15;
+      pts.push({ x: cx + r, y: cy, z: 5, type: 'rapid', op: 'Poziționare Gaură Ø30' });
+      for (let i = 0; i <= 36; i++) {
+        const a = (i / 36) * Math.PI * 2;
+        pts.push({ x: cx + Math.cos(a) * r, y: cy + Math.sin(a) * r, z: -4, type: 'cut', op: 'Frezare Gaură Ø30' });
+      }
+      pts.push({ x: cx + r, y: cy, z: 5, type: 'rapid', op: 'Finalizare' });
+
+      state.entities = pts;
+      state.stock = { w: 100, h: 70, label: 'Demo' };
+      document.getElementById('header-subtitle').textContent = '8 entități | 100x70 mm (Demo)';
+      stopSim();
+      updateGCodePreview();
+      update4DTimeHUD();
+    }
+
+    function applyPreset(type) {
+      const pts = [];
+      if (type === 'flansa') {
+        document.getElementById('ai-prompt-input').value = 'Flanșă D80 cu gaură centrală D30 și 4 găuri M8 pe cerc D58';
+        const cx = 40, cy = 40;
+        pts.push({ x: cx + 40, y: cy, z: 5, type: 'rapid', op: 'Poziționare' });
+        for (let i = 0; i <= 40; i++) {
+          const a = (i / 40) * Math.PI * 2;
+          pts.push({ x: cx + Math.cos(a) * 40, y: cy + Math.sin(a) * 40, z: -5, type: 'cut', op: 'Contur Flanșă Ø80' });
+        }
+        pts.push({ x: cx + 15, y: cy, z: 5, type: 'rapid', op: 'Gaură Centrală' });
+        for (let i = 0; i <= 32; i++) {
+          const a = (i / 32) * Math.PI * 2;
+          pts.push({ x: cx + Math.cos(a) * 15, y: cy + Math.sin(a) * 15, z: -10, type: 'cut', op: 'Gaură Ø30' });
+        }
+        state.stock = { w: 80, h: 80, label: 'AI Hydrogen' };
+      } else if (type === 'arbore') {
+        document.getElementById('ai-prompt-input').value = 'Arbore trepte D40 L30, D25 L50';
+        pts.push({ x: 0, y: 0, z: 5, type: 'rapid', op: 'Poziționare Strung' });
+        pts.push({ x: 0, y: 12.5, z: 0, type: 'cut', op: 'Strunjire Ø25' });
+        pts.push({ x: 50, y: 12.5, z: 0, type: 'cut', op: 'Strunjire Ø25 L50' });
+        pts.push({ x: 50, y: 20, z: 0, type: 'cut', op: 'Umăr Ø40' });
+        pts.push({ x: 80, y: 20, z: 0, type: 'cut', op: 'Strunjire Ø40 L30' });
+        state.stock = { w: 80, h: 40, label: 'AI Strung' };
+      } else {
+        document.getElementById('ai-prompt-input').value = 'Buzunar rectangular 60x40mm';
+        pts.push({ x: 20, y: 15, z: 5, type: 'rapid', op: 'Poziționare Buzunar' });
+        pts.push({ x: 20, y: 15, z: -4, type: 'cut', op: 'Buzunar 60x40' });
+        pts.push({ x: 80, y: 15, z: -4, type: 'cut', op: 'Buzunar 60x40' });
+        pts.push({ x: 80, y: 55, z: -4, type: 'cut', op: 'Buzunar 60x40' });
+        pts.push({ x: 20, y: 55, z: -4, type: 'cut', op: 'Buzunar 60x40' });
+        pts.push({ x: 20, y: 15, z: -4, type: 'cut', op: 'Buzunar 60x40' });
+        state.stock = { w: 100, h: 70, label: 'AI Buzunar' };
+      }
+      state.entities = pts;
+      stopSim();
+      updateGCodePreview();
+      update4DTimeHUD();
+      switchTab('cad');
+      showToast('Geometrie generată!');
+    }
+
+    // ==================== GEMINI 4 HYDROGEN API ====================
+    async function askGeminiHydrogen() {
+      const prompt = document.getElementById('ai-prompt-input').value.trim();
+      if (!prompt && !state.uploadedImageBase64) {
+        return showToast('Introdu o descriere sau încarcă o poză!');
+      }
+
+      const btn = document.getElementById('btn-ai-gen');
+      const resBox = document.getElementById('ai-response-box');
+      btn.disabled = true;
+      btn.textContent = 'Gemini 4 Hydrogen procesează...';
+      resBox.classList.remove('hidden');
+      resBox.textContent = 'Se generează codul CNC și parametrii...';
+
+      const apiKey = "";
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+      const parts = [{
+        text: `Ești Gemini 4 Hydrogen, asistent expert CAD/CAM pentru mașini CNC (${state.machine.name}). Răspunde concis în română și oferă un bloc de G-code valid (G00, G01) cu coordonate X, Y, Z pentru cererea: ${prompt || 'Analizează desenul tehnic atașat'}`
+      }];
+
+      if (state.uploadedImageBase64) {
+        parts.push({
+          inlineData: { mimeType: 'image/jpeg', data: state.uploadedImageBase64 }
+        });
+      }
+
+      try {
+        const response = await fetch(apiUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ contents: [{ parts }] })
+        });
+        const data = await response.json();
+        const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (text) {
+          resBox.textContent = text;
+          // Auto-parse any X/Y/Z coordinates from response into viewport
+          parseGCodeIntoViewport(text);
+          showToast('Generat cu Gemini 4 Hydrogen!');
+        } else {
+          resBox.textContent = 'Răspuns gol. Se aplică presetarea parametrică locală.';
+          applyPreset('flansa');
+        }
+      } catch (err) {
+        resBox.textContent = 'Mod offline activat. Se generează geometria parametrică locală.';
+        applyPreset('flansa');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Generează cu Gemini 4 Hydrogen';
+      }
+    }
+
+    function parseGCodeIntoViewport(text) {
+      const lines = text.split('\n');
+      const pts = [];
+      let cx = 0, cy = 0, cz = 5;
+      lines.forEach(line => {
+        const xm = line.match(/X(-?\d+\.?\d*)/i);
+        const ym = line.match(/Y(-?\d+\.?\d*)/i);
+        const zm = line.match(/Z(-?\d+\.?\d*)/i);
+        if (xm || ym || zm) {
+          if (xm) cx = parseFloat(xm[1]);
+          if (ym) cy = parseFloat(ym[1]);
+          if (zm) cz = parseFloat(zm[1]);
+          pts.push({ x: cx, y: cy, z: cz, type: /G0?0\b/i.test(line) ? 'rapid' : 'cut', op: 'AI Gemini 4 Hydrogen' });
+        }
+      });
+      if (pts.length > 1) {
+        state.entities = pts;
+        stopSim();
+        updateGCodePreview();
+        update4DTimeHUD();
+      }
+    }
+
+    // ==================== RENDERING & 4D SIMULATION ====================
+    function resizeCanvas() {
+      const c = document.getElementById('canvas-container');
+      if (!c) return;
+      const r = c.getBoundingClientRect();
+      if (canvas.width !== r.width || canvas.height !== r.height) {
+        canvas.width = r.width;
+        canvas.height = r.height;
+      }
+    }
+
+    function project(x, y, z) {
+      const cx = x - state.stock.w / 2;
+      const cy = y - state.stock.h / 2;
+      let px = cx, py = -cy;
+
+      if (state.viewMode !== '2D') {
+        const rx = state.viewMode === '2.5D' ? 0.85 : state.camera.rotX;
+        const ry = state.viewMode === '2.5D' ? -0.45 : state.camera.rotY;
+        const cosY = Math.cos(ry), sinY = Math.sin(ry);
+        const x1 = cx * cosY - cy * sinY;
+        const y1 = cx * sinY + cy * cosY;
+        const cosX = Math.cos(rx), sinX = Math.sin(rx);
+        const y2 = y1 * cosX - z * sinX;
+        px = x1;
+        py = -y2;
+      }
+
+      return {
+        x: canvas.width / 2 + state.camera.panX + px * state.camera.zoom,
+        y: canvas.height / 2 + state.camera.panY + py * state.camera.zoom
+      };
+    }
+
+    function renderLoop(timestamp) {
+      resizeCanvas();
+      if (state.sim.playing) {
+        if (!state.sim.lastTimestamp) state.sim.lastTimestamp = timestamp;
+        const dt = (timestamp - state.sim.lastTimestamp) / 1000;
+        state.sim.lastTimestamp = timestamp;
+        state.sim.progress += dt * 0.08 * state.sim.speed;
+        if (state.sim.progress >= 1) {
+          state.sim.progress = 1;
+          state.sim.playing = false;
+          updatePlayButton();
+        }
+        updateSimUI();
+      } else {
+        state.sim.lastTimestamp = timestamp;
+      }
+      drawScene();
+      requestAnimationFrame(renderLoop);
+    }
+
+    function drawScene() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      // Grid
+      ctx.strokeStyle = 'rgba(30, 41, 59, 0.45)';
+      ctx.lineWidth = 1;
+      for (let gx = 0; gx <= state.stock.w; gx += 10) {
+        const p1 = project(gx, 0, 0), p2 = project(gx, state.stock.h, 0);
+        ctx.beginPath(); ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.stroke();
+      }
+      for (let gy = 0; gy <= state.stock.h; gy += 10) {
+        const p1 = project(0, gy, 0), p2 = project(state.stock.w, gy, 0);
+        ctx.beginPath(); ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.stroke();
+      }
+
+      const pts = state.entities;
+      if (pts.length < 2) return;
+
+      const totalSegs = pts.length - 1;
+      const activeSegFloat = state.sim.progress * totalSegs;
+      const activeSegIdx = Math.min(Math.floor(activeSegFloat), totalSegs - 1);
+      const segT = activeSegFloat - activeSegIdx;
+
+      for (let i = 0; i < totalSegs; i++) {
+        const a = pts[i], b = pts[i + 1];
+        const pa = project(a.x, a.y, a.z), pb = project(b.x, b.y, b.z);
+        const isExecuted = state.sim.progress === 0 || i <= activeSegIdx;
+
+        ctx.beginPath();
+        ctx.moveTo(pa.x, pa.y);
+        ctx.lineTo(pb.x, pb.y);
+        if (b.type === 'rapid') {
+          ctx.setLineDash([4, 4]);
+          ctx.strokeStyle = isExecuted ? 'rgba(251, 191, 36, 0.55)' : 'rgba(100, 116, 139, 0.25)';
+          ctx.lineWidth = 1.2;
+        } else {
+          ctx.setLineDash([]);
+          ctx.strokeStyle = isExecuted ? '#00e5ff' : 'rgba(0, 229, 255, 0.18)';
+          ctx.lineWidth = isExecuted ? 2.2 : 1.2;
+        }
+        ctx.stroke();
+      }
+      ctx.setLineDash([]);
+
+      const curA = pts[activeSegIdx], curB = pts[activeSegIdx + 1];
+      const tx = curA.x + (curB.x - curA.x) * segT;
+      const ty = curA.y + (curB.y - curA.y) * segT;
+      const tz = curA.z + (curB.z - curA.z) * segT;
+      const tp = project(tx, ty, tz);
+
+      ctx.beginPath();
+      ctx.arc(tp.x, tp.y, 6, 0, Math.PI * 2);
+      ctx.fillStyle = curB.type === 'rapid' ? '#fbbf24' : '#ffffff';
+      ctx.fill();
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = '#00e5ff';
+      ctx.stroke();
+
+      document.getElementById('hud-coords').textContent = `X: ${tx.toFixed(2)} Y: ${ty.toFixed(2)} Z: ${tz.toFixed(2)}`;
+      document.getElementById('hud-status').textContent = curB.type === 'rapid' ? 'Mișcare Rapidă (G00)' : 'Așchiere Activă (G01)';
+      if (state.viewMode === '4D') {
+        document.getElementById('hud-4d-op').textContent = `Operație: ${curB.op || 'Prelucrare'}`;
+      }
+    }
+
+    function initCanvasEvents() {
+      let dragging = false, lx = 0, ly = 0;
+      const start = (x, y) => { dragging = true; lx = x; ly = y; };
+      const move = (x, y) => {
+        if (!dragging) return;
+        const dx = x - lx, dy = y - ly;
+        lx = x; ly = y;
+        if (state.viewMode === '3D' || state.viewMode === '4D') {
+          state.camera.rotY += dx * 0.008;
+          state.camera.rotX = Math.max(0.1, Math.min(Math.PI / 2, state.camera.rotX + dy * 0.008));
+        } else {
+          state.camera.panX += dx;
+          state.camera.panY += dy;
+        }
+      };
+      const end = () => { dragging = false; };
+
+      canvas.addEventListener('mousedown', e => start(e.clientX, e.clientY));
+      window.addEventListener('mousemove', e => move(e.clientX, e.clientY));
+      window.addEventListener('mouseup', end);
+      canvas.addEventListener('touchstart', e => { if (e.touches.length === 1) start(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
+      canvas.addEventListener('touchmove', e => { if (e.touches.length === 1) move(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
+      canvas.addEventListener('touchend', end);
+    }
+
+    function zoomCanvas(f) { state.camera.zoom = Math.max(0.5, Math.min(15, state.camera.zoom * f)); }
+    function resetCamera() { state.camera = { panX: 0, panY: 0, zoom: 2.8, rotX: 0.75, rotY: -0.55 }; }
+
+    function setViewMode(mode) {
+      state.viewMode = mode;
+      ['2D', '2.5D', '3D', '4D'].forEach(m => {
+        const btn = document.getElementById(`btn-mode-${m}`);
+        btn.className = m === mode
+          ? 'px-2.5 py-1 rounded-md text-xs font-bold bg-cyan-500 text-slate-950 transition'
+          : 'px-2.5 py-1 rounded-md text-xs font-semibold text-slate-400 hover:text-white transition';
+      });
+      document.getElementById('hud-4d-panel').classList.toggle('hidden', mode !== '4D');
+      if (mode === '4D') update4DTimeHUD();
+    }
+
+    function calculateTotalSeconds() {
+      const pts = state.entities;
+      if (pts.length < 2) return 0;
+      const feed = parseFloat(document.getElementById('nc-feed').value) || 250;
+      let sec = 0;
+      for (let i = 0; i < pts.length - 1; i++) {
+        const dist = Math.hypot(pts[i + 1].x - pts[i].x, pts[i + 1].y - pts[i].y, pts[i + 1].z - pts[i].z);
+        sec += (dist / (pts[i + 1].type === 'rapid' ? 3000 : feed)) * 60;
+      }
+      return Math.max(1, Math.round(sec));
+    }
+
+    function formatTime(s) {
+      return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+    }
+
+    function update4DTimeHUD() {
+      const total = calculateTotalSeconds();
+      const elapsed = Math.round(total * state.sim.progress);
+      const rpm = document.getElementById('nc-rpm').value || 1800;
+      const feed = document.getElementById('nc-feed').value || 250;
+      document.getElementById('hud-4d-total').textContent = formatTime(total);
+      document.getElementById('hud-4d-elapsed').textContent = formatTime(elapsed);
+      document.getElementById('hud-4d-remaining').textContent = formatTime(Math.max(0, total - elapsed));
+      document.getElementById('hud-4d-pct').textContent = `${Math.round(state.sim.progress * 100)}%`;
+      document.getElementById('hud-4d-params').textContent = `${rpm} / F${feed}`;
+    }
+
+    function togglePlay() {
+      if (state.sim.progress >= 1) state.sim.progress = 0;
+      state.sim.playing = !state.sim.playing;
+      state.sim.lastTimestamp = 0;
+      updatePlayButton();
+    }
+    function stopSim() { state.sim.playing = false; state.sim.progress = 0; updatePlayButton(); updateSimUI(); }
+    function simStep(d) { state.sim.playing = false; state.sim.progress = Math.max(0, Math.min(1, state.sim.progress + d)); updatePlayButton(); updateSimUI(); }
+    function seekSim(v) { state.sim.progress = parseFloat(v) / 100; updateSimUI(); }
+    function changeSpeed(v) { state.sim.speed = parseFloat(v); }
+    function updatePlayButton() {
+      document.getElementById('play-icon').textContent = state.sim.playing ? '⏸' : '▶';
+      document.getElementById('play-text').textContent = state.sim.playing ? 'Pauză' : 'Play';
+    }
+    function updateSimUI() {
+      document.getElementById('sim-slider').value = state.sim.progress * 100;
+      document.getElementById('sim-progress-text').textContent = `${Math.round(state.sim.progress * 100)}%`;
+      if (state.viewMode === '4D') update4DTimeHUD();
+    }
+
+    function switchTab(tab) {
+      ['cad', 'ai', 'post'].forEach(t => {
+        document.getElementById(`tab-${t}`).classList.toggle('hidden', t !== tab);
+        document.getElementById(`nav-${t}`).className = t === tab
+          ? 'py-2.5 text-xs font-semibold flex flex-col items-center justify-center border-t-2 border-cyan-400 text-cyan-400 bg-cyan-500/5'
+          : 'py-2.5 text-xs font-semibold flex flex-col items-center justify-center border-t-2 border-transparent text-slate-400 hover:text-slate-200';
+      });
+    }
+
+    function openPasteModal() { document.getElementById('paste-modal').classList.remove('hidden'); }
+    function closePasteModal() { document.getElementById('paste-modal').classList.add('hidden'); }
+    function processPastedText() {
+      const text = document.getElementById('paste-textarea').value.trim();
+      closePasteModal();
+      if (text) parseGCodeIntoViewport(text);
+    }
+
+    function handleFileImport(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => { parseGCodeIntoViewport(ev.target.result); showToast(`Importat: ${file.name}`); };
+      reader.readAsText(file);
+    }
+
+    function handleImageUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        state.uploadedImageBase64 = ev.target.result.split(',')[1];
+        showToast(`Imagine încărcată: ${file.name}`);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function onMachineChange() {
+      const key = document.getElementById('select-machine').value;
+      state.machine = MACHINES[key] || MACHINES.haas_ds30y;
+      document.getElementById('badge-machine-name').textContent = state.machine.name;
+      updateGCodePreview();
+    }
+
+    function updateGCodePreview() {
+      const prog = document.getElementById('nc-prog').value || 'O1001';
+      const tool = document.getElementById('nc-tool').value || '1';
+      const rpm = document.getElementById('nc-rpm').value || '1800';
+      const feed = document.getElementById('nc-feed').value || '250';
+      const lines = [`%`, `${prog} (${state.machine.name} - ${state.machine.controller})`, `G90 G17 G40 G49 G80`, `T${tool} M06`, `S${rpm} M03`, `M08`];
+      state.entities.slice(0, 15).forEach(p => {
+        lines.push(`${p.type === 'rapid' ? 'G00' : 'G01'} X${p.x.toFixed(2)} Y${p.y.toFixed(2)} Z${p.z.toFixed(2)}${p.type === 'rapid' ? '' : ` F${feed}`}`);
+      });
+      if (state.entities.length > 15) lines.push(`... (+${state.entities.length - 15} linii)`);
+      lines.push(`M09`, `M05`, `G28 G91 Z0.`, `M30`, `%`);
+      document.getElementById('gcode-preview').textContent = lines.join('\n');
+    }
+
+    function copyGCode() {
+      const el = document.createElement('textarea');
+      el.value = document.getElementById('gcode-preview').textContent;
+      document.body.appendChild(el);
+      el.select();
+      document.execCommand('copy');
+      document.body.removeChild(el);
+      showToast('G-Code copiat!');
+    }
+
+    function downloadGCode() {
+      const prog = document.getElementById('nc-prog').value || 'O1001';
+      const blob = new Blob([document.getElementById('gcode-preview').textContent], { type: 'text/plain' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `${prog}${state.machine.ext}`;
+      a.click();
+      showToast(`Descărcat ${prog}${state.machine.ext}`);
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.add('hidden'), 2600);
+    }
+  </script>
+</body>
+</html>

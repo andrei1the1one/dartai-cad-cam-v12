@@ -1,0 +1,2630 @@
+{
+  "schema_version": 1,
+  "catalog_version": "2.2-stage2",
+  "generated_at": "2026-12-08",
+  "policy": "Controller families are discovery metadata, not machine definitions or postprocessor approvals. Fail closed for NC generation.",
+  "counts": {
+    "controllers": 49,
+    "sources": 16,
+    "accepted_evidence": 29,
+    "pending_review": 20,
+    "machine_verified_pairs": 0,
+    "machine_verified_posts": 0
+  },
+  "controllers": [
+    {
+      "id": "fanuc_0i",
+      "manufacturer_id": null,
+      "manufacturer": null,
+      "controller_family": "FANUC",
+      "controller_model": "0i",
+      "generation": null,
+      "technology_scope": "turning",
+      "verification_status": "needs_primary_source_review",
+      "programming_modes": [
+        "Dialect varies by exact controller/software and machine builder"
+      ],
+      "axis_model_notes": "Axis/kinematics are machine-builder specific.",
+      "cycle_model_notes": "Cycles and M-codes depend on machine builder, options and software.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "needs_primary_source_review",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use approved simulation and machine test program before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm axes, spindle channels, rotary axes and limits."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read exact control model and suffix from machine identification."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model and serial."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code and sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware and installed options."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_0i_t",
+      "manufacturer_id": null,
+      "manufacturer": null,
+      "controller_family": "FANUC",
+      "controller_model": "0i-T",
+      "generation": "A-series brochure generation",
+      "technology_scope": "turning",
+      "verification_status": "partially_documented",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_0i_tf",
+      "manufacturer_id": null,
+      "manufacturer": null,
+      "controller_family": "FANUC",
+      "controller_model": "0i-TF",
+      "generation": "user-reported; machine nameplate pending",
+      "technology_scope": "turning",
+      "verification_status": "user_reported_unverified",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_30i",
+      "manufacturer_id": null,
+      "manufacturer": null,
+      "controller_family": "FANUC",
+      "controller_model": "30i/31i",
+      "generation": null,
+      "technology_scope": "multi",
+      "verification_status": "needs_primary_source_review",
+      "programming_modes": [
+        "Dialect varies by exact controller/software and machine builder"
+      ],
+      "axis_model_notes": "Axis/kinematics are machine-builder specific.",
+      "cycle_model_notes": "Cycles and M-codes depend on machine builder, options and software.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "needs_primary_source_review",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use approved simulation and machine test program before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm axes, spindle channels, rotary axes and limits."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read exact control model and suffix from machine identification."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model and serial."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code and sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware and installed options."
+        }
+      ]
+    },
+    {
+      "id": "haas_ngc",
+      "manufacturer_id": null,
+      "manufacturer": null,
+      "controller_family": "Haas",
+      "controller_model": "NGC",
+      "generation": null,
+      "technology_scope": "multi",
+      "verification_status": "needs_primary_source_review",
+      "programming_modes": [
+        "Dialect varies by exact controller/software and machine builder"
+      ],
+      "axis_model_notes": "Axis/kinematics are machine-builder specific.",
+      "cycle_model_notes": "Cycles and M-codes depend on machine builder, options and software.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "needs_primary_source_review",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use approved simulation and machine test program before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm axes, spindle channels, rotary axes and limits."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read exact control model and suffix from machine identification."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model and serial."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code and sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware and installed options."
+        }
+      ]
+    },
+    {
+      "id": "hurco_winmax",
+      "manufacturer_id": null,
+      "manufacturer": null,
+      "controller_family": "Hurco",
+      "controller_model": "WinMax",
+      "generation": null,
+      "technology_scope": "multi",
+      "verification_status": "needs_primary_source_review",
+      "programming_modes": [
+        "Dialect varies by exact controller/software and machine builder"
+      ],
+      "axis_model_notes": "Axis/kinematics are machine-builder specific.",
+      "cycle_model_notes": "Cycles and M-codes depend on machine builder, options and software.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "needs_primary_source_review",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use approved simulation and machine test program before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm axes, spindle channels, rotary axes and limits."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read exact control model and suffix from machine identification."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model and serial."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code and sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware and installed options."
+        }
+      ]
+    },
+    {
+      "id": "mazatrol_smooth",
+      "manufacturer_id": null,
+      "manufacturer": null,
+      "controller_family": "Mazak",
+      "controller_model": "MAZATROL Smooth",
+      "generation": null,
+      "technology_scope": "multi",
+      "verification_status": "needs_primary_source_review",
+      "programming_modes": [
+        "Dialect varies by exact controller/software and machine builder"
+      ],
+      "axis_model_notes": "Axis/kinematics are machine-builder specific.",
+      "cycle_model_notes": "Cycles and M-codes depend on machine builder, options and software.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "needs_primary_source_review",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use approved simulation and machine test program before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm axes, spindle channels, rotary axes and limits."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read exact control model and suffix from machine identification."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model and serial."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code and sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware and installed options."
+        }
+      ]
+    },
+    {
+      "id": "okuma_osp",
+      "manufacturer_id": null,
+      "manufacturer": null,
+      "controller_family": "Okuma",
+      "controller_model": "OSP-P",
+      "generation": null,
+      "technology_scope": "multi",
+      "verification_status": "needs_primary_source_review",
+      "programming_modes": [
+        "Dialect varies by exact controller/software and machine builder"
+      ],
+      "axis_model_notes": "Axis/kinematics are machine-builder specific.",
+      "cycle_model_notes": "Cycles and M-codes depend on machine builder, options and software.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "needs_primary_source_review",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use approved simulation and machine test program before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm axes, spindle channels, rotary axes and limits."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read exact control model and suffix from machine identification."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model and serial."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code and sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware and installed options."
+        }
+      ]
+    },
+    {
+      "id": "siemens_828d",
+      "manufacturer_id": null,
+      "manufacturer": null,
+      "controller_family": "Siemens",
+      "controller_model": "SINUMERIK 828D",
+      "generation": null,
+      "technology_scope": "multi",
+      "verification_status": "needs_primary_source_review",
+      "programming_modes": [
+        "Dialect varies by exact controller/software and machine builder"
+      ],
+      "axis_model_notes": "Axis/kinematics are machine-builder specific.",
+      "cycle_model_notes": "Cycles and M-codes depend on machine builder, options and software.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "needs_primary_source_review",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use approved simulation and machine test program before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm axes, spindle channels, rotary axes and limits."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read exact control model and suffix from machine identification."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model and serial."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code and sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware and installed options."
+        }
+      ]
+    },
+    {
+      "id": "siemens_840d",
+      "manufacturer_id": null,
+      "manufacturer": null,
+      "controller_family": "Siemens",
+      "controller_model": "SINUMERIK 840D sl",
+      "generation": null,
+      "technology_scope": "multi",
+      "verification_status": "needs_primary_source_review",
+      "programming_modes": [
+        "Dialect varies by exact controller/software and machine builder"
+      ],
+      "axis_model_notes": "Axis/kinematics are machine-builder specific.",
+      "cycle_model_notes": "Cycles and M-codes depend on machine builder, options and software.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "needs_primary_source_review",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use approved simulation and machine test program before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm axes, spindle channels, rotary axes and limits."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read exact control model and suffix from machine identification."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model and serial."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code and sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware and installed options."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_0i_lf_plus",
+      "manufacturer_id": "fanuc",
+      "manufacturer": "FANUC",
+      "controller_family": "FANUC i Series",
+      "controller_model": "0i-LF Plus",
+      "generation": "current_or_recent",
+      "technology_scope": "laser",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_0i_mf_plus",
+      "manufacturer_id": "fanuc",
+      "manufacturer": "FANUC",
+      "controller_family": "FANUC i Series",
+      "controller_model": "0i-MF Plus",
+      "generation": "current_or_recent",
+      "technology_scope": "milling",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_0i_tf_plus",
+      "manufacturer_id": "fanuc",
+      "manufacturer": "FANUC",
+      "controller_family": "FANUC i Series",
+      "controller_model": "0i-TF Plus",
+      "generation": "current_or_recent",
+      "technology_scope": "turning",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_16i",
+      "manufacturer_id": "fanuc",
+      "manufacturer": "FANUC",
+      "controller_family": "FANUC i Series",
+      "controller_model": "16i",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "verification_status": "pending",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "pending",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_18i",
+      "manufacturer_id": "fanuc",
+      "manufacturer": "FANUC",
+      "controller_family": "FANUC i Series",
+      "controller_model": "18i",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "verification_status": "pending",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "pending",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_21i",
+      "manufacturer_id": "fanuc",
+      "manufacturer": "FANUC",
+      "controller_family": "FANUC i Series",
+      "controller_model": "21i",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "verification_status": "pending",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "pending",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_30i_b_plus",
+      "manufacturer_id": "fanuc",
+      "manufacturer": "FANUC",
+      "controller_family": "FANUC i Series",
+      "controller_model": "30i-B Plus",
+      "generation": "current_or_recent",
+      "technology_scope": "multi_axis,multi_path",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_31i_b_plus",
+      "manufacturer_id": "fanuc",
+      "manufacturer": "FANUC",
+      "controller_family": "FANUC i Series",
+      "controller_model": "31i-B Plus",
+      "generation": "current_or_recent",
+      "technology_scope": "multi_axis,multi_path",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_32i_b_plus",
+      "manufacturer_id": "fanuc",
+      "manufacturer": "FANUC",
+      "controller_family": "FANUC i Series",
+      "controller_model": "32i-B Plus",
+      "generation": "current_or_recent",
+      "technology_scope": "multi_axis,multi_path",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "fanuc_500i_a",
+      "manufacturer_id": "fanuc",
+      "manufacturer": "FANUC",
+      "controller_family": "FANUC i Series",
+      "controller_model": "500i-A",
+      "generation": "current_or_recent",
+      "technology_scope": "multi_axis,multi_path",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "heidenhain_tnc_620",
+      "manufacturer_id": "heidenhain",
+      "manufacturer": "HEIDENHAIN",
+      "controller_family": "HEIDENHAIN TNC",
+      "controller_model": "TNC 620",
+      "generation": "previous_generation",
+      "technology_scope": "milling,mill_turn",
+      "verification_status": "pending",
+      "programming_modes": [
+        "Klartext",
+        "ISO/G-code (option and configuration dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "pending",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "heidenhain_tnc_640",
+      "manufacturer_id": "heidenhain",
+      "manufacturer": "HEIDENHAIN",
+      "controller_family": "HEIDENHAIN TNC",
+      "controller_model": "TNC 640",
+      "generation": "current_or_recent",
+      "technology_scope": "milling,mill_turn",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "Klartext",
+        "ISO/G-code (option and configuration dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "heidenhain_tnc7",
+      "manufacturer_id": "heidenhain",
+      "manufacturer": "HEIDENHAIN",
+      "controller_family": "HEIDENHAIN TNC",
+      "controller_model": "TNC7",
+      "generation": "current_generation",
+      "technology_scope": "milling,mill_turn",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "Klartext",
+        "ISO/G-code (option and configuration dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "heidenhain_tnc7_basic",
+      "manufacturer_id": "heidenhain",
+      "manufacturer": "HEIDENHAIN",
+      "controller_family": "HEIDENHAIN TNC",
+      "controller_model": "TNC7 basic",
+      "generation": "current_generation",
+      "technology_scope": "milling,mill_turn",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "Klartext",
+        "ISO/G-code (option and configuration dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "heidenhain_tnc7_go",
+      "manufacturer_id": "heidenhain",
+      "manufacturer": "HEIDENHAIN",
+      "controller_family": "HEIDENHAIN TNC",
+      "controller_model": "TNC7 go",
+      "generation": "current_generation",
+      "technology_scope": "milling,mill_turn",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "Klartext",
+        "ISO/G-code (option and configuration dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "haas_chc_legacy",
+      "manufacturer_id": "haas",
+      "manufacturer": "Haas Automation",
+      "controller_family": "Haas Control",
+      "controller_model": "Classic Haas Control (CHC)",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "verification_status": "pending",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "pending",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "haas_ngc_legacy",
+      "manufacturer_id": "haas",
+      "manufacturer": "Haas Automation",
+      "controller_family": "Haas Control",
+      "controller_model": "Next Generation Control (NGC)",
+      "generation": "current_family",
+      "technology_scope": "turning,milling",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi_e70",
+      "manufacturer_id": "mitsubishi_electric",
+      "manufacturer": "Mitsubishi Electric",
+      "controller_family": "Mitsubishi CNC",
+      "controller_model": "E70",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "verification_status": "pending",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "pending",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi_e80",
+      "manufacturer_id": "mitsubishi_electric",
+      "manufacturer": "Mitsubishi Electric",
+      "controller_family": "Mitsubishi CNC",
+      "controller_model": "E80",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "verification_status": "pending",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "pending",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi_m700v",
+      "manufacturer_id": "mitsubishi_electric",
+      "manufacturer": "Mitsubishi Electric",
+      "controller_family": "Mitsubishi CNC",
+      "controller_model": "M700V",
+      "generation": "previous_generation",
+      "technology_scope": "turning,milling",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi_m70v",
+      "manufacturer_id": "mitsubishi_electric",
+      "manufacturer": "Mitsubishi Electric",
+      "controller_family": "Mitsubishi CNC",
+      "controller_model": "M70V",
+      "generation": "previous_generation",
+      "technology_scope": "turning,milling",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi_m800v",
+      "manufacturer_id": "mitsubishi_electric",
+      "manufacturer": "Mitsubishi Electric",
+      "controller_family": "Mitsubishi CNC",
+      "controller_model": "M800V",
+      "generation": "current_generation",
+      "technology_scope": "turning,milling",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi_m80v",
+      "manufacturer_id": "mitsubishi_electric",
+      "manufacturer": "Mitsubishi Electric",
+      "controller_family": "Mitsubishi CNC",
+      "controller_model": "M80V",
+      "generation": "current_generation",
+      "technology_scope": "turning,milling",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "okuma_osp-p300la",
+      "manufacturer_id": "okuma",
+      "manufacturer": "Okuma",
+      "controller_family": "OSP",
+      "controller_model": "OSP-P300LA",
+      "generation": "current_or_recent",
+      "technology_scope": "turning",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "OSP programming language",
+        "EIA/ISO (machine and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "okuma_osp-p300ma",
+      "manufacturer_id": "okuma",
+      "manufacturer": "Okuma",
+      "controller_family": "OSP",
+      "controller_model": "OSP-P300MA",
+      "generation": "current_or_recent",
+      "technology_scope": "milling",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "OSP programming language",
+        "EIA/ISO (machine and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "okuma_osp-p300sa",
+      "manufacturer_id": "okuma",
+      "manufacturer": "Okuma",
+      "controller_family": "OSP",
+      "controller_model": "OSP-P300SA",
+      "generation": "current_or_recent",
+      "technology_scope": "mill_turn",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "OSP programming language",
+        "EIA/ISO (machine and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "okuma_osp-p500",
+      "manufacturer_id": "okuma",
+      "manufacturer": "Okuma",
+      "controller_family": "OSP",
+      "controller_model": "OSP-P500",
+      "generation": "current_or_recent",
+      "technology_scope": "turning,milling,mill_turn",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "OSP programming language",
+        "EIA/ISO (machine and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "siemens_sinumerik_810d",
+      "manufacturer_id": "siemens",
+      "manufacturer": "Siemens",
+      "controller_family": "SINUMERIK",
+      "controller_model": "SINUMERIK 810D",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling",
+      "verification_status": "pending",
+      "programming_modes": [
+        "DIN/ISO",
+        "SINUMERIK high-level language/cycles (version dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "pending",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "siemens_sinumerik_828d",
+      "manufacturer_id": "siemens",
+      "manufacturer": "Siemens",
+      "controller_family": "SINUMERIK",
+      "controller_model": "SINUMERIK 828D",
+      "generation": "current_or_recent",
+      "technology_scope": "turning,milling",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "DIN/ISO",
+        "SINUMERIK high-level language/cycles (version dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "siemens_sinumerik_828d_smart",
+      "manufacturer_id": "siemens",
+      "manufacturer": "Siemens",
+      "controller_family": "SINUMERIK",
+      "controller_model": "SINUMERIK 828D Smart",
+      "generation": "current_generation",
+      "technology_scope": "turning,milling",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "DIN/ISO",
+        "SINUMERIK high-level language/cycles (version dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "siemens_sinumerik_840d_sl",
+      "manufacturer_id": "siemens",
+      "manufacturer": "Siemens",
+      "controller_family": "SINUMERIK",
+      "controller_model": "SINUMERIK 840D sl",
+      "generation": "previous_generation",
+      "technology_scope": "turning,milling,mill_turn",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "DIN/ISO",
+        "SINUMERIK high-level language/cycles (version dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "siemens_sinumerik_one",
+      "manufacturer_id": "siemens",
+      "manufacturer": "Siemens",
+      "controller_family": "SINUMERIK",
+      "controller_model": "SINUMERIK ONE",
+      "generation": "current_generation",
+      "technology_scope": "turning,milling,mill_turn",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "DIN/ISO",
+        "SINUMERIK high-level language/cycles (version dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "syntec_21_series",
+      "manufacturer_id": "syntec",
+      "manufacturer": "Syntec",
+      "controller_family": "Syntec CNC",
+      "controller_model": "21 Series",
+      "generation": "legacy_or_current_by_variant",
+      "technology_scope": "turning,milling",
+      "verification_status": "pending",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "pending",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "syntec_22_series",
+      "manufacturer_id": "syntec",
+      "manufacturer": "Syntec",
+      "controller_family": "Syntec CNC",
+      "controller_model": "22 Series",
+      "generation": "legacy_or_current_by_variant",
+      "technology_scope": "turning,milling",
+      "verification_status": "pending",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "pending",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "syntec_6_series",
+      "manufacturer_id": "syntec",
+      "manufacturer": "Syntec",
+      "controller_family": "Syntec CNC",
+      "controller_model": "6 Series",
+      "generation": "legacy_or_current_by_variant",
+      "technology_scope": "turning,milling",
+      "verification_status": "pending",
+      "programming_modes": [
+        "ISO/G-code dialect (machine builder and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "pending",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "mazak_mazatrol_matrix",
+      "manufacturer_id": "mazak",
+      "manufacturer": "Yamazaki Mazak",
+      "controller_family": "MAZATROL",
+      "controller_model": "MAZATROL Matrix",
+      "generation": "legacy_generation",
+      "technology_scope": "turning,milling,mill_turn",
+      "verification_status": "pending",
+      "programming_modes": [
+        "MAZATROL conversational",
+        "EIA/ISO (machine and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "pending",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "mazak_mazatrol_smoothai",
+      "manufacturer_id": "mazak",
+      "manufacturer": "Yamazaki Mazak",
+      "controller_family": "MAZATROL",
+      "controller_model": "MAZATROL SmoothAi",
+      "generation": "current_family",
+      "technology_scope": "turning,milling,mill_turn",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "MAZATROL conversational",
+        "EIA/ISO (machine and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "mazak_mazatrol_smoothez",
+      "manufacturer_id": "mazak",
+      "manufacturer": "Yamazaki Mazak",
+      "controller_family": "MAZATROL",
+      "controller_model": "MAZATROL SmoothEz",
+      "generation": "current_family",
+      "technology_scope": "turning,milling,mill_turn",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "MAZATROL conversational",
+        "EIA/ISO (machine and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    },
+    {
+      "id": "mazak_mazatrol_smoothg",
+      "manufacturer_id": "mazak",
+      "manufacturer": "Yamazaki Mazak",
+      "controller_family": "MAZATROL",
+      "controller_model": "MAZATROL SmoothG",
+      "generation": "current_family",
+      "technology_scope": "turning,milling,mill_turn",
+      "verification_status": "accepted",
+      "programming_modes": [
+        "MAZATROL conversational",
+        "EIA/ISO (machine and option dependent)"
+      ],
+      "axis_model_notes": "Axis names and kinematics are defined by the exact machine builder configuration, not by controller family alone.",
+      "cycle_model_notes": "Fixed cycles, macros and M-codes vary by software, options and machine builder.",
+      "machine_builder_dependency": "high",
+      "evidence_status": "accepted",
+      "official_url": null,
+      "postprocessor_requirements": [
+        {
+          "key": "approved_test_program",
+          "level": "required",
+          "description": "Use a machine-approved test program, simulation and operator sign-off before production."
+        },
+        {
+          "key": "axis_kinematics",
+          "level": "required",
+          "description": "Confirm controlled axes, spindle channels, rotary axes, limits and kinematics."
+        },
+        {
+          "key": "exact_controller_model",
+          "level": "required",
+          "description": "Read the exact control model and suffix from the machine identification and diagnostics screens."
+        },
+        {
+          "key": "machine_builder",
+          "level": "required",
+          "description": "Identify machine manufacturer, model, serial range and PLC integration."
+        },
+        {
+          "key": "machine_m_codes",
+          "level": "required",
+          "description": "Obtain machine-specific M-code list and interlock/sequence documentation."
+        },
+        {
+          "key": "software_version",
+          "level": "required",
+          "description": "Capture CNC software/firmware version and installed option list."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src_fanuc_0i_f_plus",
+      "publisher": "FANUC America",
+      "title": "CNC Series 0i-F Plus",
+      "url": "https://www.fanucamerica.com/products/series/0i-f-plus",
+      "source_type": "controller_oem",
+      "reliability": "high",
+      "notes": "Official product family and application overview."
+    },
+    {
+      "id": "src_fanuc_eu",
+      "publisher": "FANUC Europe",
+      "title": "Sisteme CNC FANUC",
+      "url": "https://www.fanuc.eu/ro-ro/sisteme-cnc-totul-sub-control",
+      "source_type": "controller_oem",
+      "reliability": "high",
+      "notes": "Official European product range: 0i-F Plus and 30i/31i/32i-B Plus; 500i-A."
+    },
+    {
+      "id": "src_heidenhain_640",
+      "publisher": "HEIDENHAIN",
+      "title": "TNC 640 contouring control",
+      "url": "https://www.heidenhain.com/products/cnc-controls-and-digital-readouts/cnc-controls/tnc-640",
+      "source_type": "controller_oem",
+      "reliability": "high",
+      "notes": "Official TNC 640 product page."
+    },
+    {
+      "id": "src_heidenhain_tnc",
+      "publisher": "HEIDENHAIN",
+      "title": "TNC7 contouring control",
+      "url": "https://www.heidenhain.com/products/cnc-controls-and-digital-readouts/cnc-controls/tnc7",
+      "source_type": "controller_oem",
+      "reliability": "high",
+      "notes": "Official TNC7 product page."
+    },
+    {
+      "id": "src_haas_ds30y",
+      "publisher": "Haas Automation",
+      "title": "DS-30Y official product specifications",
+      "url": "https://www.haascnc.com/ro/machines/lathes/dual-spindle/models/ds-30y.html",
+      "source_type": "manufacturer",
+      "reliability": "OEM_primary",
+      "notes": "OEM product page; partial technical fields captured from indexed specification content"
+    },
+    {
+      "id": "src_haas_ngc",
+      "publisher": "Haas Automation",
+      "title": "Haas Next Generation Control brochure",
+      "url": "https://www.haascnc.com/content/dam/haascnc/assets/seriesflyers/20.01_control_4_pager.pdf",
+      "source_type": "technical_document",
+      "reliability": "high",
+      "notes": "Official Haas control brochure; CHC/legacy distinction remains machine-specific."
+    },
+    {
+      "id": "src_haas_st20y_current",
+      "publisher": "Haas Automation",
+      "title": "ST-20Y official product specifications and current redesign comparison",
+      "url": "https://www.haascnc.com/machines/lathes/st/models/y-axis/st-20y.html",
+      "source_type": "manufacturer",
+      "reliability": "OEM_primary",
+      "notes": "OEM current product page; specification table and predecessor comparison"
+    },
+    {
+      "id": "src_mitsubishi_manuals",
+      "publisher": "Mitsubishi Electric CNC",
+      "title": "CNC Manuals – M800V/M80V and legacy series",
+      "url": "https://www.mitsubishielectric-cnc.com/manuals/",
+      "source_type": "controller_oem",
+      "reliability": "high",
+      "notes": "Official manuals index includes M800V/M80V, E80/E70, M700V/M70V."
+    },
+    {
+      "id": "src_okuma_p300",
+      "publisher": "Okuma",
+      "title": "OSP-P300 CNC Control",
+      "url": "https://www.okuma.com/cnc-osp-p300",
+      "source_type": "controller_oem",
+      "reliability": "high",
+      "notes": "Official OSP-P300LA/SA/MA/GA variants."
+    },
+    {
+      "id": "src_okuma_controls",
+      "publisher": "Okuma",
+      "title": "Okuma CNC Controls",
+      "url": "https://www.okuma.com/cnc-controls",
+      "source_type": "controller_oem",
+      "reliability": "high",
+      "notes": "Official OSP-P300A and OSP-P500 overview."
+    },
+    {
+      "id": "src_siemens_828_840",
+      "publisher": "Siemens",
+      "title": "SINUMERIK 840D sl / 828D Operating Manual",
+      "url": "https://cache.industry.siemens.com/dl/files/367/109748367/att_922976/v1/840Dsl_828D_universal_op_man_0517_en-US.pdf",
+      "source_type": "technical_document",
+      "reliability": "high",
+      "notes": "Official operating manual for 840D sl and 828D."
+    },
+    {
+      "id": "src_siemens_one",
+      "publisher": "Siemens",
+      "title": "SINUMERIK ONE",
+      "url": "https://www.siemens.com/ro-ro/products/sinumerik/one/",
+      "source_type": "controller_oem",
+      "reliability": "high",
+      "notes": "Official successor relation to 840D sl and programming compatibility statements."
+    },
+    {
+      "id": "src_victor_a_series_current",
+      "publisher": "Victor Taichung",
+      "title": "Vturn-A Series horizontal turning center product family",
+      "url": "https://machine-tools.victortaichung.com/shop/category/horizontal-turning-center-vturn-a-series-19",
+      "source_type": "manufacturer",
+      "reliability": "OEM_primary",
+      "notes": "Victor Taichung product-family page; current A200/A260 variants and options"
+    },
+    {
+      "id": "src_victor_a26_brochure",
+      "publisher": "Victor Taichung",
+      "title": "Vturn-A16/A20/A26 A-series brochure (OEM-branded PDF mirror)",
+      "url": "https://manuals.plus/m/0eb1ab60f6cf06c52edb4ae3475853a0b84b9aad82c7689061554e59c5e327fa.pdf",
+      "source_type": "technical_document",
+      "reliability": "OEM_branded_mirror_unverified",
+      "notes": "OEM-branded brochure hosted by third party; confirm document revision against machine nameplate/OEM"
+    },
+    {
+      "id": "src_mazak_smooth_brochure",
+      "publisher": "Yamazaki Mazak",
+      "title": "MAZATROL Smooth control systems brochure",
+      "url": "https://mazakmediaondemand.com/wp-content/uploads/2026/02/MAZATROL-brochure.pdf",
+      "source_type": "technical_document",
+      "reliability": "medium",
+      "notes": "Brochure mirror; verify revision against OEM before machine-specific use."
+    },
+    {
+      "id": "src_mazak_smooth",
+      "publisher": "Yamazaki Mazak",
+      "title": "Tehnologia SMOOTH / MAZATROL",
+      "url": "https://www.mazakeu.ro/tehnologie/tehnologia-smooth",
+      "source_type": "controller_oem",
+      "reliability": "high",
+      "notes": "Official Mazak Europe page; Smooth family."
+    }
+  ]
+}
