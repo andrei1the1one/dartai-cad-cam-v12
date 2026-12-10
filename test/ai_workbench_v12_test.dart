@@ -18,7 +18,7 @@ void main() {
 
     test('system prompt forbids presenting AI output as production-safe NC', () {
       expect(AiWorkbenchV12.systemPrompt, contains('Nu prezenta G-code'));
-      expect(AiWorkbenchV12.systemPrompt, contains('aprobarea operatorului'));
+      expect(AiWorkbenchV12.systemPrompt, contains('verificarea operatorului'));
     });
   });
 }

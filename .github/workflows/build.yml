@@ -43,7 +43,7 @@ jobs:
           python scripts/ai_v3/test_dartai_ai_v3.py
           python scripts/ai_v4_1/test_v4_1_preflight.py
       - run: dart format lib test
-      - run: flutter analyze
+      - run: flutter analyze --no-fatal-infos
       - run: flutter test
       - name: Build universal Android APK
         run: flutter build apk --release

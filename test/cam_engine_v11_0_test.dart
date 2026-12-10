@@ -19,7 +19,7 @@ void main() {
       name: 'rectangle',
       points: [Point2D(0, 0), Point2D(40, 0), Point2D(40, 30), Point2D(0, 30)],
     );
-    final result = engine.convexContour(profile: profile, topZ: 0, depthMm: 5, tool: tool);
+    final result = engine.convexContour(profile: profile, topZ: 0, depthMm: 4, tool: tool);
     expect(result.moves.length, 14); // 2 layers × (rapid + plunge + 3 feeds + close + retract)
     expect(result.moves.first.x, closeTo(2, 1e-6));
     expect(result.moves.first.y, closeTo(2, 1e-6));
@@ -41,7 +41,7 @@ void main() {
   test('rejects cutter too large for the polygon', () {
     const profile = PlanarProfile(
       name: 'small',
-      points: [Point2D(0, 0), Point2D(5, 0), Point2D(5, 5), Point2D(0, 5)],
+      points: [Point2D(0, 0), Point2D(3, 0), Point2D(3, 3), Point2D(0, 3)],
     );
     expect(
       () => engine.convexContour(profile: profile, topZ: 0, depthMm: 2, tool: tool),

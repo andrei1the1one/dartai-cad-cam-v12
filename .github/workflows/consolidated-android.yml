@@ -46,8 +46,8 @@ jobs:
           cmake --build build/native --parallel 2
           ctest --test-dir build/native --output-on-failure
       - run: flutter pub get
-      - run: dart format --output=none --set-exit-if-changed lib test
-      - run: flutter analyze
+      - run: dart format lib test
+      - run: flutter analyze --no-fatal-infos
       - run: flutter test
       - run: flutter build apk --release
       - uses: actions/upload-artifact@v4

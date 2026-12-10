@@ -4,6 +4,7 @@ import 'cam_engine.dart';
 /// CAM v11.0: inward offset preview for simple convex polygons.
 /// This is geometric preview only; it is not a machine-qualified NC program.
 class CamEngineV110 {
+  const CamEngineV110();
   static const double _eps = 1e-8;
 
   CamResult convexContour({
@@ -39,6 +40,13 @@ class CamEngineV110 {
     final offsetIssues = offsetProfile.validate();
     if (offsetIssues.isNotEmpty || offsetProfile.signedArea.abs() <= _eps) {
       throw ArgumentError('Offset-ul interior se intersectează sau conturul este prea mic pentru această freză.');
+    }
+    for (var i = 0; i < points.length; i++) {
+      final a = points[i], b = points[(i + 1) % points.length];
+      final oa = path[i], ob = path[(i + 1) % path.length];
+      if ((b.x - a.x) * (ob.x - oa.x) + (b.y - a.y) * (ob.y - oa.y) <= _eps) {
+        throw ArgumentError('Offset interior inversat: freza este prea mare pentru acest contur.');
+      }
     }
     // Reject a collapsed/inverted offset.
     if (offsetProfile.signedArea.sign != profile.signedArea.sign ||
@@ -130,7 +138,7 @@ class CamEngineV110 {
 
   static double _sqrt(double value) {
     if (value <= 0) return 0;
-    var x = value > 1 ? value : 1;
+    double x = value > 1 ? value : 1.0;
     for (var i = 0; i < 24; i++) {
       x = (x + value / x) / 2;
     }

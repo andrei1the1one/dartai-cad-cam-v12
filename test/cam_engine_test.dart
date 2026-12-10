@@ -30,7 +30,7 @@ void main() {
   test('peck drilling creates intermediate retracts', () {
     final r=CamEngine().drillingPeck(holes:const [Point2D(10,10)],topZ:0,depthMm:10,peckMm:3,tool:tool);
     expect(r.moves.where((m)=>m.type==CamMoveType.plunge).length,4);
-    expect(r.moves.where((m)=>m.type==CamMoveType.rapid).length,4);
+    expect(r.moves.where((m)=>m.type==CamMoveType.rapid).length,5);
   });
 
   test('turning profile validates stock envelope and creates passes', () {

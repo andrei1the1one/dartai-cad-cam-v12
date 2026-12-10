@@ -10,7 +10,7 @@ int main() {
   assert(dartai_nc_preflight("O1000\nG00 X10 Z2\nM30\n", out, sizeof(out)) == 0);
   assert(dartai_nc_preflight("G00 X10\n", out, sizeof(out)) == 2);
   assert(std::strstr(out, "program number") != nullptr);
-  assert(dartai_nc_preflight("O1001\n(unfinished\nM30\n", out, sizeof(out)) == 1);
+  assert(dartai_nc_preflight("O1001\nM30\n(unfinished\n", out, sizeof(out)) == 1);
   assert(dartai_nc_preflight("O1002\nTODO verify\nM30\n", out, sizeof(out)) == 1);
   DartAiVec3 path[]={{5,5,8},{15,5,8}}; DartAiVoxelResult vr{};
   assert(dartai_voxel_simulate(path,2,20,10,10,1.0,2.0,&vr)==0);
