@@ -7,6 +7,7 @@ if [ ! -d android ]; then
   flutter create --platforms=android --project-name dartai_cad_cam --org com.dartai .
 fi
 flutter pub get
+python3 scripts/fix_android_plugin_sdk.py
 python3 scripts/rebuild_global_catalog_sqlite.py
 python3 scripts/validate_catalogs.py
 python3 scripts/validate_global_catalog.py

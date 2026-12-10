@@ -46,6 +46,8 @@ jobs:
           cmake --build build/native --parallel 2
           ctest --test-dir build/native --output-on-failure
       - run: flutter pub get
+      - name: Align Android plugin compileSdk
+        run: python scripts/fix_android_plugin_sdk.py
       - run: dart format lib test
       - run: flutter analyze --no-fatal-infos
       - run: flutter test

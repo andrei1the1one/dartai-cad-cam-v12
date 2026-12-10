@@ -27,6 +27,8 @@ jobs:
           manifest.write_text(text, encoding='utf-8')
           PYCODE
       - run: flutter pub get
+      - name: Align Android plugin compileSdk
+        run: python scripts/fix_android_plugin_sdk.py
       - name: Rebuild and validate offline catalogs
         run: |
           python scripts/rebuild_global_catalog_sqlite.py
